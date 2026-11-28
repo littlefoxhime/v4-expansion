@@ -1,0 +1,48 @@
+#名称
+name: 造墙器
+#介绍
+description: 建造2×2的墙
+#尺寸
+size: 3
+#类型
+type: Constructor
+#建造速度
+buildSpeed: 1
+#分类
+category: units
+#建造
+filter: [
+    copper-wall-large
+    titanium-wall-large
+    致密合金块
+    plastanium-wall-large
+    thorium-wall-large
+    phase-wall-large
+    surge-wall-large
+    beryllium-wall-large
+    tungsten-wall-large
+    大型碳化硅墙
+    大型铥墙
+    reinforced-surge-wall-large
+    carbide-wall-large
+    shielded-wall
+    护城墙
+    能量墙
+]
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#消耗
+consumes: {
+    #电力
+    power: 1.5
+}
+#建造材料
+requirements: [
+    致密合金/150
+    silicon/100
+    铥/80
+]
+#免解锁
+alwaysUnlocked: true

@@ -1,0 +1,44 @@
+#名称
+name: 战舰组装厂
+#介绍
+description: 输入单位组装大型战舰
+#尺寸
+size: 5
+#类型
+type: UnitAssembler
+#装配场地
+areaSize: 13
+#液体容量
+liquidCapacity: 36
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#方案
+plans: [{
+    #单位
+    unit: 月食
+    #时间
+    time: 36000
+    #需求
+    requirements: [v4拓展-强化战刃/5, v4拓展-灾祸/5, v4拓展-突破/5]
+}]
+#分类
+category: units
+#建造材料
+requirements: [
+    silicon/900
+    钢/550
+    铥/400
+    致密合金/200
+    surge-alloy/100
+]
+#消耗
+consumes: {
+    #电力
+    power: 3
+    #液体
+    liquids: [生质液/0.6]
+}
+#免解锁
+alwaysUnlocked: true

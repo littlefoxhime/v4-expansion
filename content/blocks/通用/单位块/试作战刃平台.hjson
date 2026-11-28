@@ -1,0 +1,43 @@
+#名称
+name: 试作战刃平台
+#介绍
+description: 生产一架试作战刃战机
+#尺寸
+size: 3
+#类型
+type: UnitCargoLoader
+#单位
+unitType: 试作战刃
+#多边形厚度
+polyStroke: 1.5
+#多边形尺寸
+polyRadius: 5
+#实心建筑
+solid: false
+#建造时间
+unitBuildTime: 300
+#分类
+category: units
+#物品容量
+itemCapacity: 30
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#消耗
+consumes: {
+    #电力
+    power: 5
+    #液体
+    liquids: [金/0.05]
+}
+#建造材料
+requirements: [
+    碳化硅/255
+    graphite/325
+    silicon/350
+    致密合金/300
+    surge-alloy/100
+]
+#免解锁
+alwaysUnlocked: true

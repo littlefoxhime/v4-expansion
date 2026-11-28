@@ -1,0 +1,570 @@
+#名称
+name: 增援平台
+#介绍
+description: 需要大量银供应运行，传送单位至平台上
+#尺寸
+size: 3
+#类型
+type: ItemTurret
+#重装
+reload: 900
+#射击音效
+shootSound: none
+#射击震动
+shake: 0
+#范围
+range: 0
+#后坐力
+recoil: 0
+#转速
+rotateSpeed: 0
+#射击位置
+shootY: 0
+#射击使用弹药
+ammoPerShot: 1
+#弹药容量
+maxAmmo: 2
+#永久射击
+alwaysShooting: true
+#玩家控制
+playerControllable: false
+#冷却时长
+cooldownTime: 120
+#旋转
+rotate: false
+#实心建筑
+solid: false
+#轮廓
+outlineIcon: false
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#绘制
+drawer: {
+    #类型
+    type: DrawTurret
+    #底座更换
+    basePrefix: reinforced-
+    #部件
+    parts: [{
+        #类型
+        type: ShapePart
+        #颜色
+        color: feb380
+        #空心
+        hollow: true
+        #描边
+        stroke: 1
+        strokeTo: 0
+        #半径
+        radius: 10
+        #边数
+        sides: 3
+        #层级
+        layer: 116
+        #转速
+        rotateSpeed: -1
+        #进程
+        progress: {
+            #类型
+            type: smoothReload
+            #操作
+            op: shorten
+            #量
+            amount: 0.9
+        }
+    }
+    {
+        #类型
+        type: ShapePart
+        #颜色
+        color: feb380
+        #空心
+        hollow: true
+        #描边
+        stroke: 1
+        strokeTo: 0
+        #半径
+        radius: 10
+        #边数
+        sides: 3
+        #层级
+        layer: 116
+        #旋转
+        rotation: 60
+        #转速
+        rotateSpeed: -1
+        #进程
+        progress: {
+            #类型
+            type: smoothReload
+            #操作
+            op: shorten
+            #量
+            amount: 0.9
+        }
+    }
+    {
+        #类型
+        type: ShapePart
+        #颜色
+        color: feb380
+        #圆
+        circle: true
+        #空心
+        hollow: true
+        #描边
+        stroke: 1
+        strokeTo: 0
+        #半径
+        radius: 11
+        #层级
+        layer: 116
+        #进程
+        progress: {
+            #类型
+            type: smoothReload
+            #操作
+            op: shorten
+            #量
+            amount: 0.9
+        }
+    }
+    {
+        #类型
+        type: ShapePart
+        #颜色
+        color: ffffff
+        #圆
+        circle: true
+        #半径
+        radius: 11
+        radiusTo: 0
+        #层级
+        layer: 115.9
+        #进程
+        progress: {
+            #类型
+            type: smoothReload
+            #操作
+            op: shorten
+            #量
+            amount: 0.95
+        }
+    }
+    {
+        #类型
+        type: ShapePart
+        #颜色
+        color: feb380
+        #空心
+        hollow: true
+        #描边
+        stroke: 0
+        strokeTo: 1
+        #半径
+        radius: 10
+        #边数
+        sides: 3
+        #层级
+        layer: 116
+        #转速
+        rotateSpeed: -1
+        #进程
+        progress: heat
+    }
+    {
+        #类型
+        type: ShapePart
+        #颜色
+        color: feb380
+        #空心
+        hollow: true
+        #描边
+        stroke: 0
+        strokeTo: 1
+        #半径
+        radius: 10
+        #边数
+        sides: 3
+        #层级
+        layer: 116
+        #旋转
+        rotation: 60
+        #转速
+        rotateSpeed: -1
+        #进程
+        progress: heat
+    }
+    {
+        #类型
+        type: ShapePart
+        #颜色
+        color: feb380
+        #圆
+        circle: true
+        #空心
+        hollow: true
+        #描边
+        stroke: 0
+        strokeTo: 1
+        #半径
+        radius: 11
+        #层级
+        layer: 116
+        #进程
+        progress: heat
+    }
+    {
+        #类型
+        type: ShapePart
+        #颜色
+        color: ffffff00
+        colorTo: ffffff
+        #圆
+        circle: true
+        #半径
+        radius: 11
+        #层级
+        layer: 115.9
+        #进程
+        progress: heat
+    }]
+}
+#弹药
+ammoTypes: {
+    metaglass: {
+        #类型
+        type: MultiBulletType
+        #寿命
+        lifetime: 0
+        #伤害
+        damage: 0
+        #射击效果
+        shootEffect: none
+        #烟雾效果
+        smokeEffect: none
+        #子弹
+        bullets: [{
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: retusa
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 30
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: oxynoe
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 60
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: bryde
+        }]
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+    titanium: {
+        #类型
+        type: MultiBulletType
+        #寿命
+        lifetime: 0
+        #伤害
+        damage: 0
+        #射击效果
+        shootEffect: none
+        #烟雾效果
+        smokeEffect: none
+        #子弹
+        bullets: [{
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: zenith
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 30
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: spiroct
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 60
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: fortress
+        }]
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+    plastanium: {
+        #类型
+        type: MultiBulletType
+        #寿命
+        lifetime: 0
+        #伤害
+        damage: 0
+        #射击效果
+        shootEffect: none
+        #烟雾效果
+        smokeEffect: none
+        #子弹
+        bullets: [{
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: scepter
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 30
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: vela
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 60
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: arkyid
+        }]
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+    tungsten: {
+        #类型
+        type: MultiBulletType
+        #寿命
+        lifetime: 0
+        #伤害
+        damage: 0
+        #射击效果
+        shootEffect: none
+        #烟雾效果
+        smokeEffect: none
+        #子弹
+        bullets: [{
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: avert
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 30
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: cleroi
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 60
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: locus
+        }]
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+    carbide: {
+        #类型
+        type: MultiBulletType
+        #寿命
+        lifetime: 0
+        #伤害
+        damage: 0
+        #射击效果
+        shootEffect: none
+        #烟雾效果
+        smokeEffect: none
+        #子弹
+        bullets: [{
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: precept
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 30
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: anthicus
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 60
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: obviate
+        }]
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+}
+#分类
+category: units
+#建造材料
+requirements: [
+    silicon/600
+    graphite/500
+    碳化硅/400
+    钢/450
+]
+#消耗
+consumes: {
+    #电力
+    power: 4
+    #液体
+    liquids: [熔银/0.25]
+}
+#免解锁
+alwaysUnlocked: true

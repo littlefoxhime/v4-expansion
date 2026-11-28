@@ -1,0 +1,59 @@
+#名称
+name: 单位制造厂
+#介绍
+description: 使用金生产部队，此处生产的强化战刃只能用于战舰组装厂
+#尺寸
+size: 3
+#类型
+type: UnitFactory
+#物品容量
+itemCapacity: 24
+#液体容量
+liquidCapacity: 60
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#方案
+plans: [{
+    #单位
+    unit: 战机I
+    #时间
+    time: 150
+    #需求
+    requirements: [silicon/12]
+}
+{
+    #单位
+    unit: 海螺
+    #时间
+    time: 1200
+    #需求
+    requirements: [silicon/12]
+}
+{
+    #单位
+    unit: 强化战刃
+    #时间
+    time: 900
+    #需求
+    requirements: [silicon/12]
+}]
+#分类
+category: units
+#建造材料
+requirements: [
+    graphite/120
+    碳化硅/100
+    silicon/200
+    铁/50
+]
+#消耗
+consumes: {
+    #电力
+    power: 1.5
+    #液体
+    liquids: [金/0.5]
+}
+#免解锁
+alwaysUnlocked: true

@@ -1,0 +1,37 @@
+#名称
+name: 单位重构厂
+#介绍
+description: 升级输入的单位
+#尺寸
+size: 3
+#类型
+type: Reconstructor
+#液体容量
+liquidCapacity: 36
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#构造时间
+constructTime: 1800
+#升级
+upgrades: [[海螺, 欧米伽]]
+#分类
+category: units
+#建造材料
+requirements: [
+    铁/200
+    钢/200
+    silicon/150
+]
+#消耗
+consumes: {
+    #电力
+    power: 2.5
+    #物品
+    items: [silicon/24]
+    #液体
+    liquids: [金/0.5]
+}
+#免解锁
+alwaysUnlocked: true

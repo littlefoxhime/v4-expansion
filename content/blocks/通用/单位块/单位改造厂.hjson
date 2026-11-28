@@ -1,0 +1,44 @@
+#名称
+name: 单位改造厂
+#介绍
+description: 改造输入的单位
+#尺寸
+size: 5
+#类型
+type: Reconstructor
+#液体容量
+liquidCapacity: 36
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#构造时间
+constructTime: 3600
+#升级
+upgrades: [
+    [欧米伽, 灾祸]
+    [反攻,突破]
+]
+#分类
+category: units
+#建造材料
+requirements: [
+    钢/200
+    铥/200
+    silicon/400
+    thorium/275
+]
+#消耗
+consumes: {
+    #电力
+    power: 4.5
+    #物品
+    items: [
+        铥/80
+        silicon/100
+    ]
+    #液体
+    liquids: [生质液/0.3]
+}
+#免解锁
+alwaysUnlocked: true

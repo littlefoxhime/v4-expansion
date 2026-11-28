@@ -1,0 +1,42 @@
+#名称
+name: 三叉戟平台
+#介绍
+description: 生产一台三叉戟支援机
+#尺寸
+size: 2
+#类型
+type: UnitCargoLoader
+#单位
+unitType: 三叉戟
+#多边形描边
+polyStroke: 1.5
+#多边形尺寸
+polyRadius: 4
+#实心建筑
+solid: false
+#建造时间
+unitBuildTime: 360
+#分类
+category: units
+#物品容量
+itemCapacity: 5
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#消耗
+consumes: {
+    #电力
+    power: 2
+    #液体
+    liquids: [金/0.05]
+}
+#建造材料
+requirements: [
+    铁/250
+    silicon/125
+    钢/200
+    铥/100
+]
+#免解锁
+alwaysUnlocked: true

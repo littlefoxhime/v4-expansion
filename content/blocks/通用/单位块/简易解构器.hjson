@@ -1,0 +1,31 @@
+#名称
+name: 简易解构器
+#介绍
+description: 解构小型建筑和单位，返还所有建造资源
+#尺寸
+size: 3
+#类型
+type: PayloadDeconstructor
+#最大载荷
+maxPayloadSize: 3
+#解构速度
+deconstructSpeed: 0.1
+#分类
+category: units
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#消耗
+consumes: {
+    #电力
+    power: 1
+}
+#建造材料
+requirements: [
+    graphite/140
+    silicon/120
+    碳化硅/60
+]
+#免解锁
+alwaysUnlocked: true

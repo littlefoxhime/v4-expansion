@@ -1,0 +1,47 @@
+#名称
+name: 装配工厂
+#介绍
+description: 直接从岩浆与矿渣提取所需资源组装单位，需要启动方块，液氮冷却
+#尺寸
+size: 3
+#类型
+type: UnitAssembler
+#装配场地
+areaSize: 9
+#液体容量
+liquidCapacity: 36
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#方案
+plans: [{
+    #单位
+    unit: 反攻
+    #时间
+    time: 3600
+    #需求
+    requirements: [v4拓展-致密合金块/1]
+}]
+#分类
+category: units
+#建造材料
+requirements: [
+    致密合金/400
+    silicon/425
+    thorium/300
+    surge-alloy/120
+]
+#消耗
+consumes: {
+    #电力
+    power: 2
+    #液体
+    liquids: [
+        岩浆/0.3
+        slag/0.3
+        液氮/0.1
+    ]
+}
+#免解锁
+alwaysUnlocked: true

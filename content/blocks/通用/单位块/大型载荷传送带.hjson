@@ -1,0 +1,25 @@
+#名称
+name: 大型载荷传送带
+#介绍
+description: 运输更大的单位或建筑
+#尺寸
+size: 5
+#类型
+type: PayloadConveyor
+#移动时间
+moveTime: 90
+#有效载荷
+payloadLimit: 5
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: units
+#建造材料
+requirements: [
+    钢/10
+    铥/10
+]
+#免解锁
+alwaysUnlocked: true

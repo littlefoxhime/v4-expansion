@@ -1,0 +1,36 @@
+#名称
+name: 拆解器
+#介绍
+description: 拆解建筑和单位，返还所有建造资源
+#尺寸
+size: 5
+#类型
+type: PayloadDeconstructor
+#最大载荷
+maxPayloadSize: 15
+#解构速度
+deconstructSpeed: 10
+#实心建筑
+solid: false
+#液体边缘
+floating: true
+#分类
+category: units
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#消耗
+consumes: {
+    #电力
+    power: 3
+}
+#建造材料
+requirements: [
+    铁/200
+    silicon/200
+    钢/175
+    铥/75
+]
+#免解锁
+alwaysUnlocked: true
