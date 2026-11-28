@@ -1,0 +1,58 @@
+#名称
+name: 磁核发电机
+#介绍
+description: 使用不稳化合物，铀，磁晶核与铂金缓慢产生能量，并产生未知物质
+#尺寸
+size: 3
+#类型
+type: ConsumeGenerator
+#物品容量
+itemCapacity: 60
+#液体容量
+liquidCapacity: 120
+#输出电力
+powerProduction: 125
+#输出液体
+outputLiquid: 未知气体/0.03
+#物品使用
+itemDuration: 900
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawDefault
+    }
+    {
+        #类型
+        type: DrawWarmupRegion
+    }]
+}
+#分类
+category: power
+#建造材料
+requirements: [
+    铁/100
+    silicon/150
+    钢/50
+    致密合金/50
+    铥/50
+]
+#消耗
+consumes: {
+    #物品
+    items: [
+        不稳化合物/20
+        铀/10
+        磁晶核/1
+        铂金/1
+    ]
+}
+#免解锁
+alwaysUnlocked: true

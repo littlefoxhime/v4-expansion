@@ -1,0 +1,61 @@
+#名称
+name: 核反应堆
+#介绍
+description: 使用不稳化合物进行核聚变生产大量能量，需要冷却剂持续供应，启动后被摧毁将发生剧烈爆炸
+#尺寸
+size: 4
+#类型
+type: ImpactReactor
+#输出电力
+powerProduction: 375
+#物品使用
+itemDuration: 180
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -bottom
+    }
+    {
+        #类型
+        type: DrawPlasma
+        #粒子颜色
+        plasma1: ffd37f
+        plasma2: eab678
+    }
+    {
+        #类型
+        type: DrawDefault
+    }]
+}
+#分类
+category: power
+#建造材料
+requirements: [
+    铁/500
+    silicon/300
+    钢/400
+    致密合金/275
+    铥/225
+    surge-alloy/100
+]
+#消耗
+consumes: {
+    #电力
+    power: 5
+    #物品
+    items: [不稳化合物/1]
+    #液体
+    liquids: [液氮/0.2]
+}
+#免解锁
+alwaysUnlocked: true

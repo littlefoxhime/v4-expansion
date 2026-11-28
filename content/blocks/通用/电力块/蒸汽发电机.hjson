@@ -1,0 +1,60 @@
+#名称
+name: 蒸汽发电机
+#介绍
+description: 使用外部热源将水烧为蒸汽发电，供水不足将发生爆炸
+#尺寸
+size: 3
+#类型
+type: VariableReactor
+#支持液体
+hasLiquids: true
+#液体容量
+liquidCapacity: 360
+#最大热量
+maxHeat: 96
+#输出电力
+powerProduction: 240
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawDefault
+    }
+    {
+        #类型
+        type: DrawWarmupRegion
+    }
+    {
+        #类型
+        type: DrawLiquidRegion
+        #绘制液体
+        drawLiquid: water
+    }
+    {
+        #类型
+        type: DrawHeatInput
+    }]
+}
+#分类
+category: power
+#建造材料
+requirements: [
+    碳化硅/100
+    silicon/120
+    铁/80
+    钢/50
+]
+#消耗
+consumes: {
+    #液体类
+    liquids: [water/4]
+}
+#免解锁
+alwaysUnlocked: true
