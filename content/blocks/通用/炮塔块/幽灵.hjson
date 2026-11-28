@@ -1,0 +1,345 @@
+#名称
+name: 幽灵
+#介绍
+description: 发射中型子弹的中型炮塔
+#尺寸
+size: 2
+#类型
+type: ItemTurret
+#生命
+health: 1240
+#重装
+reload: 6
+#射击音效
+shootSound: shootScatter
+#射击震动
+shake: 0
+#范围
+range: 240
+#后坐力
+recoil: 1
+#误差
+inaccuracy: 3
+#射锥
+shootCone: 24
+#弹药容量
+maxAmmo: 50
+#液体容量
+liquidCapacity: 60
+#冷却加速
+coolantMultiplier: 1.2
+#子弹壳
+ammoUseEffect: casing2Double
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#射击
+shoot: {
+    #类型
+    type: ShootAlternate
+}
+#绘制
+drawer: {
+    #类型
+    type: DrawTurret
+    #底座更换
+    basePrefix: reinforced-
+}
+#弹药
+ammoTypes: {
+    surge-alloy: {
+        #类型
+        type: BasicBulletType
+        #伤害
+        damage: 80
+        #速度
+        speed: 6
+        #尺寸
+        width: 10
+        height: 12
+        #拖尾尺寸
+        trailLength: 5
+        #拖尾颜色
+        trailColor: f9c27a
+        #命中效果
+        hitEffect: flakExplosionBig
+        #命中音效
+        hitSound: shockBullet
+        #集束弹
+        fragBullet: {
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 15
+            #伤害
+            damage: 50
+            #速度
+            speed: 6
+            #尺寸
+            width: 7
+            height: 7
+            #命中效果
+            hitEffect: flakExplosion
+            #命中音效
+            hitSound: shockBullet
+            #命中音量
+            hitSoundVolume: 0.2
+            #击退
+            knockback: 0.2
+            #闪电
+            lightning: 2
+            #闪电伤害
+            lightningDamage: 25
+            #闪电颜色
+            lightningColor: f9c27a
+            #范围伤害
+            splashDamage: 25
+            #伤害半径
+            splashDamageRadius: 20
+        }
+        #爆裂变角
+        fragRandomSpread: 30
+        #爆裂数量
+        fragBullets: 3
+        #爆裂弹速
+        fragVelocityMin: 0.5
+        #爆裂移位
+        fragOffsetMax: 1
+        #击退
+        knockback: 0.6
+        #闪电
+        lightning: 3
+        #闪电伤害
+        lightningDamage: 50
+        #闪电长度
+        lightningLength: 7
+        #闪电颜色
+        lightningColor: f9c27a
+        #范围伤害
+        splashDamage: 50
+        #伤害半径
+        splashDamageRadius: 40
+    }
+    不稳化合物: {
+        #类型
+        type: BasicBulletType
+        #伤害
+        damage: 80
+        #速度
+        speed: 6
+        #尺寸
+        width: 10
+        height: 12
+        #颜色
+        frontColor: ffffa3
+        backColor: ccffd0
+        #命中颜色
+        hitColor: e6ffba
+        #命中效果
+        hitEffect: hitBulletColor
+        #消失效果
+        despawnEffect: hitBulletColor
+        #击退
+        knockback: 1
+        #范围伤害
+        splashDamage: 50
+        #伤害半径
+        splashDamageRadius: 25
+        #穿透
+        pierceCap: 4
+    }
+    铀: {
+        #类型
+        type: FlakBulletType
+        #伤害
+        damage: 20
+        #速度
+        speed: 6
+        #颜色
+        frontColor: ffffff
+        backColor: beed9b
+        #命中地面
+        collidesGround: true
+        #命中效果
+        hitEffect: {
+            #类型
+            type: ExplosionEffect
+            #颜色
+            waveColor: beed9b
+            sparkColor: beed9b
+            #波半径
+            waveRad: 30
+        }
+        #命中音效
+        hitSound: explosion
+        #消失效果
+        despawnEffect: hitBulletColor
+        #误差
+        inaccuracy: 2
+        #击退
+        knockback: 0.8
+        #范围伤害
+        splashDamage: 325
+        #伤害半径
+        splashDamageRadius: 30
+    }
+    铥: {
+        #类型
+        type: BasicBulletType
+        #伤害
+        damage: 50
+        #速度
+        speed: 6
+        #尺寸
+        width: 10
+        height: 12
+        #颜色
+        frontColor: ffffff
+        backColor: a7f3cb
+        #命中颜色
+        hitColor: a7f3cb
+        #命中效果
+        hitEffect: hitBulletColor
+        #消失效果
+        despawnEffect: hitBulletColor
+        #击退
+        knockback: 0.7
+        #穿透
+        pierceCap: 2
+    }
+    琥珀金: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 30
+        #伤害
+        damage: 80
+        #速度
+        speed: 12
+        #尺寸
+        width: 4.5
+        height: 35
+        #射击效果
+        shootEffect: shootScepterSecondary
+        #命中效果
+        hitEffect: hitScepterSecondary
+        #缩放
+        shrinkX: 0.6
+        shrinkY: 0
+        #缩放函数
+        shrinkInterp: slope
+        #击退
+        knockback: 1
+        #增加范围
+        rangeChange: 120
+        #穿透
+        pierceCap: 3
+        #重装乘数
+        reloadMultiplier: 0.5
+    }
+    磁晶核: {
+        #类型
+        type: EmpBulletType
+        #伤害
+        damage: 25
+        #速度
+        speed: 6
+        #半径
+        radius: 60
+        #尺寸
+        width: 10
+        height: 12
+        #颜色
+        frontColor: ffffff
+        backColor: 8deebb
+        #命中颜色
+        hitColor: 8deebb
+        #命中效果
+        hitEffect: hitBulletColor
+        #消失效果
+        despawnEffect: hitBulletColor
+        #连锁效果
+        chainEffect: [chainLightning,
+        {
+            #类型
+            type: SoundEffect
+            #音效
+            sound: shockBullet
+            #效果
+            effect: hitBulletColor
+        }]
+        #附加效果
+        applyEffect: hitBulletColor
+        #电网效果
+        hitPowerEffect: hitBulletColor
+        #电网伤害
+        powerDamageScl: 1
+        #单位伤害
+        unitDamageScl: 2
+        #加速
+        timeIncrease: 0
+        #电网减速
+        powerSclDecrease: 1
+        #拖尾尺寸
+        trailLength: 5
+        #拖尾颜色
+        trailColor: 8deebb
+        #击退
+        knockback: 0.3
+        #默认设置
+        setDefaults: false
+        #消失命中
+        despawnHit: false
+        #集束弹
+        fragBullet:  {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 50
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #召唤单位
+            despawnUnit: 伤害与修复
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂弹数
+        fragBullets: 1
+        #消失分裂
+        fragOnDespawn: false
+        #穿透
+        pierce: true
+        pierceBuilding: true
+        #反弹
+        reflectable: false
+        #装弹乘数
+        ammoMultiplier: 40
+    }
+}
+#分类
+category: turret
+#建造材料
+requirements: [
+    铁/350
+    钢/300
+    thorium/250
+    致密合金/175
+    surge-alloy/250
+]
+#消耗
+consumes: {
+    #冷却剂
+    coolant: {
+        #用量
+        amount: 0.5
+    }
+}
+#免解锁
+alwaysUnlocked: true

@@ -1,0 +1,204 @@
+#名称
+name: 干扰
+#介绍
+description: 中型炮塔，使用干扰激光持续压制目标
+#尺寸
+size: 2
+#类型
+type: ContinuousLiquidTurret
+#生命
+health: 1320
+#射击音效
+shootSound: none
+#射击音效
+loopSound: none
+#射击震动
+shake: 0
+#范围
+range: 400
+#误差
+inaccuracy: 0
+#后坐力
+recoil: 0
+#射击口
+shootY: 3
+#优先射击
+unitSort: strongest
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#射击效果
+shootEffect: none
+#烟雾效果
+smokeEffect: none
+#绘制
+drawer: {
+    #类型
+    type: DrawTurret
+    #底座更换
+    basePrefix: reinforced-
+}
+#弹药
+ammoTypes: {
+    water: {
+        #类型
+        type: PointLaserBulletType
+        #伤害
+        damage: 30
+        #激光效果
+        beamEffect: none
+        #幅度
+        oscMag: 0.1
+        #贴图
+        sprite: v4拓展-干扰-laser
+        #附加状态
+        status: v4拓展-压制
+        #装弹乘数
+        ammoMultiplier: 0.2
+    }
+    液氮: {
+        #类型
+        type: PointLaserBulletType
+        #伤害
+        damage: 5
+        #激光效果
+        beamEffect: none
+        #幅度
+        oscMag: 0.1
+        #贴图
+        sprite: v4拓展-干扰-laser
+        #默认设置
+        setDefaults: false
+        #消失命中
+        despawnHit: false
+        #集束弹
+        fragBullet: {
+            #类型
+            type: EmpBulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 5
+            #半径
+            radius: 90
+            #命中颜色
+            hitColor: e5d0a9
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #连锁效果
+            chainEffect: [chainLightning, {
+                #类型
+                type: SoundEffect
+                #音效
+                sound: shockBullet
+                #效果
+                effect: hitBulletColor
+            }]
+            #附加效果
+            applyEffect: hitBulletColor
+            #电网效果
+            hitPowerEffect: hitBulletColor
+            #电网伤害
+            powerDamageScl: 1
+            #单位伤害
+            unitDamageScl: 1
+            #加速
+            timeIncrease: 0
+            #电网减速
+            powerSclDecrease: 1
+            #伤害半径
+            splashDamageRadius: 90
+            #附加状态
+            status: v4拓展-压制
+        }
+        #爆裂数量
+        fragBullets: 1
+        #附加状态
+        status: v4拓展-压制
+        #装弹乘数
+        ammoMultiplier: 0.2
+    }
+    未知气体: {
+        #类型
+        type: PointLaserBulletType
+        #伤害
+        damage: 30
+        #激光效果
+        beamEffect: none
+        #幅度
+        oscMag: 0.1
+        #贴图
+        sprite: v4拓展-干扰-laser
+        #默认设置
+        setDefaults: false
+        #消失命中
+        despawnHit: false
+        #集束弹
+        fragBullet: {
+            #类型
+            type: EmpBulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 30
+            #半径
+            radius: 120
+            #命中颜色
+            hitColor: e5d0a9
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #连锁效果
+            chainEffect: [chainLightning, {
+                #类型
+                type: SoundEffect
+                #音效
+                sound: shockBullet
+                #效果
+                effect: hitBulletColor
+            }]
+            #附加效果
+            applyEffect: hitBulletColor
+            #电网效果
+            hitPowerEffect: hitBulletColor
+            #电网伤害
+            powerDamageScl: 1
+            #单位伤害
+            unitDamageScl: 1
+            #加速
+            timeIncrease: 0
+            #电网减速
+            powerSclDecrease: 1
+            #附加状态
+            status: v4拓展-压制
+            #状态时长
+            statusDuration: 3600
+        }
+        #爆裂数量
+        fragBullets: 1
+        #附加状态
+        status: v4拓展-压制
+        #装弹乘数
+        ammoMultiplier: 33
+    }
+}
+#分类
+category: turret
+#建造材料
+requirements: [
+    铁/50
+    碳化硅/100
+    silicon/90
+    铂金/20
+]
+#消耗
+consumes: {
+    #电力
+    power: 6
+}
+#免解锁
+alwaysUnlocked: true

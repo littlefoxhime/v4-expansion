@@ -1,0 +1,317 @@
+#名称
+name: 扩散
+#介绍
+description: 大型炮塔，发射大量子弹击退目标
+#尺寸
+size: 3
+#类型
+type: ItemTurret
+#单格生命
+scaledHealth: 210
+#重装
+reload: 30
+#射击音效
+shootSound: shootDiffuse
+#范围
+range: 125
+#后坐力
+recoil: 2
+#误差
+inaccuracy: 0.2
+#转速
+rotateSpeed: 3
+#射锥
+shootCone: 40
+#射击位置
+shootY: 5
+#随机速度
+velocityRnd: 0.17
+#射击使用弹药
+ammoPerShot: 3
+#弹药容量
+maxAmmo: 30
+#冷却加速
+coolantMultiplier: 15
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#射击
+shoot: {
+    #类型
+    type: ShootSpread
+    #射击数
+    shots: 15
+    #平分角
+    spread: 4
+}
+#绘制
+drawer: {
+    #类型
+    type: DrawTurret
+    #底座更换
+    basePrefix: reinforced-
+    #部件
+    parts: [{
+        #类型
+        type: RegionPart
+        #热色
+        heatColor: ff0000
+        #贴图
+        suffix: -front
+        #镜像
+        mirror: true
+        #移动
+        moveRot: -10
+        moves: [{
+            #位置
+            x: 0
+            y: -3
+            rot: -5
+            #进程
+            progress: recoil
+        }]
+        #进程
+        progress: warmup
+    }]
+}
+#弹药
+ammoTypes: {
+    铁: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 20
+        #伤害
+        damage: 48.75
+        #速度
+        speed: 8
+        #尺寸
+        width: 25
+        height: 20
+        #碰撞箱
+        hitSize: 7
+        #颜色
+        frontColor: ffffff
+        backColor: debba4
+        #射击效果
+        shootEffect: shootBigColor
+        #烟雾效果
+        smokeEffect: shootSmokeSquareSparse
+        #命中颜色
+        hitColor: debba4
+        #命中效果
+        hitEffect: hitSquaresColor
+        #消失效果
+        despawnEffect: hitSquaresColor
+        #拖尾尺寸
+        trailWidth: 6
+        trailLength: 3
+        #拖尾颜色
+        trailColor: debba4
+        #击退
+        knockback: 3.5
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+    银: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 20
+        #伤害
+        damage: 48.75
+        #速度
+        speed: 8
+        #尺寸
+        width: 25
+        height: 20
+        #碰撞箱
+        hitSize: 7
+        #颜色
+        frontColor: ffffff
+        backColor: b4b4cc
+        #射击效果
+        shootEffect: shootBigColor
+        #烟雾效果
+        smokeEffect: shootSmokeSquareSparse
+        #命中颜色
+        hitColor: b4b4cc
+        #命中效果
+        hitEffect: hitSquaresColor
+        #消失效果
+        despawnEffect: hitSquaresColor
+        #拖尾尺寸
+        trailWidth: 6
+        trailLength: 3
+        #拖尾颜色
+        trailColor: b4b4cc
+        #击退
+        knockback: 4
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+    铂金: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 20
+        #伤害
+        damage: 30.75
+        #速度
+        speed: 8
+        #尺寸
+        width: 25
+        height: 20
+        #碰撞箱
+        hitSize: 7
+        #颜色
+        frontColor: ffffff
+        backColor: b5c2d9
+        #射击效果
+        shootEffect: shootBigColor
+        #烟雾效果
+        smokeEffect: shootSmokeSquareSparse
+        #命中颜色
+        hitColor: b5c2d9
+        #命中效果
+        hitEffect: hitSquaresColor
+        #消失效果
+        despawnEffect: hitSquaresColor
+        #拖尾尺寸
+        trailWidth: 6
+        trailLength: 3
+        #拖尾颜色
+        trailColor: b5c2d9
+        #击退
+        knockback: 5
+        #装弹乘数
+        ammoMultiplier: 30
+    }
+    致密合金: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 20
+        #伤害
+        damage: 97.5
+        #速度
+        speed: 8
+        #尺寸
+        width: 25
+        height: 20
+        #碰撞箱
+        hitSize: 7
+        #颜色
+        frontColor: ffffff
+        backColor: b2c6d2
+        #射击效果
+        shootEffect: shootBigColor
+        #烟雾效果
+        smokeEffect: shootSmokeSquareSparse
+        #命中颜色
+        hitColor: b2c6d2
+        #命中效果
+        hitEffect: hitSquaresColor
+        #消失效果
+        despawnEffect: hitSquaresColor
+        #拖尾尺寸
+        trailWidth: 6
+        trailLength: 3
+        #拖尾颜色
+        trailColor: b2c6d2
+        #击退
+        knockback: 3
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+    plastanium: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 20
+        #伤害
+        damage: 26.25
+        #速度
+        speed: 8
+        #尺寸
+        width: 25
+        height: 20
+        #碰撞箱
+        hitSize: 7
+        #颜色
+        frontColor: fffac6
+        backColor: d8d97f
+        #射击效果
+        shootEffect: shootBigColor
+        #烟雾效果
+        smokeEffect: shootSmokeSquareSparse
+        #命中颜色
+        hitColor: d8d97f
+        #命中效果
+        hitEffect: hitSquaresColor
+        #消失效果
+        despawnEffect: hitSquaresColor
+        #拖尾尺寸
+        trailWidth: 6
+        trailLength: 3
+        #拖尾颜色
+        trailColor: d8d97f
+        #击退
+        knockback: 4
+    }
+    铀: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 20
+        #伤害
+        damage: 67.5
+        #速度
+        speed: 8
+        #尺寸
+        width: 25
+        height: 20
+        #碰撞箱
+        hitSize: 7
+        #颜色
+        frontColor: ffffff
+        backColor: beed9b
+        #射击效果
+        shootEffect: shootBigColor
+        #烟雾效果
+        smokeEffect: shootSmokeSquareSparse
+        #命中颜色
+        hitColor: beed9b
+        #命中效果
+        hitEffect: hitSquaresColor
+        #消失效果
+        despawnEffect: hitSquaresColor
+        #拖尾尺寸
+        trailWidth: 6
+        trailLength: 3
+        #拖尾颜色
+        trailColor: beed9b
+        #击退
+        knockback: 2.5
+    }
+}
+#分类
+category: turret
+#建造材料
+requirements: [
+    碳化硅/150
+    铁/100
+    silicon/200
+    graphite/200
+]
+#消耗
+consumes: {
+    #冷却剂
+    coolant: {
+        #用量
+        amount: 0.25
+    }
+}
+#免解锁
+alwaysUnlocked: true

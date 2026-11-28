@@ -1,0 +1,578 @@
+#名称
+name: 损毁
+#介绍
+description: 改进了范围与对空，发射远程导弹的大型炮塔
+#尺寸
+size: 4
+#类型
+type: ItemTurret
+#生命
+health: 5000
+#重装
+reload: 600
+#射击音效
+shootSound: shootScathe
+#射击震动
+shake: 0
+#范围
+range: 1500
+#后坐力
+recoil: 0
+#转速
+rotateSpeed: 1
+#射锥
+shootCone: 1
+#射击位置
+shootY: 0
+#最低预热
+minWarmup: 0.94
+#预热速度
+shootWarmupSpeed: 0.03
+#维持预热
+warmupMaintainTime: 120
+#射击使用弹药
+ammoPerShot: 25
+#弹药容量
+maxAmmo: 100
+#迷雾视野范围乘数
+fogRadiusMultiplier: 0.3
+#预测轨迹
+predictTarget: false
+#优先射击
+unitSort: strongest
+#冷却加速
+coolantMultiplier: 15
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#绘制
+drawer: {
+    #类型
+    type: DrawTurret
+    #底座更换
+    basePrefix: reinforced-
+    #部件
+    parts: [{
+        #类型
+        type: RegionPart
+        #贴图
+        suffix: -blade-ii
+        #镜像
+        mirror: true
+        #移动
+        moveX: 7
+        #进程
+        progress: warmup
+    }
+    {
+        #类型
+        type: RegionPart
+        #贴图
+        suffix: -blade-i
+        #镜像
+        mirror: true
+        #移动
+        moveX: 3
+        #进程
+        progress: warmup
+    }
+    {
+        #类型
+        type: RegionPart
+        #贴图
+        suffix: -mid
+        #镜像
+        mirror: false
+    }
+    {
+        #类型
+        type: RegionPart
+        #贴图
+        suffix: -blade
+        #镜像
+        mirror: true
+        #移动
+        moveX: 1.8
+        #进程
+        progress: warmup
+        #热进程
+        heatProgress: {
+            #类型
+            type: warmup
+            #操作
+            op: sin
+            #频率
+            scl: 30
+            #幅度
+            mag: 0.5
+        }
+        #子部件
+        children: [{
+            #类型
+            type: RegionPart
+            #贴图
+            suffix: -side
+            #镜像
+            mirror: true
+            #移动
+            moveY: -10
+            #颜色
+            heatColor: ff0000
+            #进程
+            progress: recoil
+            #热进程
+            heatProgress: recoil
+        }]
+    }]
+    #弹药部件
+    ammoParts: {
+        琥珀金: [{
+            #类型
+            type: RegionPart
+            #贴图
+            name: v4拓展-导弹-琥珀金
+            #轮廓
+            outline: false
+            #镜像
+            mirror: false
+            #下方
+            under: true
+            #层级移位
+            layerOffset: -0.01
+            #颜色
+            color: ffffff
+            colorTo: ffffff00
+            #进程
+            progress: reload
+        }]
+        铂金: [{
+            #类型
+            type: RegionPart
+            #贴图
+            name: v4拓展-导弹-铂金
+            #轮廓
+            outline: false
+            #镜像
+            mirror: false
+            #下方
+            under: true
+            #层级移位
+            layerOffset: -0.01
+            #颜色
+            color: ffffff
+            colorTo: ffffff00
+            #进程
+            progress: reload
+        }]
+        铀: [{
+            #类型
+            type: RegionPart
+            #贴图
+            name: v4拓展-导弹-铀
+            #轮廓
+            outline: false
+            #镜像
+            mirror: false
+            #下方
+            under: true
+            #层级移位
+            layerOffset: -0.01
+            #颜色
+            color: ffffff
+            colorTo: ffffff00
+            #进程
+            progress: reload
+        }]
+        铥: [{
+            #类型
+            type: RegionPart
+            #贴图
+            name: v4拓展-导弹-铥
+            #轮廓
+            outline: false
+            #镜像
+            mirror: false
+            #下方
+            under: true
+            #层级移位
+            layerOffset: -0.01
+            #颜色
+            color: ffffff
+            colorTo: ffffff00
+            #进程
+            progress: reload
+        }]
+        磁晶核: [{
+            #类型
+            type: RegionPart
+            #贴图
+            name: v4拓展-导弹-磁晶核
+            #轮廓
+            outline: false
+            #镜像
+            mirror: false
+            #下方
+            under: true
+            #层级移位
+            layerOffset: -0.01
+            #颜色
+            color: ffffff
+            colorTo: ffffff00
+            #进程
+            progress: reload
+        }]
+        不稳化合物: [{
+            #类型
+            type: RegionPart
+            #贴图
+            name: scathe-missile
+            #轮廓
+            outline: false
+            #镜像
+            mirror: false
+            #下方
+            under: true
+            #层级移位
+            layerOffset: -0.01
+            #颜色
+            color: ffffff
+            colorTo: ffffff00
+            #进程
+            progress: reload
+        }]
+        未知物质: [{
+            #类型
+            type: RegionPart
+            #贴图
+            name: scathe-missile-phase
+            #轮廓
+            outline: false
+            #镜像
+            mirror: false
+            #下方
+            under: true
+            #层级移位
+            layerOffset: -0.01
+            #颜色
+            color: ffffff
+            colorTo: ffffff00
+            #进程
+            progress: reload
+        }]
+    }
+}
+#弹药
+ammoTypes: {
+    琥珀金: {
+        #类型
+        type: BulletType
+        #射击效果
+        shootEffect: none
+        #命中颜色
+        hitColor: fbd367
+        #烟雾效果
+        smokeEffect: shootSmokeMissileColor
+        #瞄准导弹
+        targetMissiles: false
+        #召唤单位
+        spawnUnit: 导弹-琥珀金
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+    铂金: {
+        #类型
+        type: BulletType
+        #射击效果
+        shootEffect: none
+        #命中颜色
+        hitColor: b5c2d9
+        #烟雾效果
+        smokeEffect: shootSmokeMissileColor
+        #瞄准导弹
+        targetMissiles: false
+        #召唤单位
+        spawnUnit: 导弹-铂金
+        #装弹乘数
+        ammoMultiplier: 5
+    }
+    铀: {
+        #类型
+        type: BulletType
+        #射击效果
+        shootEffect: none
+        #命中颜色
+        hitColor: beed9b
+        #烟雾效果
+        smokeEffect: shootSmokeMissileColor
+        #瞄准导弹
+        targetMissiles: false
+        #召唤单位
+        spawnUnit: 导弹-铀
+        #装弹乘数
+        ammoMultiplier: 5
+    }
+    铥: {
+        #类型
+        type: BulletType
+        #射击效果
+        shootEffect: none
+        #命中颜色
+        hitColor: a7f3cb
+        #烟雾效果
+        smokeEffect: shootSmokeMissileColor
+        #瞄准导弹
+        targetMissiles: false
+        #召唤单位
+        spawnUnit: 导弹-铥
+        #装弹乘数
+        ammoMultiplier: 5
+    }
+    磁晶核: {
+        #类型
+        type: BulletType
+        #射击效果
+        shootEffect: none
+        #命中颜色
+        hitColor: 8deebb
+        #烟雾效果
+        smokeEffect: shootSmokeMissileColor
+        #瞄准导弹
+        targetMissiles: false
+        #召唤单位
+        spawnUnit: 导弹-磁晶核
+        #装弹乘数
+        ammoMultiplier: 5
+    }
+    不稳化合物: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 375
+        #伤害
+        damage: 2000
+        #速度
+        speed: 4
+        #尺寸
+        width: 15
+        height: 20
+        #碰撞箱
+        hitSize: 12
+        #颜色
+        frontColor: ffffff
+        backColor: e6ffba
+        #射击效果
+        shootEffect: shootBigColor
+        #烟雾效果
+        smokeEffect: shootSmokeMissileColor
+        #命中颜色
+        hitColor: e6ffba
+        #命中音效
+        hitSound: explosionMissile
+        #命中效果
+        hitEffect: [massiveExplosion,scatheExplosion,scatheLight,
+        {
+            #类型
+            type: WaveEffect
+            #寿命
+            lifetime: 10
+            #尺寸
+            sizeTo: 130
+            #描边
+            strokeFrom: 4
+        }]
+        #消失效果
+        despawnEffect: none
+        #瞄准导弹
+        targetMissiles: false
+        #集束弹
+        fragBullet: {
+            #类型
+            type: ArtilleryBulletType
+            #寿命
+            lifetime: 23
+            #伤害
+            damage: 32
+            #速度
+            speed: 3.4
+            #尺寸
+            width: 18
+            height: 18
+            #颜色
+            frontColor: ffffff
+            backColor: e6ffba
+            #拖尾颜色
+            trailColor: e6ffba
+            #命中颜色
+            hitColor: e6ffba
+            #拖尾尺寸
+            trailLength: 20
+            trailWidth: 3.5
+            #拖尾效果
+            trailEffect: none
+            #拖动
+            drag: 0.02
+            #命中效果
+            hitEffect: massiveExplosion
+            #消失效果
+            despawnEffect: scatheSlash
+            #烟雾效果
+            smokeEffect: shootBigSmoke2
+            #消失震动
+            despawnShake: 7
+            #击退
+            knockback: 0.8
+            #撞击建筑
+            collidesTiles: false
+            #撞击空中
+            collidesAir: true
+            #范围伤害
+            splashDamage: 164
+            #伤害半径
+            splashDamageRadius: 56
+            #闪电
+            lightning: 4
+            #闪电伤害
+            lightningDamage: 25
+            #闪电长度
+            lightningLength: 6
+            #光半径
+            lightRadius: 30
+            #光颜色
+            lightColor: e6ffba
+            #光亮
+            lightOpacity: 0.5
+        }
+        #爆裂弹数
+        fragBullets: 10
+        #爆裂寿命
+        fragLifeMin: 0.1
+        #拖尾效果
+        trailEffect: {
+            #类型
+            type: WrapEffect
+            #效果
+            effect: missileTrailSmoke
+            #颜色
+            color: bfcca966
+        }
+        #拖尾间隔
+        trailInterval: 7
+        #拖尾尺寸
+        trailWidth: 3
+        trailLength: 18
+        #拖尾颜色
+        trailColor: e6ffba
+        #追踪功率
+        homingPower: 0.01
+        #追踪范围
+        homingRange: 500
+        #追踪延迟
+        homingDelay: 10
+        #最大倍伤
+        maxDamageFraction: 0.01
+        #建筑倍伤
+        buildingDamageMultiplier: 0.01
+        #贴图
+        sprite: missile-large
+        #缩放
+        shrinkX: 0
+        shrinkY: 0
+        #吸收
+        absorbable: false
+        #反弹
+        reflectable: false
+        #装弹乘数
+        ammoMultiplier: 5
+    }
+    未知物质: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 375
+        #伤害
+        damage: Infinity
+        #速度
+        speed: 4
+        #尺寸
+        width: 15
+        height: 20
+        #碰撞箱
+        hitSize: 12
+        #颜色
+        frontColor: ffffff
+        backColor: ece1c7
+        #射击效果
+        shootEffect: shootBigColor
+        #烟雾效果
+        smokeEffect: shootSmokeMissileColor
+        #命中颜色
+        hitColor: ece1c7
+        #命中效果
+        hitEffect: titanExplosionFrag
+        #消失效果
+        despawnEffect: none
+        #瞄准导弹
+        targetMissiles: false
+        #拖尾效果
+        trailEffect: {
+            #类型
+            type: WrapEffect
+            #效果
+            effect: missileTrailSmoke
+            #颜色
+            color: c2bdb066
+        }
+        #拖尾间隔
+        trailInterval: 7
+        #拖尾尺寸
+        trailWidth: 3
+        trailLength: 18
+        #拖尾颜色
+        trailColor: ece1c7
+        #追踪功率
+        homingPower: 0.01
+        #追踪范围
+        homingRange: 500
+        #追踪延迟
+        homingDelay: 10
+        #贴图
+        sprite: missile-large
+        #缩放
+        shrinkX: 0
+        shrinkY: 0
+        #穿透
+        pierceCap: 5
+        #穿甲
+        pierceArmor: true
+        #拦截
+        hittable: false
+        #吸收
+        absorbable: false
+        #反弹
+        reflectable: false
+        #装弹乘数
+        ammoMultiplier: 5
+    }
+}
+#分类
+category: turret
+#建造材料
+requirements: [
+    silicon/450
+    graphite/400
+    碳化硅/500
+    钢/100
+    致密合金/200
+    铂金/100
+]
+#消耗
+consumes: {
+    #冷却剂
+    coolant: {
+        #用量
+        amount: 0.25
+    }
+}
+#免解锁
+alwaysUnlocked: true

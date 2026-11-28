@@ -1,0 +1,1181 @@
+#名称
+name: 流光
+#介绍
+description: 小型炮塔，快速射击子弹
+#生命
+health: 325
+#类型
+type: LiquidTurret
+#重装
+reload: 6
+#射击音效
+shootSound: shootLaser
+#循环音效
+loopSound: none
+#射击震动
+shake: 0
+#范围
+range: 160
+#后坐力
+recoil: 0
+#射击口
+shootY: 3
+#烟雾效果
+smokeEffect: shootSmallSmoke
+#优先射击
+unitSort: strongest
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#液体容量
+liquidCapacity: 50
+#灭火
+extinguish: false
+#优先级
+priority: -3
+#建造速度乘数
+buildCostMultiplier: 0.2
+#弹药
+ammoTypes: {
+    water: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 17
+        #伤害
+        damage: 25
+        #速度
+        speed: 10
+        #尺寸
+        width: 5
+        height: 12
+        #拖尾尺寸
+        trailWidth: 1.3
+        trailLength: 4
+        #拖尾颜色
+        trailColor: f9c27a
+        #颜色
+        frontColor: fff8e8
+        backColor: f9c27a
+        #命中颜色
+        hitColor: f9c27a
+        #命中效果
+        hitEffect: hitBulletColor
+        #消失效果
+        despawnEffect: hitBulletColor
+        #误差
+        inaccuracy: 3
+        #击退
+        knockback: 0.5
+        #穿透数
+        pierceCap: 3
+        #装弹显示
+        displayAmmoMultiplier: false
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+    未知气体: {
+        #类型
+        type: BulletType
+        #寿命
+        lifetime: 0
+        #伤害
+        damage: 0
+        #速度
+        speed: 4
+        #命中效果
+        hitEffect: none
+        #消失效果
+        despawnEffect: none
+        #集束弹
+        fragBullet: {
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 100
+            #伤害
+            damage: 5
+            #速度
+            speed: 4
+            #尺寸
+            width: 5
+            height: 12
+            #拖尾尺寸
+            trailWidth: 1.3
+            trailLength: 4
+            #拖尾颜色
+            trailColor: ece1c7
+            #颜色
+            frontColor: ffffff
+            backColor: ece1c7
+            #命中颜色
+            hitColor: ece1c7
+            #命中效果
+            hitEffect: hitBulletColor
+            #消失效果
+            despawnEffect: hitBulletColor
+            #追踪功率
+            homingPower: 0.1
+            #追踪延迟
+            homingDelay: 20
+            #附加状态
+            status: {
+                #名称
+                name: 削弱
+                #生命乘数
+                healthMultiplier: 0.001
+                #伤害乘数
+                damageMultiplier: 0.001
+                #显示
+                show: false
+            }
+            #拦截
+            hittable: false
+            #吸收
+            absorbable: false
+            #反弹
+            reflectable: false
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂数量
+        fragBullets: 1
+        #爆裂弹速
+        fragVelocityMin: 1
+        #爆裂移位
+        fragOffsetMax: 1
+        #瞄准建筑
+        targetBlocks: false
+        #装弹显示
+        displayAmmoMultiplier: false
+        #装弹乘数
+        ammoMultiplier: 30
+        #增加范围
+        rangeChange: 240
+    }
+    岩浆: {
+        #类型
+        type: BulletType
+        #寿命
+        lifetime: 0
+        #伤害
+        damage: 0
+        #速度
+        speed: 4
+        #命中效果
+        hitEffect: none
+        #消失效果
+        despawnEffect: {
+            #跟随旋转
+            followParent: false
+            #寿命
+            lifetime: 15
+            #扩散
+            length: 15
+            #粒子数
+            particles: 25
+            #锥度
+            cone: 15
+            #尺寸
+            sizeFrom: 2
+            sizeTo: 0
+            #颜色
+            colorFrom: ffcc00
+            colorTo: ffcc00
+            #扩散函数
+            interp: pow3Out
+            #变化函数
+            sizeInterp: pow2In
+        }
+        #集束弹
+        fragBullet: {
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 64
+            #伤害
+            damage: 10
+            #速度
+            speed: 2.5
+            #尺寸
+            width: 5
+            height: 5
+            #颜色
+            frontColor: ffcc00
+            backColor: ffa500
+            #命中颜色
+            hitColor: ffa500
+            #命中效果
+            hitEffect: hitBulletColor
+            #消失效果
+            despawnEffect: hitBulletColor
+            #击退
+            knockback: 0.1
+        }
+        #爆裂变角
+        fragRandomSpread: 15
+        #爆裂数量
+        fragBullets: 25
+        #爆裂弹速
+        fragVelocityMin: 0.8
+        #爆裂移位
+        fragOffsetMax: 20
+        #装弹显示
+        displayAmmoMultiplier: false
+        #装弹乘数
+        ammoMultiplier: 0.5
+    }
+    slag: {
+        #类型
+        type: BulletType
+        #寿命
+        lifetime: 0
+        #伤害
+        damage: 0
+        #速度
+        speed: 4
+        #命中效果
+        hitEffect: none
+        #消失效果
+        despawnEffect: none
+        #误差
+        inaccuracy: 45
+        #集束弹
+        fragBullet: {
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 55
+            #伤害
+            damage: 25
+            #速度
+            speed: 1
+            #阻力
+            drag: 0.05
+            #尺寸
+            width: 5
+            height: 5
+            #颜色
+            frontColor: ffcd66
+            backColor: ffa166
+            #命中颜色
+            hitColor: ffa166
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #缩放
+            shrinkY: 0
+            #集束弹
+                fragBullet: {
+                #类型
+                type: BasicBulletType
+                #寿命
+                lifetime: 55
+                #伤害
+                damage: 25
+                #速度
+                speed: 1
+                #阻力
+                drag: -0.03
+                #尺寸
+                width: 5
+                height: 5
+                #颜色
+                frontColor: ffcd66
+                backColor: ffa166
+                #命中颜色
+                hitColor: ffa166
+                #命中效果
+                hitEffect: hitBulletColor
+                #消失效果
+                despawnEffect: hitBulletColor
+                #缩放
+                shrinkY: -1
+                #拖尾尺寸
+                trailWidth: 1
+                trailLength: 10
+                #拖尾颜色
+                trailColor: ffa166
+                #击退
+                knockback: 0.1
+                #追踪功率
+                homingPower: 0.1
+                #追踪范围
+                homingRange: 100
+            }
+            #爆裂变角
+            fragRandomSpread: 0
+            #爆裂数量
+            fragBullets: 1
+            #爆裂弹速
+            fragVelocityMin: 1
+            #爆裂移位
+            fragOffsetMax: 1
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂数量
+        fragBullets: 1
+        #爆裂弹速
+        fragVelocityMin: 1
+        #爆裂移位
+        fragOffsetMax: 1
+        #重装乘数
+        reloadMultiplier: 3
+        #装弹显示
+        displayAmmoMultiplier: false
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+    生质液: {
+        #类型
+        type: MultiBulletType
+        #伤害
+        damage: 20
+        #速度
+        speed: 4
+        #子弹
+        bullets: [{
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: {
+                #跟随旋转
+                followParent: false
+                #寿命
+                lifetime: 15
+                #扩散
+                length: 15
+                #粒子数
+                particles: 25
+                #锥度
+                cone: 15
+                #尺寸
+                sizeFrom: 2
+                sizeTo: 0
+                #颜色
+                colorFrom: f6e096
+                colorTo: c0c0c0
+                #扩散函数
+                interp: pow3Out
+                #变化函数
+                sizeInterp: pow2In
+            }
+            #集束弹
+            fragBullet: {
+                #类型
+                type: BasicBulletType
+                #寿命
+                lifetime: 50
+                #伤害
+                damage: 20
+                #速度
+                speed: 3
+                #尺寸
+                width: 7
+                height: 7
+                #命中效果
+                hitEffect: blastExplosion
+                #命中音效
+                hitSound: explosion
+                #贴图
+                sprite: item-blast-compound
+                #缩放
+                shrinkX: 0
+                shrinkY: 0
+                #击退
+                knockback: 0.8
+                #范围伤害
+                splashDamage: 15
+                #伤害半径
+                splashDamageRadius: 15
+                #附加状态
+                status: blasted
+                #状态时长
+                statusDuration:  60
+                #拦截
+                hittable: false
+                #吸收
+                absorbable: false
+                #反弹
+                reflectable: false
+            }
+            #爆裂变角
+            fragRandomSpread: 15
+            #爆裂数量
+            fragBullets: 1
+            #爆裂寿命
+            fragLifeMin: 1
+            #爆裂弹速
+            fragVelocityMin: 1
+            #爆裂移位
+            fragOffsetMin: 10
+            fragOffsetMax: 10
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #集束弹
+            fragBullet: {
+                #类型
+                type: BasicBulletType
+                #寿命
+                lifetime: 51
+                #伤害
+                damage: 20
+                #速度
+                speed: 2.9
+                #尺寸
+                width: 7
+                height: 7
+                #贴图
+                sprite: item-pyratite
+                #缩放
+                shrinkX: 0
+                shrinkY: 0
+                #击退
+                knockback: 0.8
+                #附加状态
+                status: burning
+                #拦截
+                hittable: false
+                #吸收
+                absorbable: false
+                #反弹
+                reflectable: false
+            }
+            #爆裂变角
+            fragRandomSpread: 15
+            #爆裂数量
+            fragBullets: 1
+            #爆裂寿命
+            fragLifeMin: 1
+            #爆裂弹速
+            fragVelocityMin: 1
+            #爆裂移位
+            fragOffsetMin: 10
+            fragOffsetMax: 10
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #集束弹
+            fragBullet: {
+                #类型
+                type: BasicBulletType
+                #寿命
+                lifetime: 53
+                #伤害
+                damage: 20
+                #速度
+                speed: 2.8
+                #尺寸
+                width: 7
+                height: 7
+                #命中效果
+                hitEffect: flakExplosion
+                #命中音效
+                hitSound: explosion
+                #贴图
+                sprite: item-surge-alloy
+                #缩放
+                shrinkX: 0
+                shrinkY: 0
+                #击退
+                knockback: 0.6
+                #范围伤害
+                splashDamage: 10
+                #伤害半径
+                splashDamageRadius: 15
+                #闪电
+                lightning: 2
+                #闪电伤害
+                lightningDamage: 12
+                #拦截
+                hittable: false
+                #吸收
+                absorbable: false
+                #反弹
+                reflectable: false
+            }
+            #爆裂变角
+            fragRandomSpread: 15
+            #爆裂数量
+            fragBullets: 1
+            #爆裂寿命
+            fragLifeMin: 1
+            #爆裂弹速
+            fragVelocityMin: 1
+            #爆裂移位
+            fragOffsetMin: 10
+            fragOffsetMax: 10
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #集束弹
+            fragBullet: {
+                #类型
+                type: BasicBulletType
+                #寿命
+                lifetime: 55
+                #伤害
+                damage: 20
+                #速度
+                speed: 2.7
+                #尺寸
+                width: 7
+                height: 7
+                #命中效果
+                hitEffect: plasticExplosion
+                #命中音效
+                hitSound: explosion
+                #贴图
+                sprite: item-plastanium
+                #缩放
+                shrinkX: 0
+                shrinkY: 0
+                #击退
+                knockback: 1
+                #范围伤害
+                splashDamage: 10
+                #伤害半径
+                splashDamageRadius: 15
+                #拦截
+                hittable: false
+                #吸收
+                absorbable: false
+                #反弹
+                reflectable: false
+                #集束弹
+                fragBullet: {
+                    #类型
+                    type: BasicBulletType
+                    #寿命
+                    lifetime: 10
+                    #伤害
+                    damage: 15
+                    #速度
+                    speed: 2.5
+                    #尺寸
+                    width: 10
+                    height: 12
+                    #颜色
+                    frontColor: fffac6
+                    backColor: d8d97f
+                    #缩放
+                    shrinkY: 1
+                    #消失效果
+                    despawnEffect: none
+                }
+                #爆裂数量
+                fragBullets: 5
+            }
+            #爆裂变角
+            fragRandomSpread: 15
+            #爆裂数量
+            fragBullets: 1
+            #爆裂寿命
+            fragLifeMin: 1
+            #爆裂弹速
+            fragVelocityMin: 1
+            #爆裂移位
+            fragOffsetMin: 10
+            fragOffsetMax: 10
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #集束弹
+            fragBullet: {
+                #类型
+                type: BasicBulletType
+                #寿命
+                lifetime: 57
+                #伤害
+                damage: 20
+                #速度
+                speed: 2.6
+                #尺寸
+                width: 7
+                height: 7
+                #贴图
+                sprite: item-titanium
+                #缩放
+                shrinkX: 0
+                shrinkY: 0
+                #击退
+                knockback: 0.1
+                #拦截
+                hittable: false
+                #吸收
+                absorbable: false
+                #反弹
+                reflectable: false
+            }
+            #爆裂变角
+            fragRandomSpread: 15
+            #爆裂数量
+            fragBullets: 1
+            #爆裂寿命
+            fragLifeMin: 1
+            #爆裂弹速
+            fragVelocityMin: 1
+            #爆裂移位
+            fragOffsetMin: 10
+            fragOffsetMax: 10
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #集束弹
+            fragBullet: {
+                #类型
+                type: BasicBulletType
+                #寿命
+                lifetime: 60
+                #伤害
+                damage: 20
+                #速度
+                speed: 2.5
+                #尺寸
+                width: 7
+                height: 7
+                #贴图
+                sprite: item-spore-pod
+                #缩放
+                shrinkX: 0
+                shrinkY: 0
+                #附加状态
+                status: tarred
+                #拦截
+                hittable: false
+                #吸收
+                absorbable: false
+                #反弹
+                reflectable: false
+            }
+            #爆裂变角
+            fragRandomSpread: 15
+            #爆裂数量
+            fragBullets: 1
+            #爆裂寿命
+            fragLifeMin: 1
+            #爆裂弹速
+            fragVelocityMin: 1
+            #爆裂移位
+            fragOffsetMin: 10
+            fragOffsetMax: 10
+        }
+        {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #集束弹
+            fragBullet: {
+                #类型
+                type: BasicBulletType
+                #寿命
+                lifetime: 62
+                #伤害
+                damage: 20
+                #速度
+                speed: 2.4
+                #尺寸
+                width: 7
+                height: 7
+                #贴图
+                sprite: item-thorium
+                #缩放
+                shrinkX: 0
+                shrinkY: 0
+                #击退
+                knockback: 0.7
+                #穿透数量
+                pierceCap: 2
+                #拦截
+                hittable: false
+                #吸收
+                absorbable: false
+                #反弹
+                reflectable: false
+            }
+            #爆裂变角
+            fragRandomSpread: 15
+            #爆裂数量
+            fragBullets: 1
+            #爆裂寿命
+            fragLifeMin: 1
+            #爆裂弹速
+            fragVelocityMin: 1
+            #爆裂移位
+            fragOffsetMin: 10
+            fragOffsetMax: 10
+        }]
+        #集束弹
+        fragBullet: {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 20
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂数量
+        fragBullets: 7
+        #爆裂弹速
+        fragVelocityMin: 1
+        #爆裂移位
+        fragOffsetMax: 1
+        #装弹显示
+        displayAmmoMultiplier: false
+        #装弹乘数
+        ammoMultiplier: 0.2
+    }
+    液氮: {
+        #类型
+        type: EmpBulletType
+        #寿命
+        lifetime: 17
+        #伤害
+        damage: 25
+        #半径
+        radius: 60
+        #速度
+        speed: 10
+        #尺寸
+        width: 5
+        height: 12
+        #拖尾尺寸
+        trailWidth: 1.3
+        trailLength: 4
+        #拖尾颜色
+        trailColor: f9c27a
+        #颜色
+        frontColor: fff8e8
+        backColor: f9c27a
+        #命中颜色
+        hitColor: f9c27a
+        #命中效果
+        hitEffect: hitBulletColor
+        #消失效果
+        despawnEffect: hitBulletColor
+        #连锁效果
+        chainEffect: [chainLightning, {
+            #类型
+            type: SoundEffect
+            #音效
+            sound: shockBullet
+            #效果
+            effect: hitBulletColor
+        }]
+        #附加效果
+        applyEffect: hitBulletColor
+        #电网效果
+        hitPowerEffect: hitBulletColor
+        #电网伤害
+        powerDamageScl: 1
+        #单位伤害
+        unitDamageScl: 1
+        #加速
+        timeIncrease: 0
+        #电网减速
+        powerSclDecrease: 1
+        #伤害半径
+        splashDamageRadius: 60
+        #击退
+        knockback: 0.3
+        #穿透
+        pierce: true
+        pierceBuilding: true
+        #装弹显示
+        displayAmmoMultiplier: false
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+    金: {
+        #类型
+        type: MultiBulletType
+        #伤害
+        damage: 25
+        #速度
+        speed: 4
+        #子弹
+        bullets: [{
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 55
+            #伤害
+            damage: 25
+            #速度
+            speed: 3
+            #尺寸
+            width: 5
+            height: 5
+            #颜色
+            frontColor: ffffff
+            backColor: f595be
+            #命中颜色
+            hitColor: f595be
+            #命中效果
+            hitEffect: hitBulletColor
+            #消失效果
+            despawnEffect: hitBulletColor
+            #缩放
+            shrinkY: 0
+            #拖尾尺寸
+            trailWidth: 1
+            trailLength: 5
+            #拖尾颜色
+            trailColor: f595be
+            #追踪功率
+            homingPower: 0.1
+            #追踪范围
+            homingRange: 100
+            #追踪延迟
+            homingDelay: 10
+            #角度
+            angleOffset: 7
+        }
+        {
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 55
+            #伤害
+            damage: 25
+            #速度
+            speed: 3
+            #尺寸
+            width: 5
+            height: 5
+            #颜色
+            frontColor: eeab89
+            backColor: e55454
+            #命中颜色
+            hitColor: ff0000
+            #命中效果
+            hitEffect: hitBulletColor
+            #消失效果
+            despawnEffect: hitBulletColor
+            #缩放
+            shrinkY: 0
+            #拖尾尺寸
+            trailWidth: 1
+            trailLength: 5
+            #拖尾颜色
+            trailColor: e55454
+            #追踪功率
+            homingPower: 0.1
+            #追踪范围
+            homingRange: 100
+            #追踪延迟
+            homingDelay: 10
+            #角度
+            angleOffset: 5
+        }
+        {
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 55
+            #伤害
+            damage: 25
+            #速度
+            speed: 3
+            #尺寸
+            width: 5
+            height: 5
+            #颜色
+            frontColor: ffcc00
+            backColor: ffa500
+            #命中颜色
+            hitColor: ffa500
+            #命中效果
+            hitEffect: hitBulletColor
+            #消失效果
+            despawnEffect: hitBulletColor
+            #缩放
+            shrinkY: 0
+            #拖尾尺寸
+            trailWidth: 1
+            trailLength: 5
+            #拖尾颜色
+            trailColor: ffa500
+            #追踪功率
+            homingPower: 0.1
+            #追踪范围
+            homingRange: 100
+            #追踪延迟
+            homingDelay: 10
+            #角度
+            angleOffset: 3
+        }
+        {
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 55
+            #伤害
+            damage: 25
+            #速度
+            speed: 3
+            #尺寸
+            width: 5
+            height: 5
+            #颜色
+            frontColor: ffffff
+            backColor: f3e979
+            #命中颜色
+            hitColor: f3e979
+            #命中效果
+            hitEffect: hitBulletColor
+            #消失效果
+            despawnEffect: hitBulletColor
+            #缩放
+            shrinkY: 0
+            #拖尾尺寸
+            trailWidth: 1
+            trailLength: 5
+            #拖尾颜色
+            trailColor: f3e979
+            #追踪功率
+            homingPower: 0.1
+            #追踪范围
+            homingRange: 100
+            #追踪延迟
+            homingDelay: 10
+            #角度
+            angleOffset: 1
+        }
+        {
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 55
+            #伤害
+            damage: 25
+            #速度
+            speed: 3
+            #尺寸
+            width: 5
+            height: 5
+            #颜色
+            frontColor: ffffff
+            backColor: 98ffa9
+            #命中颜色
+            hitColor: 98ffa9
+            #命中效果
+            hitEffect: hitBulletColor
+            #消失效果
+            despawnEffect: hitBulletColor
+            #缩放
+            shrinkY: 0
+            #拖尾尺寸
+            trailWidth: 1
+            trailLength: 5
+            #拖尾颜色
+            trailColor: 98ffa9
+            #追踪功率
+            homingPower: 0.1
+            #追踪范围
+            homingRange: 100
+            #追踪延迟
+            homingDelay: 10
+            #角度
+            angleOffset: -1
+        }
+        {
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 55
+            #伤害
+            damage: 25
+            #速度
+            speed: 3
+            #尺寸
+            width: 5
+            height: 5
+            #颜色
+            frontColor: a9d8ff
+            backColor: 52c2ff
+            #命中颜色
+            hitColor: 52c2ff
+            #命中效果
+            hitEffect: hitBulletColor
+            #消失效果
+            despawnEffect: hitBulletColor
+            #缩放
+            shrinkY: 0
+            #拖尾尺寸
+            trailWidth: 1
+            trailLength: 5
+            #拖尾颜色
+            trailColor: 52c2ff
+            #追踪功率
+            homingPower: 0.1
+            #追踪范围
+            homingRange: 100
+            #追踪延迟
+            homingDelay: 10
+            #角度
+            angleOffset: -3
+        }
+        {
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 55
+            #伤害
+            damage: 25
+            #速度
+            speed: 3
+            #尺寸
+            width: 5
+            height: 5
+            #颜色
+            frontColor: 9cabfb
+            backColor: 88a1ff
+            #命中颜色
+            hitColor: 88a1ff
+            #命中效果
+            hitEffect: hitBulletColor
+            #消失效果
+            despawnEffect: hitBulletColor
+            #缩放
+            shrinkY: 0
+            #拖尾尺寸
+            trailWidth: 1
+            trailLength: 5
+            #拖尾颜色
+            trailColor: 88a1ff
+            #追踪功率
+            homingPower: 0.1
+            #追踪范围
+            homingRange: 100
+            #追踪延迟
+            homingDelay: 10
+            #角度
+            angleOffset: -5
+        }
+        {
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 55
+            #伤害
+            damage: 25
+            #速度
+            speed: 3
+            #尺寸
+            width: 5
+            height: 5
+            #颜色
+            frontColor: 907ef7
+            backColor: bf80ff
+            #命中颜色
+            hitColor: bf80ff
+            #命中效果
+            hitEffect: hitBulletColor
+            #消失效果
+            despawnEffect: hitBulletColor
+            #缩放
+            shrinkY: 0
+            #拖尾尺寸
+            trailWidth: 1
+            trailLength: 5
+            #拖尾颜色
+            trailColor: bf80ff
+            #追踪功率
+            homingPower: 0.1
+            #追踪范围
+            homingRange: 100
+            #追踪延迟
+            homingDelay: 10
+            #角度
+            angleOffset: -7
+        }]
+        #装弹显示
+        displayAmmoMultiplier: false
+        #装弹乘数
+        ammoMultiplier: 0.125
+    }
+}
+#分类
+category: turret
+#建造材料
+requirements: [
+    铁/50
+    silicon/40
+    graphite/50
+]
+#消耗
+consumes: {
+    #电力
+    power: 2
+}
+#免解锁
+alwaysUnlocked: true

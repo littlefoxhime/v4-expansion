@@ -1,0 +1,251 @@
+#名称
+name: 激光
+#介绍
+description: 中型炮塔，持续射击激光
+#尺寸
+size: 2
+#类型
+type: ContinuousLiquidTurret
+#生命
+health: 1320
+#射击音效
+shootSound: none
+#射击音效
+loopSound: none
+#射击震动
+shake: 0
+#范围
+range: 150
+#误差
+inaccuracy: 0
+#后坐力
+recoil: 0
+#射击口
+shootY: 4
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#射击效果
+shootEffect: none
+#烟雾效果
+smokeEffect: none
+#射击
+shoot: {
+    #类型
+    type: ShootPattern
+    #初次射击延迟
+    firstShotDelay: 6
+}
+#弹药
+ammoTypes: {
+    water: {
+        #类型
+        type: PointLaserBulletType
+        #伤害
+        damage: 35
+        #命中颜色
+        hitColor: a9d8ffaa
+        #命中效果
+        hitEffect: hitBulletColor
+        #激光效果
+        beamEffect: none
+        #幅度
+        oscMag: 0.1
+        #贴图
+        sprite: v4拓展-蓝点-laser
+        #装弹乘数
+        ammoMultiplier: 0.2
+    }
+    oil: {
+        #类型
+        type: ContinuousBulletType
+        #长度
+        length: 0
+        #伤害
+        damage: 0
+        #命中颜色
+        hitColor: a9d8ffaa
+        #部件
+        parts: [{
+            #类型
+            type: EffectSpawnerPart
+            #位置
+            y: 0.6
+            #效果间隔
+            effectInterval: 5
+            #效果
+            effect: {
+                #类型
+                type: WaveEffect
+                #寿命
+                lifetime: 10
+                #描边
+                strokeFrom: 0
+                strokeTo: 4.5
+                #尺寸
+                sizeFrom: 4.5
+                sizeTo: 0
+                #颜色
+                colorFrom: f9c27a
+                colorTo: f9c27a
+            }
+        }]
+        #震动
+        shake: 0
+        #大命中
+        largeHit: false
+        #逃逸弹
+        intervalBullet: {
+            #类型
+            type: RailBulletType
+            #伤害
+            damage: 1250
+            #长度
+            length: 280
+            #命中颜色
+            hitColor: d2b29c
+            #命中效果
+            hitEffect: flakExplosion
+            #穿透效果
+            pierceEffect: none
+            #结尾效果
+            endEffect: {
+                #类型
+                type: WaveEffect
+                #寿命
+                lifetime: 10
+                #描边
+                strokeFrom: 4
+                #尺寸
+                sizeTo: 4
+                #颜色
+                colorFrom: f9c27a
+                colorTo: f9c27a
+            }
+            #线效果
+            lineEffect: {
+                #类型
+                type: WrapEffect
+                #效果
+                effect: pointBeam
+                #颜色
+                color: f9c27a
+            }
+            #点效果
+            pointEffect: none
+            #穿透
+            pierce: false
+            #穿透减伤
+            pierceDamageFactor: 1
+        }
+        #逃逸变角
+        intervalRandomSpread: 0
+        #逃逸数量
+        intervalBullets: 1
+        #逃逸间隔
+        bulletInterval: 180
+        #增加范围
+        rangeChange: 130
+        #装弹乘数
+        ammoMultiplier: 0.2
+    }
+    slag: {
+        #类型
+        type: ContinuousLaserBulletType
+        #长度
+        length: 150
+        backLength: 3
+        #宽度
+        width: 3
+        #伤害
+        damage: 35
+        #命中颜色
+        hitColor: a9d8ffaa
+        #颜色
+        colors: [a9d8ff55, a9d8ffaa, a9d8ff, ffffff]
+        #绘制尺寸
+        drawSize: 200
+        #震动
+        shake: 0
+        #大命中
+        largeHit: false
+        #脉冲幅度
+        oscMag: 0.5
+        #装弹乘数
+        ammoMultiplier: 0.2
+    }
+    岩浆: {
+        #类型
+        type: ContinuousLaserBulletType
+        #长度
+        length: 150
+        backLength: 3
+        #宽度
+        width: 3
+        #伤害
+        damage: 35
+        #命中颜色
+        hitColor: a9d8ffaa
+        #颜色
+        colors: [a9d8ff55, a9d8ffaa, a9d8ff, ffffff]
+        #绘制尺寸
+        drawSize: 200
+        #震动
+        shake: 0
+        #大命中
+        largeHit: false
+        #脉冲幅度
+        oscMag: 0.5
+        #逃逸弹
+        intervalBullet: {
+            #类型
+            type: LightningBulletType
+            #伤害
+            damage: 25
+            #闪电长度
+            lightningLength: 20
+        }
+        #逃逸变角
+        intervalRandomSpread: 0
+        #逃逸数量
+        intervalBullets: 2
+        #逃逸间隔
+        bulletInterval: 3
+        #装弹乘数
+        ammoMultiplier: 0.2
+    }
+    生质液: {
+        #类型
+        type: ContinuousFlameBulletType
+        #长度
+        length: 150
+        #伤害
+        damage: 35
+        #命中颜色
+        hitColor: a9d8ff
+        #火焰颜色
+        flareColor: a9d8ff
+        #火焰长度
+        flareLength: 0
+        #颜色
+        colors: [a9d8ff8c, a9d8ffb2, a9d8ffcc, a9d8ff, ffffff]
+        #装弹乘数
+        ammoMultiplier: 0.2
+    }
+}
+#分类
+category: turret
+#建造材料
+requirements: [
+    铁/50
+    碳化硅/100
+    silicon/90
+]
+#消耗
+consumes: {
+    #电力
+    power: 6
+}
+#免解锁
+alwaysUnlocked: true

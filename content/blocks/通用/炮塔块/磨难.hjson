@@ -1,0 +1,326 @@
+#名称
+name: 磨难
+#介绍
+description: 大型炮塔，发射分裂碎片弹
+#尺寸
+size: 4
+#类型
+type: PowerTurret
+#单格生命
+scaledHealth: 220
+#重装
+reload: 90
+#射击音效
+shootSound: shootAfflict
+#范围
+range: 496
+#后坐力
+recoil: 3
+#误差
+inaccuracy: 1
+#转速
+rotateSpeed: 1.5
+#射锥
+shootCone: 20
+#射击位置
+shootY: 4
+#冷却时长
+cooldownTime: 100
+#热量需求
+heatRequirement: 15
+#最大效率
+maxHeatEfficiency: 4
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#射击
+shoot: {
+    #类型
+    type: ShootSpread
+    #射击数
+    shots: 5
+    #平分角
+    spread: 5
+}
+#绘制
+drawer: {
+    #类型
+    type: DrawTurret
+    #底座更换
+    basePrefix: reinforced-
+    #部件
+    parts: [{
+        #类型
+        type: RegionPart
+        #热色
+        heatColor: ff6214
+        #贴图
+        suffix: -blade
+        #镜像
+        mirror: true
+        #下方
+        under: true
+        #移动
+        moveX: 2
+        moveY: -1
+        moveRot: -7
+        #进程
+        progress: recoil
+    }
+    {
+        #类型
+        type: RegionPart
+        #热色
+        heatColor: ff6214
+        #贴图
+        suffix: -blade-glow
+        #绘制贴图
+        drawRegion: false
+        #镜像
+        mirror: true
+        #下方
+        under: true
+        #移动
+        moveX: 2
+        moveY: -1
+        moveRot: -7
+        #进程
+        progress: recoil
+        #热进程
+        heatProgress: warmup
+    }]
+}
+#射击类型
+shootType: {
+    #类型
+    type: BasicBulletType
+    #寿命
+    lifetime: 100
+    #伤害
+    damage: 60
+    #速度
+    speed: 5
+    #尺寸
+    width: 10
+    height: 10
+    #碰撞箱
+    hitSize: 8
+    #颜色
+    frontColor: fff8e8
+    backColor: f9c27a
+    #命中颜色
+    hitColor: f9c27a
+    #射击效果
+    shootEffect: [shootTitan,
+    {
+        #类型
+        type: WaveEffect
+        #寿命
+        lifetime: 14
+        #描边
+        strokeFrom: 4
+        #尺寸
+        sizeTo: 26
+        #颜色
+        colorTo: f9c27a
+    }]
+    #烟雾效果
+    smokeEffect: shootSmokeTitan
+    #命中效果
+    hitEffect: {
+        #类型
+        type: ExplosionEffect
+        #描边
+        waveStroke: 4
+        #半径
+        waveRad: 40
+        #颜色
+        waveColor: f9c27a
+        sparkColor: f9c27a
+    }
+    #消失效果
+    despawnEffect: {
+        #类型
+        type: ExplosionEffect
+        #描边
+        waveStroke: 4
+        #半径
+        waveRad: 40
+        #颜色
+        waveColor: f9c27a
+        sparkColor: f9c27a
+    }
+    #拖尾颜色
+    trailColor: f9c27a
+    #拖尾尺寸
+    trailWidth: 2.2
+    trailLength: 12
+    #拖尾参数
+    trailParam: 4
+    #拖尾效果
+    trailEffect: missileTrail
+    #拖尾间隔
+    trailInterval: 3
+    #贴图
+    sprite: large-orb
+    #缩放
+    shrinkY: 0
+    #集束弹
+    fragBullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 28
+        #伤害
+        damage: 35
+        #速度
+        speed: 3
+        #尺寸
+        width: 9
+        height: 15
+        #颜色
+        frontColor: fff8e8
+        backColor: f9c27a
+        #命中颜色
+        hitColor: f9c27a
+        #命中效果
+        hitEffect: {
+            #类型
+            type: WaveEffect
+            #寿命
+            lifetime: 10
+            #描边
+            strokeFrom: 4
+            #尺寸
+            sizeTo: 4
+            #颜色
+            colorFrom: f9c27a
+            colorTo: f9c27a
+        }
+        #消失效果
+        despawnEffect: {
+            #类型
+            type: WaveEffect
+            #寿命
+            lifetime: 10
+            #描边
+            strokeFrom: 4
+            #尺寸
+            sizeTo: 4
+            #颜色
+            colorFrom: f9c27a
+            colorTo: f9c27a
+        }
+        #拖尾颜色
+        trailColor: f9c27a
+        #拖尾尺寸
+        trailWidth: 2.1
+        trailLength: 5
+        #追踪功率
+        homingPower: 0.1
+        #穿透
+        pierceCap: 3
+    }
+    #爆裂数量
+    fragBullets: 20
+    #爆裂寿命
+    fragLifeMin: 0.5
+    #爆裂弹速
+    fragVelocityMin: 0.5
+    fragVelocityMax: 1.2
+    #爆裂移位
+    fragOffsetMax: 1
+    #命中分裂
+    fragOnHit: false
+    #逃逸弹
+    intervalBullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 28
+        #伤害
+        damage: 35
+        #速度
+        speed: 3
+        #尺寸
+        width: 9
+        height: 15
+        #颜色
+        frontColor: fff8e8
+        backColor: f9c27a
+        #命中颜色
+        hitColor: f9c27a
+        #命中效果
+        hitEffect: {
+            #类型
+            type: WaveEffect
+            #寿命
+            lifetime: 10
+            #描边
+            strokeFrom: 4
+            #尺寸
+            sizeTo: 4
+            #颜色
+            colorFrom: f9c27a
+            colorTo: f9c27a
+        }
+        #消失效果
+        despawnEffect: {
+            #类型
+            type: WaveEffect
+            #寿命
+            lifetime: 10
+            #描边
+            strokeFrom: 4
+            #尺寸
+            sizeTo: 4
+            #颜色
+            colorFrom: f9c27a
+            colorTo: f9c27a
+        }
+        #拖尾颜色
+        trailColor: f9c27a
+        #拖尾尺寸
+        trailWidth: 2.1
+        trailLength: 5
+        #追踪功率
+        homingPower: 0.1
+        #穿透
+        pierceCap: 3
+    }
+    #逃逸间隔
+    bulletInterval: 3
+    #逃逸变角
+    intervalRandomSpread: 20
+    #逃逸角度
+    intervalAngle: 180
+    #逃逸分角
+    intervalSpread: 300
+    #逃逸数量
+    intervalBullets: 2
+    #穿透
+    pierceCap: 2
+}
+#分类
+category: turret
+#建造材料
+requirements: [
+    graphite/150
+    钢/100
+    silicon/200
+    铥/50
+    致密合金/100
+]
+#消耗
+consumes: {
+    #电力
+    power: 10
+    #冷却剂
+    coolant: {
+        #用量
+        amount: 0.25
+    }
+}
+#免解锁
+alwaysUnlocked: true
