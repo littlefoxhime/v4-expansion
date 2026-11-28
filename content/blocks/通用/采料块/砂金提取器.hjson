@@ -1,0 +1,44 @@
+#名称
+name: 砂金提取器
+#介绍
+description: 开采墙体获取金矿，需要石墨作为润滑剂，可以导电
+#尺寸
+size: 2
+#类型
+type: WallCrafter
+#输电
+conductivePower: true
+#钻速
+drillTime: 60
+#输出
+output: 琥珀金
+#物品容量
+itemCapacity: 20
+#液体容量
+liquidCapacity: 120
+#液体加速
+hasLiquidBooster: false
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: production
+#建造材料
+requirements: [
+    碳化硅/15
+    铁/15
+    graphite/20
+    silicon/25
+]
+#消耗
+consumes: {
+    #电力
+    power: 1.5
+    #液体类
+    liquids: [water/0.083]
+    #物品
+    items: [graphite/10]
+}
+#免解锁
+alwaysUnlocked: true

@@ -1,0 +1,76 @@
+#名称
+name: 氮气压缩机
+#介绍
+description: 提取氮气并压缩至液态
+#尺寸
+size: 3
+#类型
+type: GenericCrafter
+#支持物品
+hasItems: false
+#制作时长
+craftTime: 60
+#工厂效果
+craftEffect: none
+#输出液体
+outputLiquid: 液氮/0.1
+#液体容量
+liquidCapacity: 200
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -bottom
+    }
+    {
+        #类型
+        type: DrawLiquidTile
+        #绘制液体
+        drawLiquid: 液氮
+    }
+    {
+        #类型
+        type: DrawDefault
+    }
+    {
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -spinner
+        #旋转贴图
+        spinSprite: true
+        #转速
+        rotateSpeed: 1
+    }
+    {
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -top
+    }]
+}
+#分类
+category: production
+#建造材料
+requirements: [
+    致密合金/150
+    钢/175
+    silicon/125
+    thorium/125
+]
+#消耗
+consumes: {
+    #电力
+    power: 5
+}
+#免解锁
+alwaysUnlocked: true

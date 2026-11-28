@@ -1,0 +1,28 @@
+#名称
+name: 光能钻头
+#介绍
+description: 一种特制钻头，需要用等离子激光照射开采铁矿
+#尺寸
+size: 1
+#类型
+type: Wall
+#采集物品
+itemDrop: 铁
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: production
+#建造时长
+buildCostMultiplier: 1
+#碾压损伤
+crushDamageMultiplier: 1
+#建造材料
+requirements: [
+    铁/125
+    钢/75
+    silicon/100
+]
+#免解锁
+alwaysUnlocked: true

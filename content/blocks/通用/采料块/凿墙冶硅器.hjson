@@ -1,0 +1,36 @@
+#名称
+name: 凿墙冶硅器
+#介绍
+description: 粉碎墙壁获取沙，与石油精炼为硅
+#尺寸
+size: 3
+#类型
+type: WallCrafter
+#钻速
+drillTime: 15
+#输出
+output: silicon
+#物品容量
+itemCapacity: 20
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: production
+#建造材料
+requirements: [
+    碳化硅/325
+    铁/225
+    graphite/200
+    silicon/150
+]
+#消耗
+consumes: {
+    #电力
+    power: 14
+    #液体类
+    liquids: [oil/0.9]
+}
+#免解锁
+alwaysUnlocked: true

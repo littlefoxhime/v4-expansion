@@ -1,0 +1,81 @@
+#名称
+name: 熔岩钻井
+#介绍
+description: 用能量与生物质缓慢钻取岩浆
+#尺寸
+size: 2
+#类型
+type: AttributeCrafter
+#制作时长
+craftTime: 520
+#工厂效果
+craftEffect: none
+#输出液体
+outputLiquid: 岩浆/0.12
+#加成
+attribute: water
+#效率
+boostScale: -0.5
+#最小效率
+minEfficiency: -10
+#最大效率
+maxBoost: 2
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -bottom
+    }
+    {
+        #类型
+        type: DrawLiquidTile
+        #绘制液体
+        drawLiquid: 岩浆
+    }
+    {
+        #类型
+        type: DrawDefault
+    }
+    {
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -spinner
+        #旋转贴图
+        spinSprite: true
+        #转速
+        rotateSpeed: 1
+    }
+    {
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -top
+    }]
+}
+#分类
+category: production
+#建造材料
+requirements: [
+    铁/100
+    碳化硅/100
+    silicon/75
+]
+#消耗
+consumes: {
+    #电力
+    power: 2
+    #物品
+    items: [生物质/1]
+}
+#免解锁
+alwaysUnlocked: true

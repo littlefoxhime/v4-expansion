@@ -1,0 +1,49 @@
+#名称
+name: 等离子钻
+#介绍
+description: 无视矿物硬度开采的高级钻头
+#尺寸
+size: 2
+#类型
+type: Drill
+#钻速
+drillTime: 60
+#等级
+tier: 6
+#绘制热
+drawRim: true
+#旋转速度
+rotateSpeed: 6
+#钻速影响
+hardnessDrillMultiplier: 0
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: production
+#建造材料
+requirements: [
+    致密合金/70
+    钢/90
+    silicon/60
+    铥/50
+]
+#消耗
+consumes: {
+    #电力
+    power: 1.2
+    #液体类
+    liquid: {
+        #液体
+        liquid: water
+        #量
+        amount: 0.05
+        #可选性
+        optional: true
+        #增效性
+        booster: true
+    }
+}
+#免解锁
+alwaysUnlocked: true

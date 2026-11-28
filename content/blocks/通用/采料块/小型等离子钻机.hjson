@@ -1,0 +1,47 @@
+#名称
+name: 小型等离子钻机
+#介绍
+description: 开采矿墙，可以导电
+#尺寸
+size: 1
+#类型
+type: BeamDrill
+#输电
+conductivePower: true
+#范围
+range: 15
+#钻速
+drillTime: 60
+#等级
+tier: 6
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: production
+#建造材料
+requirements: [
+    铁/70
+    钢/90
+    silicon/60
+    铥/50
+]
+#消耗
+consumes: {
+    #电力
+    power: 0.3
+    #液体类
+    liquid: {
+        #液体
+        liquid: water
+        #量
+        amount: 0.00417
+        #可选性
+        optional: true
+        #增效性
+        booster: true
+    }
+}
+#免解锁
+alwaysUnlocked: true

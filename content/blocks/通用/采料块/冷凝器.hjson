@@ -1,0 +1,64 @@
+#名称
+name: 冷凝器
+#介绍
+description: 用能量与银缓慢凝结空气中的水，越热的环境冷凝效果越好
+#尺寸
+size: 3
+#类型
+type: AttributeCrafter
+#制作时长
+craftTime: 1200
+#工厂效果
+craftEffect: none
+#输出液体
+outputLiquid: water/0.04
+#加成
+attribute: water
+#效率
+boostScale: -1
+#最小效率
+minEfficiency: -10
+#最大效率
+maxBoost: 10
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [
+    {
+        #类型
+        type: DrawDefault
+    }
+    {
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -spinner
+        #旋转贴图
+        spinSprite: true
+        #转速
+        rotateSpeed: 10
+    }]
+}
+#分类
+category: production
+#建造材料
+requirements: [
+    铁/50
+    碳化硅/50
+    silicon/40
+]
+#消耗
+consumes: {
+    #电力
+    power: 0.2
+    #物品
+    items: [银/1]
+}
+#免解锁
+alwaysUnlocked: true
