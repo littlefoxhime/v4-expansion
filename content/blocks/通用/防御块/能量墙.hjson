@@ -1,0 +1,46 @@
+#名称
+name: 能量墙
+#介绍
+description: 强大的防御块，向攻击者释放闪电并偏转大多数子弹，能够吸收激光与闪电。占据多个方块。
+#尺寸
+size: 2
+#单格生命
+scaledHealth: 1250
+#装甲
+armor: 25
+#类型
+type: ShieldWall
+#护盾生命
+shieldHealth: 2500
+#闪电概率
+lightningChance: 1
+#闪电伤害
+lightningDamage: 25
+#闪电颜色
+lightningColor: beed9b
+#闪电长度
+lightningLength: 25
+#偏转攻击
+flashHit: true
+#偏转值
+chanceDeflect: 25
+#绝缘
+insulated: true
+#吸收激光
+absorbLasers: true
+#浮于液体
+placeableLiquid: true
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: defense
+#碾压损伤
+crushDamageMultiplier: 1
+#建造材料
+requirements: [
+    铂金/24
+]
+#免解锁
+alwaysUnlocked: true

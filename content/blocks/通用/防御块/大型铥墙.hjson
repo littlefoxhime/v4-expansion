@@ -1,0 +1,23 @@
+#名称
+name: 大型铥墙
+#介绍
+description: 保护建筑免受敌方炮弹攻击，可以作为物品卸载器使用
+#尺寸
+size: 2
+#生命
+health: 6080
+#类型
+type: Unloader
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: defense
+#建造材料
+requirements: [
+    silicon/100
+    铥/120
+]
+#免解锁
+alwaysUnlocked: true

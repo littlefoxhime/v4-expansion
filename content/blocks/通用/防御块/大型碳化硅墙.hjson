@@ -1,0 +1,26 @@
+#名称
+name: 大型碳化硅墙
+#介绍
+description: 保护建筑免受敌方炮弹攻击
+#尺寸
+size: 2
+#单格生命
+scaledHealth: 930
+#装甲
+armor: 15
+#类型
+type: Wall
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: defense
+#碾压损伤
+crushDamageMultiplier: 1
+#建造材料
+requirements: [
+    碳化硅/24
+]
+#免解锁
+alwaysUnlocked: true

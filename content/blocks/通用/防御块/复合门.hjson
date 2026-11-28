@@ -1,0 +1,24 @@
+#名称
+name: 复合门
+#介绍
+description: 保护建筑免受敌方炮弹攻击，自动开关
+#尺寸
+size: 2
+#单格生命
+scaledHealth: 2160
+#类型
+type: AutoDoor
+#分类
+category: defense
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#建造材料
+requirements: [
+    钢/24
+    silicon/24
+    铥/24
+]
+#免解锁
+alwaysUnlocked: true

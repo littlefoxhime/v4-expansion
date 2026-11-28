@@ -1,0 +1,32 @@
+#名称
+name: 护城墙
+#介绍
+description: 强大的防御块，产生阻挡炮弹和单位的力场护盾，占据多个方块。
+#尺寸
+size: 2
+#单格生命
+scaledHealth: 1250
+#装甲
+armor: 25
+#类型
+type: BaseShield
+#输电
+conductivePower: true
+#半径
+radius: 34
+#边数
+sides: 6
+#浮于液体
+placeableLiquid: true
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: defense
+#建造材料
+requirements: [
+    铂金/24
+]
+#免解锁
+alwaysUnlocked: true
