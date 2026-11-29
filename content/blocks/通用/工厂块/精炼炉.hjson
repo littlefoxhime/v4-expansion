@@ -1,0 +1,55 @@
+#名称
+name: 精炼炉
+#介绍
+description: 将金以100:1比率转化为铂金
+#尺寸
+size: 2
+#类型
+type: GenericCrafter
+#制作时长
+craftTime: 100
+#工厂效果
+craftEffect: smeltsmoke
+#输出物品
+outputItem: 铂金/1
+#液体容量
+liquidCapacity: 120
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawDefault
+    }
+    {
+        #类型
+        type: DrawFade
+    }]
+}
+#分类
+category: crafting
+#建造材料
+requirements: [
+    silicon/80
+    铁/115
+    graphite/60
+    钢/80
+]
+#消耗
+consumes: {
+    #电力
+    power: 0.5
+    #液体
+    liquids: [
+        金/1
+        岩浆/0.1
+    ]
+}
+#免解锁
+alwaysUnlocked: true

@@ -1,0 +1,68 @@
+#名称
+name: 水冲钻
+#介绍
+description: 用水压钻取岩石，并分离其中含有的各种微量矿物
+#类型
+type: Separator
+#制作时长
+craftTime: 60
+#物品容量
+itemCapacity: 20
+#液体容量
+liquidCapacity: 12
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#结果
+results: [
+    铁/3
+    graphite/1
+    银/1
+]
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -bottom
+    }
+    {
+        #类型
+        type: DrawLiquidTile
+        #绘制液体
+        drawLiquid: water
+    }
+    {
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -spinner
+        #旋转贴图
+        spinSprite: true
+        #转速
+        rotateSpeed: 3
+    }
+    {
+        #类型
+        type: DrawDefault
+    }]
+}
+#分类
+category: crafting
+#建造材料
+requirements: [
+    碳化硅/25
+    graphite/20
+]
+#消耗
+consumes: {
+    #液体
+    liquids: [water/0.1]
+}
+#免解锁
+alwaysUnlocked: true

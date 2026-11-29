@@ -1,0 +1,35 @@
+#名称
+name: 凝华器
+#介绍
+description: 将未知气体凝华为未知物质
+#尺寸
+size: 2
+#类型
+type: GenericCrafter
+#制作时长
+craftTime: 60
+#工厂效果
+craftEffect: none
+#输出物品
+outputItem: 未知物质/2
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: crafting
+#建造材料
+requirements: [
+    silicon/25
+    致密合金/20
+    铥/30
+]
+#消耗
+consumes: {
+    #电力
+    power: 0.2
+    #液体
+    liquids: [未知气体/0.03]
+}
+#免解锁
+alwaysUnlocked: true

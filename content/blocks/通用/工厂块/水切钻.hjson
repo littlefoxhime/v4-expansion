@@ -1,0 +1,74 @@
+#名称
+name: 水切钻
+#介绍
+description: 用水压钻取岩石，高效分离矿物，需要电力
+#尺寸
+size: 2
+#类型
+type: Separator
+#制作时长
+craftTime: 15
+#液体容量
+liquidCapacity: 60
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#结果
+results: [
+    铁/3
+    titanium/2
+    琥珀金/1
+    oxide/1
+]
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -bottom
+    }
+    {
+        #类型
+        type: DrawLiquidTile
+        #绘制液体
+        drawLiquid: water
+    }
+    {
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -spinner
+        #旋转贴图
+        spinSprite: true
+        #转速
+        rotateSpeed: 3
+    }
+    {
+        #类型
+        type: DrawDefault
+    }]
+}
+#分类
+category: crafting
+#建造材料
+requirements: [
+    铁/100
+    钢/75
+    silicon/125
+]
+#消耗
+consumes: {
+    #电力
+    power: 0.5
+    #物品
+    items: [sand/1]
+    #液体
+    liquids: [water/0.3]
+}
+#免解锁
+alwaysUnlocked: true

@@ -1,0 +1,61 @@
+#名称
+name: 铥熔炉
+#介绍
+description: 将碳，钛，钢融合为铥
+#尺寸
+size: 2
+#类型
+type: GenericCrafter
+#制作时长
+craftTime: 60
+#工厂效果
+craftEffect: smeltsmoke
+#输出物品
+outputItem: 铥/1
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawRegion
+    }
+    {
+        #类型
+        type: DrawFlame
+        #火焰颜色
+        flameColor: ffc999
+        #火焰半径
+        flameRadius: 2.2
+        flameRadiusIn: 1
+        #火焰幅度
+        flameRadiusMag: 1
+        flameRadiusInMag: 0.8
+    }]
+}
+#分类
+category: crafting
+#建造材料
+requirements: [
+    钢/35
+    铁/65
+    silicon/50
+]
+#消耗
+consumes: {
+    #电力
+    power: 3.5
+    #物品
+    items: [
+        钢/1
+        graphite/1
+        titanium/1
+    ]
+}
+#免解锁
+alwaysUnlocked: true

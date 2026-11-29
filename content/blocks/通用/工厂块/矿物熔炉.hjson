@@ -1,0 +1,88 @@
+#名称
+name: 矿物熔炉
+#介绍
+description: 将一些矿物融化成矿渣，并提取致密合金，可配合离心机使用
+#尺寸
+size: 3
+#类型
+type: GenericCrafter
+#制作时长
+craftTime: 150
+#工厂效果
+craftEffect: none
+#输出液体
+outputLiquid: slag/2
+#输出物品
+outputItem: 致密合金/25
+#液体容量
+liquidCapacity: 240
+#物品容量
+itemCapacity: 120
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -bottom
+    }
+    {
+        #类型
+        type: DrawLiquidTile
+        #绘制液体
+        drawLiquid: slag
+    }
+    {
+        #类型
+        type: DrawCircles
+        #颜色
+        color: ffc0739e
+        #描边
+        strokeMax: 2.5
+        #半径
+        radius: 10
+        #量
+        amount: 3
+    }
+    {
+        #类型
+        type: DrawDefault
+    }]
+}
+#分类
+category: crafting
+#建造材料
+requirements: [
+    致密合金/50
+    silicon/150
+    钢/75
+]
+#消耗
+consumes: {
+    #电力
+    power: 2
+    #物品
+    items: [
+        sand/10
+        graphite/9
+        copper/8
+        metaglass/7
+        pyratite/6
+        coal/5
+        lead/5
+        titanium/4
+        thorium/3
+        blast-compound/3
+        plastanium/2
+        spore-pod/1
+    ]
+}
+#免解锁
+alwaysUnlocked: true

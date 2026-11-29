@@ -1,0 +1,65 @@
+#名称
+name: 冶金炉
+#介绍
+description: 将琥珀金冶炼为金
+#尺寸
+size: 2
+#类型
+type: GenericCrafter
+#制作时长
+craftTime: 60
+#工厂效果
+craftEffect: none
+#输出物品
+outputItem: 银/15
+#输出液体
+outputLiquid: 金/0.75
+#物品容量
+itemCapacity: 120
+#液体容量
+liquidCapacity: 30
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -bottom
+    }
+    {
+        #类型
+        type: DrawLiquidTile
+        #绘制液体
+        drawLiquid: 金
+    }
+    {
+        #类型
+        type: DrawDefault
+    }]
+}
+#分类
+category: crafting
+#建造材料
+requirements: [
+    graphite/125
+    碳化硅/150
+    silicon/100
+]
+#消耗
+consumes: {
+    #电力
+    power: 0.5
+    #物品
+    items: [琥珀金/60]
+    #液体
+    liquids: [岩浆/0.1]
+}
+#免解锁
+alwaysUnlocked: true

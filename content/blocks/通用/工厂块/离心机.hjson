@@ -1,0 +1,94 @@
+#名称
+name: 离心机
+#介绍
+description: 将液态生物质分解成矿物
+#尺寸
+size: 2
+#类型
+type: Separator
+#支持液体
+hasLiquids: true
+#支持物品
+hasItems: true
+#支持电力
+hasPower: true
+#制作时长
+craftTime: 7.5
+#物品容量
+itemCapacity: 50
+#液体容量
+liquidCapacity: 36
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#结果
+results: [
+    sand/13
+    graphite/12
+    copper/11
+    metaglass/10
+    pyratite/9
+    lead/8
+    coal/8
+    致密合金/7
+    silicon/7
+    titanium/6
+    blast-compound/5
+    tungsten/5
+    thorium/5
+    plastanium/4
+    surge-alloy/3
+    phase-fabric/2
+    spore-pod/2
+    磁晶核/1
+]
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -bottom
+    }
+    {
+        #类型
+        type: DrawLiquidTile
+        #绘制液体
+        drawLiquid: 生质液
+    }
+    {
+        #类型
+        type: DrawRegion
+        #贴图
+        suffix: -spinner
+        #旋转贴图
+        spinSprite: true
+        #转速
+        rotateSpeed: 6
+    }
+    {
+        #类型
+        type: DrawDefault
+    }]
+}
+#分类
+category: crafting
+#建造材料
+requirements: [
+    钢/210
+    silicon/100
+    铥/60
+]
+#消耗
+consumes: {
+    #电力
+    power: 3
+    #液体
+    liquids: [生质液/0.45]
+}
+#免解锁
+alwaysUnlocked: true
