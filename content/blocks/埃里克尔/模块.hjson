@@ -1,0 +1,13 @@
+name: 模块
+description: 储存资源，可拓展核心储存空间便于升级核心
+size: 1
+type: StorageBlock
+itemCapacity: 150
+breakSound: rockBreak
+category: effect
+requirements: [
+    graphite/30
+    tungsten/20
+    oxide/10
+]
+alwaysUnlocked: true

@@ -1,0 +1,26 @@
+name: 硅钨转化器
+size: 2
+type: GenericCrafter
+craftTime: 60
+craftEffect: {
+    type: WrapEffect
+    effect: smeltsmoke
+    color: 768a9a
+}
+outputItem: tungsten/60
+itemCapacity: 120
+liquidCapacity: 30
+buildVisibility: campaignOnly
+category: logic
+requirements: [
+    beryllium/200
+    silicon/220
+    graphite/180
+    tungsten/100
+]
+consumes: {
+    power: 0.5
+    items: [碳化硅/60]
+    liquids: [岩浆/0.1]
+}
+alwaysUnlocked: true

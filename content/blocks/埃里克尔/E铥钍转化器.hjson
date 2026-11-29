@@ -1,0 +1,27 @@
+name: 铥钍转化器
+size: 2
+type: GenericCrafter
+craftTime: 60
+craftEffect: {
+    type: WrapEffect
+    effect: smeltsmoke
+    color: f9a3c7
+}
+outputItem: thorium/60
+itemCapacity: 120
+liquidCapacity: 30
+buildVisibility: campaignOnly
+category: logic
+requirements: [
+    beryllium/200
+    silicon/220
+    graphite/180
+    tungsten/100
+    thorium/20
+]
+consumes: {
+    power: 0.5
+    items: [铥/60]
+    liquids: [岩浆/0.1]
+}
+alwaysUnlocked: true
