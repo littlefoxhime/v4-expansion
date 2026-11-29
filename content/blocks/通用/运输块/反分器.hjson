@@ -1,0 +1,21 @@
+#名称
+name: 反分器
+#介绍
+description: 向两侧输出选中的物品
+#类型
+type: Sorter
+#反向
+invert: true
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: distribution
+#建造材料
+requirements: [
+    silicon/25
+    铁/30
+]
+#免解锁
+alwaysUnlocked: true

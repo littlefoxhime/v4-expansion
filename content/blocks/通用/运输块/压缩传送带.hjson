@@ -1,0 +1,25 @@
+#名称
+name: 压缩传送带
+#介绍
+description: 打包后运输物品
+#类型
+type: StackConveyor
+#速度
+speed: 0.11
+#物品容量
+itemCapacity: 50
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: distribution
+#建造材料
+requirements: [
+    silicon/1
+    graphite/1
+    致密合金/1
+    surge-alloy/1
+]
+#免解锁
+alwaysUnlocked: true

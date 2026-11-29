@@ -1,0 +1,23 @@
+#名称
+name: 漂浮导管
+#介绍
+description: 输送液体，不接受侧边输入，可铺于液体之上，不会泄漏
+#类型
+type: ArmoredConduit
+#液体容量
+liquidCapacity: 120
+#浮于液体
+placeableLiquid: true
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: liquid
+#建造材料
+requirements: [
+    钢/1
+    铥/1
+]
+#免解锁
+alwaysUnlocked: true

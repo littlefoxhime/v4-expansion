@@ -1,0 +1,23 @@
+#名称
+name: 单向卸载器
+#介绍
+description: 于建筑里取出物品
+#类型
+type: DirectionalUnloader
+#速度
+speed: 4
+#卸载核心
+allowCoreUnload: true
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#分类
+category: distribution
+#建造材料
+requirements: [
+    silicon/25
+    铥/30
+]
+#免解锁
+alwaysUnlocked: true
