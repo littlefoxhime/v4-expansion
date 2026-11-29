@@ -1,0 +1,16 @@
+#名称
+name: 强化
+#颜色
+color: ffd59e
+#轮廓
+outline: false
+#生命乘数
+healthMultiplier: 3
+#伤害乘数
+damageMultiplier: 3
+#帧伤
+damage: -0.02
+#效果
+effect: overclocked
+#永久解锁
+alwaysUnlocked: true
