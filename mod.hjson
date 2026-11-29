@@ -1,0 +1,12 @@
+#名称
+name: V4拓展
+#作者
+author: 雪狐
+#最小支持版本
+minGameVersion: 150
+#描述
+description: 回归部分旧版内容，并适配新增拓展内容
+#版本
+version: 4 office 63.2+
+#隐藏
+hidden: true
