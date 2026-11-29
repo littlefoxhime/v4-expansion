@@ -1,0 +1,208 @@
+#名称
+name: 信标
+#类型
+type: tether
+#生命
+health: 5000
+#碰撞箱
+hitSize: 20
+#速度
+speed: 0
+#转速
+rotateSpeed: 0
+#视野范围
+fogRadius: 0
+#飞行
+flying: true
+#逻辑控制
+logicControllable: false
+#残骸
+createWreck: false
+#焦痕
+createScorch: false
+#计入敌人
+isEnemy: false
+#放入载荷
+allowedInPayloads: false
+#绘制阴影
+drawSoftShadow: 0
+#绘制引擎
+drawCell: false
+#可被瞄准
+targetable: false
+#隐藏
+hidden: true
+#数据显示
+hoverable: false
+#地图绘制
+drawMinimap: false
+#死亡音效
+deathSound: none
+#死亡震动
+deathShake: 0
+#死亡效果
+deathExplosionEffect: {
+    #类型
+    type: WaveEffect
+    #寿命
+    lifetime: 10
+    #颜色
+    colorFrom: ffffff
+    colorTo: ffffff
+    #尺寸
+    sizeTo: 30
+    #描边
+    strokeFrom: 3
+}
+#引擎尺寸
+engineSize: 0
+#禁用环境
+envDisabled: 0
+#武器
+weapons: [{
+    #位置
+    x: 0
+    y: 0
+    #射击口
+    shootY: 0
+    #重装
+    reload: 1
+    #射锥
+    shootCone: 0
+    #镜像
+    mirror: false
+    #自控
+    aiControllable: false
+    #死亡射击
+    shootOnDeath: true
+    #射击音效
+	shootSound: none
+    #旋转
+    rotate: true
+    #子弹
+    bullet: {
+        #类型
+        type: ArtilleryBulletType
+        #寿命
+        lifetime: 3250
+        #伤害
+        damage: 5
+        #速度
+        speed: 8
+        #尺寸
+        width: 30
+        height: 30
+        #碰撞箱
+        hitSize: 8
+        #光亮
+        lightOpacity: 0.6
+        #光色
+        lightColor: f9c27a
+        #贴图
+        sprite: v4拓展-导弹
+        #缩放
+        shrinkY: 0.8
+        #颜色
+        frontColor: fff8e8
+        backColor: f9c27a
+        #命中颜色
+        hitColor: f9c27a
+        #命中效果
+        hitEffect: {
+            #类型
+            type: WaveEffect
+            #寿命
+            lifetime: 10
+            #颜色
+            colorFrom: ffffff
+            colorTo: ffffff
+            #尺寸
+            sizeFrom: 60
+            sizeTo: 0
+            #描边
+            strokeFrom: 5
+        }
+        #消失效果
+        despawnEffect: hitBulletColor
+        #命中音效
+        hitSound: none
+        #拖尾尺寸
+        trailWidth: 2
+        trailLength: 5
+        #拖尾颜色
+        trailColor: f9c27a
+        #集束弹
+        fragBullet: {
+            #类型
+            type: EmpBulletType
+            #寿命
+            lifetime: 10
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #半径
+            radius: 1200
+            #命中效果
+            hitEffect: {
+                #类型
+                type: WaveEffect
+                #寿命
+                lifetime: 10
+                #颜色
+                colorFrom: f9c27a
+                colorTo: f9c27a
+                #尺寸
+                sizeTo: 60
+                #描边
+                strokeFrom: 30
+            }
+            #消失效果
+            despawnEffect: none
+            #连锁效果
+            chainEffect: none
+            #附加效果
+            applyEffect: none
+            #电网效果
+            hitPowerEffect: none
+            #电网减速
+            powerSclDecrease: 0
+            #减速时长
+            timeDuration: 9000
+            #范围伤害
+            splashDamage: 3750
+            #伤害半径
+            splashDamageRadius: 60
+            #撞击全部
+            collides: false
+            #撞击建筑
+            collidesTiles: false
+            #碰撞空中
+            collidesAir: false
+            #拦截
+            hittable: false
+            #吸收
+            absorbable: false
+            #反弹
+            reflectable: false
+            #最大倍伤
+            maxDamageFraction: 0.01
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂数量
+        fragBullets: 1
+        #自杀射击
+        killShooter: true
+        #拦截
+        hittable: false
+        #吸收
+        absorbable: false
+        #反弹
+        reflectable: false
+        #最大倍伤
+        maxDamageFraction: 0.01
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

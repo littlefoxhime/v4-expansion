@@ -1,0 +1,165 @@
+#类型
+type: missile
+#生命
+health: 1
+#寿命
+lifetime: 15
+#碰撞箱
+hitSize: 1
+#速度
+speed: 0
+#转速
+rotateSpeed: 0
+#漂浮
+hovering: true
+#沉没
+canDrown: false
+#视野范围
+fogRadius: 0
+#玩家控制
+playerControllable: false
+#逻辑控制
+logicControllable: false
+#控制器
+controller: MissileAI
+#残骸
+createWreck: false
+#焦痕
+createScorch: false
+#计入敌人
+isEnemy: false
+#单位上限
+useUnitCap: false
+#放入载荷
+allowedInPayloads: false
+#边界限制
+bounded: false
+#隐藏
+hidden: true
+#绘制阴影
+drawSoftShadow: 0
+#绘制贴图
+drawBody: false
+#绘制引擎
+drawCell: false
+#可被瞄准
+targetable: false
+#数据显示
+hoverable: false
+#地图绘制
+drawMinimap: false
+#死亡音效
+deathSound: none
+#死亡震动
+deathShake: 0
+#死亡效果
+deathExplosionEffect: none
+#引擎尺寸
+engineSize: 0
+#禁用环境
+envDisabled: 0
+#武器
+weapons: [{
+    #位置
+    x: 0
+    y: 0
+    #重装
+    reload: 30
+    #镜像
+    mirror: false
+    #永久射击
+    alwaysShooting: true
+    #射击音效
+	shootSound: none
+    #射击
+    shoot: {
+        #类型
+        type: ShootSummon
+        #半径
+        radius: 11
+        #扩散
+        spread: 30
+        #射击数
+        shots: 20
+    }
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 80
+        #伤害
+        damage: 206.25
+        #速度
+        speed: 5
+        #尺寸
+        width: 17
+        height: 17
+        #碰撞箱
+        hitSize: 8
+        #颜色
+        frontColor: ffffff
+        backColor: ffd37f
+        #命中颜色
+        hitColor: ffd37f
+        #射击效果
+        shootEffect: [shootTitan, colorSparkBig,
+        {
+            #类型
+            type: WaveEffect
+            #寿命
+            lifetime: 12
+            #尺寸
+            sizeTo: 20
+            #描边
+            strokeFrom: 3
+            strokeTo: 0.3
+            #颜色
+            colorFrom: ffd37f
+            colorTo: ffd37f
+        }]
+        #烟雾效果
+        smokeEffect: shootSmokeSmite
+        #命中效果
+        hitEffect: hitBulletColor
+        #消失效果
+        despawnEffect: [hitBulletColor,
+        {
+            #类型
+            type: WaveEffect
+            #寿命
+            lifetime: 12
+            #尺寸
+            sizeTo: 30
+            #颜色
+            colorFrom: ffd37f
+            colorTo: ffd37f
+        }]
+        #拖尾颜色
+        trailColor: ffd37f
+        #拖尾尺寸
+        trailWidth: 2.8
+        trailLength: 9
+        #拖尾旋转
+        trailRotation: true
+        #拖尾效果
+        trailEffect: disperseTrail
+        #拖尾间隔
+        trailInterval: 3
+        #贴图
+        sprite: large-orb
+        #缩放
+        shrinkY: 0
+        #追踪功率
+        homingPower: 0.1
+        #追踪范围
+        homingRange: 100
+        #追踪延迟
+        homingDelay: 20
+        #穿透
+        pierceCap: 4
+        pierceBuilding: true
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+}]

@@ -1,0 +1,286 @@
+#类型
+type: missile
+#生命
+health: 9000
+#寿命
+lifetime: 1250
+#碰撞箱
+hitSize: 1
+#速度
+speed: 1
+#转速
+rotateSpeed: 5
+#漂浮
+hovering: true
+#沉没
+canDrown: false
+#视野范围
+fogRadius: 0
+#玩家控制
+playerControllable: false
+#逻辑控制
+logicControllable: false
+#控制器
+controller: MissileAI
+#残骸
+createWreck: false
+#焦痕
+createScorch: false
+#计入敌人
+isEnemy: false
+#单位上限
+useUnitCap: false
+#放入载荷
+allowedInPayloads: false
+#边界限制
+bounded: false
+#隐藏
+hidden: true
+#绘制阴影
+drawSoftShadow: 0
+#绘制贴图
+drawBody: false
+#绘制引擎
+drawCell: false
+#可被瞄准
+targetable: false
+#数据显示
+hoverable: false
+#地图绘制
+drawMinimap: false
+#死亡音效
+deathSound: none
+#死亡震动
+deathShake: 0
+#死亡效果
+deathExplosionEffect: none
+#引擎尺寸
+engineSize: 0
+#禁用环境
+envDisabled: 0
+#能力
+abilities: [{
+    #类型
+    type: EnergyFieldAbility
+    #伤害
+    damage: 325
+    #重装
+    reload: 15
+    #范围
+    range: 120
+    #位置
+    x: 0
+    y: -5
+    #目标数
+    maxTargets: 1
+    #修复
+    healPercent: 1
+    #颜色
+    color: 52c2ff
+    #伤害效果
+    damageEffect: [{
+        #类型
+        type: WrapEffect
+        #效果
+        effect: chainLightning
+        #颜色
+        color: a9d8ff
+    }
+    {
+        #类型
+        type: WrapEffect
+        #效果
+        effect: chainLightning
+        #颜色
+        color: 52c2ff
+    }
+    {
+        #类型
+        type: WrapEffect
+        #效果
+        effect: chainLightning
+        #颜色
+        color: bd7bff
+    }]
+    #治疗效果
+    healEffect: none
+    #分段
+    sectors: 0
+    #效果半径
+    effectRadius: 8
+    #状态
+    status: none
+}]
+#武器
+weapons: [{
+    #位置
+    x: 0
+    y: 0
+    #重装
+    reload: 1
+    #镜像
+    mirror: false
+    #射锥
+    shootCone: 360
+    #自控
+    aiControllable: false
+    #死亡射击
+    shootOnDeath: true
+    #射击音效
+	shootSound: explosion
+    #子弹
+    bullet: {
+        #类型
+        type: ExplosionBulletType
+        #命中颜色
+        hitColor: 52c2ff
+        #射击效果
+        shootEffect: titanExplosionSmall
+        #集束弹
+        fragBullet: {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 60
+            #伤害
+            damage: 25
+            #速度
+            speed: 3
+            #命中效果
+            hitEffect:	{
+                #类型
+                type: WaveEffect
+                #寿命
+                lifetime: 50
+                #尺寸
+                sizeFrom: 24
+                sizeTo: 24
+                #描边
+                strokeFrom: 0
+                strokeTo: 2
+                #颜色
+                colorFrom: 52c2ff00
+                colorTo: a9d8ff
+            }
+            #消失效果
+            despawnEffect: none
+            #集束弹
+            fragBullet: {
+                #类型
+                type: BulletType
+                #寿命
+                lifetime: 40
+                #伤害
+                damage: 0
+                #速度
+                speed: 0
+                #命中效果
+                hitEffect:	{
+                    #扩散
+                    length: 0
+                    #寿命
+                    lifetime: 10
+                    #粒子数
+                    particles: 1
+                    #尺寸
+                    sizeFrom: 24
+                    sizeTo: 24
+                    #颜色
+                    colorFrom: a9d8ff
+                    colorTo: 52c2ff00
+                }
+                #命中音效
+                hitSound: explosion
+                #消失效果
+                despawnEffect: none
+                #集束弹
+                fragBullet: {
+                    #类型
+                    type: EmpBulletType
+                    #寿命
+                    lifetime: 0
+                    #伤害
+                    damage: 50
+                    #半径
+                    radius: 24
+                    #命中颜色
+                    hitColor: a9d8ff
+                    #命中效果
+                    hitEffect: none
+                    #消失效果
+                    despawnEffect: none
+                    #连锁效果
+                    chainEffect: [chainEmp, {
+                        #类型
+                        type: SoundEffect
+                        #音效
+                        sound: shockBullet
+                        #效果
+                        effect: hitBulletColor
+                    }]
+                    #附加效果
+                    applyEffect: hitBulletColor
+                    #电网效果
+                    hitPowerEffect: hitBulletColor
+                    #电网伤害
+                    powerDamageScl: 1
+                    #单位伤害
+                    unitDamageScl: 1
+                    #加速
+                    timeIncrease: 0
+                    #电网减速
+                    powerSclDecrease: 1
+                    #伤害半径
+                    splashDamageRadius: 24
+                }
+                #爆裂数量
+                fragBullets: 1
+                #爆裂移位
+                fragOffsetMax: 1
+                #范围伤害
+                splashDamage: 325
+                #伤害半径
+                splashDamageRadius: 24
+                #撞击全部
+                collides: false
+                #撞击建筑
+                collidesTiles: false
+                #拦截
+                hittable: false
+                #吸收
+                absorbable: false
+            }
+            #爆裂数量
+            fragBullets: 1
+            #爆裂移位
+            fragOffsetMax: 1
+            #追踪功率
+            homingPower: 0.1
+            #追踪范围
+            homingRange: 120
+            #拦截
+            hittable: false
+            #吸收
+            absorbable: false
+        }
+        #爆裂变角
+        fragRandomSpread: 180
+        #爆裂恒角
+        fragAngle: 180
+        #爆裂数量
+        fragBullets: 15
+        #爆裂寿命
+        fragLifeMin: 0.75
+        #爆裂弹速
+        fragVelocityMin: 1
+        #爆裂移位
+        fragOffsetMin: 10
+        fragOffsetMax: 10
+        #范围伤害
+        splashDamage: 325
+        #伤害半径
+        splashDamageRadius: 30
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+}]

@@ -1,0 +1,267 @@
+#类型
+type: missile
+#生命
+health: 45
+#寿命
+lifetime: 491
+#速度
+speed: 4
+#转速
+rotateSpeed: 3
+#轮廓颜色
+outlineColor: 424c4f
+#视野范围
+fogRadius: 6
+#飞行
+flying: true
+#低飞
+lowAltitude: true
+#拖尾
+trailLength: 7
+#拖尾颜色
+trailColor: 5ec1bf
+#玩家控制
+playerControllable: false
+#残骸
+createWreck: false
+#焦痕
+createScorch: false
+#计入敌人
+isEnemy: false
+#单位上限
+useUnitCap: false
+#放入载荷
+allowedInPayloads: false
+#边界限制
+bounded: false
+#隐藏
+hidden: true
+#数据显示
+hoverable: false
+#地图绘制
+drawMinimap: false
+#单一目标
+singleTarget: true
+#死亡音效
+deathSound: none
+#死亡震动
+deathShake: 0
+#玩家控制
+playerControllable: false
+#逻辑控制
+logicControllable: false
+#控制器
+controller: MissileAI
+#引擎颜色
+engineColor: 5ec1bf
+#引擎尺寸
+engineSize: 2
+#引擎层级
+engineLayer: 110
+#死亡效果
+deathExplosionEffect: [{
+    #类型
+    type: WaveEffect
+    #寿命
+    lifetime: 60
+    #颜色
+    colorFrom: 5ec1bf
+    colorTo: 5ec1bf
+    #描边
+    strokeFrom: 5
+    #尺寸
+    sizeTo: 10
+    #函数
+    interp: pow10Out
+}
+{
+    #显示层
+    layer: 110.01
+    #扩散
+    length: 30
+    #寿命
+    lifetime: 15
+    #线尺寸
+    lenFrom: 5
+    lenTo: 20
+    #描边
+    strokeFrom: 1
+    strokeTo: 3
+    #粒子数
+    particles: 1
+    #初始旋转
+    baseRotation: 90
+    #跟随旋转
+    followParent: false
+    #使用旋转
+    useRotation: false
+    #锥度
+    cone: 0
+    #线
+    line: true
+    #颜色
+    colorFrom: 5ec1bf
+    colorTo: 5ec1bf00
+    #函数
+    interp: pow3In
+}]
+#部件
+parts: [{
+    #类型
+    type: ShapePart
+    #颜色
+    color: 5ec1bf
+    colorTo: ffffff
+    #圆
+    circle: true
+    #半径
+    radius: 1.5
+    #层级
+    layer: 110
+    #进程
+    progress: {
+        #类型
+        type: life
+        #操作
+        op: curve
+        #函数
+        interp: pow5In
+    }
+}
+{
+    #类型
+	type: RegionPart
+	#贴图
+	suffix: -侧翼
+	#镜像
+    mirror: true
+    #位置
+    x: 0.75
+    y: -1.5
+	#移动
+	moveY: 1.5
+    moveRot: 32
+    #旋转
+    rotation: -6
+	#进程
+	progress: {
+        #类型
+        type: life
+        #操作
+        op: mul
+        #量
+        amount: 5
+    }
+}]
+#禁用环境
+envDisabled: 0
+#武器
+weapons: [{
+    #位置
+    x: 0
+    y: 0
+    #重装
+    reload: 1
+    #镜像
+    mirror: false
+    #射锥
+    shootCone: 360
+    #自控
+    aiControllable: false
+    #死亡射击
+    shootOnDeath: true
+    #射击音效
+	shootSound: shootLaser
+    #子弹
+    bullet: {
+        #类型
+        type: ExplosionBulletType
+        #伤害
+        damage: 0
+        #命中颜色
+        hitColor: 5ec1bf
+        #射击效果
+        shootEffect: none
+        #烟雾效果
+        smokeEffect: none
+        #集束弹
+        fragBullet: {
+            #类型
+            type: LaserBulletType
+            #伤害
+            damage: 52.5
+            #长度
+            length: 60
+            #颜色
+            colors: [5ec1bfaa,94d6d4,ffffff]
+            #侧光尺寸
+            sideWidth: 1
+            #穿透
+            pierceCap: 2
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂弹数
+        fragBullets: 1
+        #爆裂移位
+        fragOffsetMax: 1
+        #最大范围
+        maxRange: 30
+    }
+}
+{
+    #位置
+    x: 0
+    y: 0
+    #重装
+    reload: 15
+    #交替
+    alternate: false
+    #射锥
+    shootCone: 360
+    #射击音效
+    shootSound: shootMissile
+    #基础旋转
+    baseRotation: 75
+	#子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 50
+        #伤害
+        damage: 50
+        #速度
+        speed: 4
+        #尺寸
+        width: 3
+        height: 8
+        #射击效果
+        shootEffect: none
+        #烟雾效果
+        smokeEffect: none
+        #命中效果
+        hitEffect: flakExplosion
+        #消失效果
+        despawnEffect: flakExplosion
+        #贴图
+        sprite: missile-large
+        #拖尾颜色
+        trailColor: f9c27a
+        #拖尾尺寸
+        trailWidth: 1
+        trailLength: 10
+        #继承速度
+        keepVelocity: false
+        #追踪功率
+        homingPower: 0.2
+        #追踪范围
+        homingRange: 200
+        #追踪延迟
+        homingDelay: 1
+        #碰撞地面
+        collidesGround: false
+        #基础范围
+        rangeOverride: 160
+    }
+}]

@@ -1,0 +1,111 @@
+#类型
+type: missile
+#生命
+health: 1
+#寿命
+lifetime: 90
+#碰撞箱
+hitSize: 1
+#速度
+speed: 0
+#转速
+rotateSpeed: 0
+#漂浮
+hovering: true
+#沉没
+canDrown: false
+#视野范围
+fogRadius: 0
+#玩家控制
+playerControllable: false
+#逻辑控制
+logicControllable: false
+#控制器
+controller: MissileAI
+#残骸
+createWreck: false
+#焦痕
+createScorch: false
+#计入敌人
+isEnemy: false
+#单位上限
+useUnitCap: false
+#放入载荷
+allowedInPayloads: false
+#边界限制
+bounded: false
+#隐藏
+hidden: true
+#绘制阴影
+drawSoftShadow: 0
+#绘制贴图
+drawBody: false
+#绘制引擎
+drawCell: false
+#可被瞄准
+targetable: false
+#数据显示
+hoverable: false
+#地图绘制
+drawMinimap: false
+#死亡音效
+deathSound: none
+#死亡震动
+deathShake: 0
+#死亡效果
+deathExplosionEffect: none
+#引擎尺寸
+engineSize: 0
+#禁用环境
+envDisabled: 0
+#武器
+weapons: [{
+    #位置
+    x: 0
+    y: 0
+    #重装
+    reload: 60
+    #镜像
+    mirror: false
+    #旋转
+    rotate: true
+    #射击音效
+	shootSound: none
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 35
+        #伤害
+        damage: 168.75
+        #速度
+        speed: 8
+        #尺寸
+        width: 8
+        height: 10
+        #颜色
+        frontColor: ffffff
+        backColor: beed9b
+        #命中颜色
+        hitColor: beed9b
+        #命中效果
+        hitEffect: blastExplosion
+        #消失效果
+        despawnEffect: blastExplosion
+        #拖尾尺寸
+        trailWidth: 2
+        trailLength: 6
+        #拖尾颜色
+        trailColor: beed9b
+        #贴图
+        sprite: missile-large
+        #缩放
+        shrinkX: 0
+        shrinkY: 0
+        #穿透
+        pierceCap: 2
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+}]
