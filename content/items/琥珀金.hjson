@@ -1,0 +1,10 @@
+#名称
+name: 琥珀金
+#颜色
+color: ffffa3
+#电荷量
+charge: 0.1
+#建造材料
+buildable: false
+#永久解锁
+alwaysUnlocked: true

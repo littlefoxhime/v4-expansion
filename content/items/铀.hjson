@@ -1,0 +1,12 @@
+#名称
+name: 铀
+#颜色
+color: beed9b
+#爆炸性
+explosiveness: 0.5
+#放射性
+radioactivity: 0.3
+#建造材料
+buildable: false
+#永久解锁
+alwaysUnlocked: true

@@ -1,0 +1,10 @@
+#名称
+name: 铥
+#颜色
+color: a7f3cb
+#成本
+cost: 1.1
+#血量提升
+healthScaling: 0.8
+#永久解锁
+alwaysUnlocked: true

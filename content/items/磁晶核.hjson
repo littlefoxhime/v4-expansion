@@ -1,0 +1,12 @@
+#名称
+name: 磁晶核
+#颜色
+color: 8deebb
+#爆炸性
+explosiveness: 1
+#电荷量
+charge: 1.75
+#建造材料
+buildable: false
+#永久解锁
+alwaysUnlocked: true

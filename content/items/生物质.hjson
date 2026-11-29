@@ -1,0 +1,10 @@
+#名称
+name: 生物质
+#颜色
+color: 648b55
+#可燃性
+flammability: 0.4
+#建造材料
+buildable: false
+#永久解锁
+alwaysUnlocked: true

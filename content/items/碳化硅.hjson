@@ -1,0 +1,10 @@
+#名称
+name: 碳化硅
+#颜色
+color: 3c4448
+#成本
+cost: 1.6
+#血量提升
+healthScaling: 1.2
+#永久解锁
+alwaysUnlocked: true

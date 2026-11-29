@@ -1,0 +1,8 @@
+#名称
+name: 铂金
+#颜色
+color: b5c2d9
+#成本
+cost: 1.5
+#永久解锁
+alwaysUnlocked: true

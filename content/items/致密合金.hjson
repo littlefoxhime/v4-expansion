@@ -1,0 +1,8 @@
+#名称
+name: 致密合金
+#颜色
+color: b2c6d2
+#血量提升
+healthScaling: 0.5
+#永久解锁
+alwaysUnlocked: true

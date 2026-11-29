@@ -1,0 +1,16 @@
+#名称
+name: 不稳化合物
+#颜色
+color: e6ffba
+#爆炸性
+explosiveness: 2
+#可燃性
+flammability: 2
+#放射性
+radioactivity: 2
+#电荷量
+charge: 2
+#建造材料
+buildable: false
+#永久解锁
+alwaysUnlocked: true

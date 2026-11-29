@@ -1,0 +1,8 @@
+#名称
+name: 未知物质
+#颜色
+color: ece1c7
+#建造材料
+buildable: false
+#永久解锁
+alwaysUnlocked: true

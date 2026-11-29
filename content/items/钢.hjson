@@ -1,0 +1,8 @@
+#名称
+name: 钢
+#颜色
+color: f2f2f2
+#血量提升
+healthScaling: 0.3
+#永久解锁
+alwaysUnlocked: true

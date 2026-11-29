@@ -1,0 +1,10 @@
+#名称
+name: 铁
+#颜色
+color: c0a8a6
+#成本
+cost: 0.5
+#血量提升
+healthScaling: 0.1
+#永久解锁
+alwaysUnlocked: true
