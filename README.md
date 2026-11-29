@@ -1,5 +1,6 @@
 # v4-expansion
-注意：目前没有上传完成，无法使用，已上传的代码是可用的，但包含需要其他代码的部分会无法运行而报错
+
+The English text is machine-translated and accuracy is not guaranteed.
 
 v4拓展，代码全中文标记以供学习，贴图源自游戏本身修改，制作的内容尽可能复杂些，和原版独立
 
