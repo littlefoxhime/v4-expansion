@@ -1,0 +1,102 @@
+#名称
+name: 标枪
+#介绍
+description: 一种入侵战机，可以加速到极快的速度，利用远程导弹突击目标
+#类型
+type: tether
+#生命
+health: 170
+#碰撞箱
+hitSize: 10
+#速度
+speed: 6
+#转速
+rotateSpeed: 10
+#装甲
+armor: 5
+#视野范围
+fogRadius: 0
+#飞行
+flying: true
+#拖尾
+trailLength: 15
+#拖尾颜色
+trailColor: d3ddff
+#阻力
+drag: 0.1
+#加速
+accel: 0.12
+#负荷量
+payloadCapacity: 192
+#拾取单位
+pickupUnits: false
+#可放入负荷
+allowedInPayloads: false
+#引擎颜色
+engineColor: d3ddff
+#引擎移位
+engineOffset: 5.5
+#禁用环境
+envDisabled: 0
+#武器
+weapons: [{
+    #位置
+    x: 3
+    y: 2
+    #重装
+    reload: 30
+    #射击音效
+    shootSound: shootMissile
+    #随机速度
+    velocityRnd: 0.2
+    #误差
+    inaccuracy: 2
+    #射击
+    shoot: {
+        #类型
+        type: ShootPattern
+        #射击数
+        shots: 4
+    }
+    #子弹
+    bullet: {
+        #类型
+        type: MissileBulletType
+        #寿命
+        lifetime: 90
+        #伤害
+        damage: 10.5
+        #速度
+        speed: 5
+        #颜色
+        frontColor: fff8e8
+        backColor: f9c27a
+        #尺寸
+        width: 8
+        height: 10
+        #阻力
+        drag: -0.003
+        #缩放
+        shrinkY: 0
+        #命中颜色
+        hitColor: d1efff
+        #命中效果
+        hitEffect: blastExplosion
+        #消失效果
+        despawnEffect: blastExplosion
+        #拖尾颜色
+        trailColor: b6c6fd
+        #范围伤害
+        splashDamage: 1
+        #伤害半径
+        splashDamageRadius: 20
+        #波动频率
+        weaveScale: 8
+        #波动幅度
+        weaveMag: 2
+        #追踪延迟
+        homingDelay: 10
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

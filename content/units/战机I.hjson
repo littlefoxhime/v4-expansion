@@ -1,0 +1,141 @@
+#名称
+name: 自回收战斗型无人机
+#类型
+type: missile
+#生命
+health: 1250
+#寿命
+lifetime: 3600
+#碰撞箱
+hitSize: 9
+#速度
+speed: 2.5
+#转速
+rotateSpeed: 10
+#轮廓颜色
+outlineColor: 2d2f39
+#护甲
+armor: 15
+#视野范围
+fogRadius: 0
+#飞行
+flying: true
+#拖尾
+trailLength: 5
+#阻力
+drag: 0.04
+#加速
+accel: 0.08
+#玩家控制
+playerControllable: false
+#残骸
+createWreck: false
+#焦痕
+createScorch: false
+#是敌人
+isEnemy: false
+#可放入负荷
+allowedInPayloads: false
+#数量限制
+useUnitCap: false
+#推离地图
+bounded: false
+#隐藏
+hidden: true
+#数据显示
+hoverable: false
+#单一目标
+singleTarget: true
+#引擎移位
+engineOffset: 5.75
+#死亡音效
+deathSound: none
+#死亡震动
+deathShake: 0
+#死亡效果
+deathExplosionEffect: [{
+    #类型
+    type: WaveEffect
+    #寿命
+    lifetime: 60
+    #颜色
+    colorFrom: f9c27a
+    colorTo: f9c27a
+    #描边
+    strokeFrom: 5
+    #尺寸
+    sizeTo: 10
+    #函数
+    interp: pow10Out
+}
+{
+    #显示层
+    layer: 110.01
+    #扩散
+    length: 30
+    #寿命
+    lifetime: 15
+    #线尺寸
+    lenFrom: 5
+    lenTo: 20
+    #描边
+    strokeFrom: 1
+    strokeTo: 3
+    #粒子数
+    particles: 1
+    #初始旋转
+    baseRotation: 90
+    #跟随旋转
+    followParent: false
+    #使用旋转
+    useRotation: false
+    #锥度
+    cone: 0
+    #线
+    line: true
+    #颜色
+    colorFrom: ffd37f
+    colorTo: ffd37f00
+    #函数
+    interp: pow3In
+}]
+#禁用环境
+envDisabled: 0
+#武器
+weapons: [{
+    #位置
+    x: 0.1
+    y: -1.5
+    #重装
+    reload: 6.5
+    #射锥
+    shootCone: 45
+    #交替
+    alternate: false
+    #基础旋转
+    baseRotation: 2
+    #弹壳
+    ejectEffect: casing1
+	#子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #伤害
+        damage: 50
+        #速度
+        speed: 4
+        #尺寸
+        width: 3
+        height: 8
+        #命中效果
+        hitEffect: hitBulletSmall
+        #消失效果
+        despawnEffect: hitBulletSmall
+        #贴图
+        sprite: missile-large
+        #命中下层
+        hitUnder: true
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

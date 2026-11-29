@@ -1,0 +1,192 @@
+#名称
+name: 三叉戟
+#介绍
+description: 支援型战机，其能源弹能够暂时大幅提升建筑效率
+#类型
+type: tether
+#生命
+health: 275
+#碰撞箱
+hitSize: 11
+#速度
+speed: 2
+#转速
+rotateSpeed: 10
+#视野范围
+fogRadius: 30
+#飞行
+flying: true
+#建造速度
+buildSpeed: 2.75
+#拖尾
+trailLength: 10
+#拖尾颜色
+trailColor: ffd37f
+#阻力
+drag: 0.017
+#加速
+accel: 0.06
+#负荷量
+payloadCapacity: 256
+#拾取单位
+pickupUnits: false
+#可放入负荷
+allowedInPayloads: false
+#禁用环境
+envDisabled: 0
+#能力
+abilities: [{
+    #类型
+    type: EnergyFieldAbility
+    #伤害
+    damage: 300
+    #重装
+    reload: 160
+    #范围
+    range: 240
+    #位置
+    x: 0
+    y: -5
+    #目标数
+    maxTargets: 3
+    #修复
+    healPercent: 2.5
+    #颜色
+    color: ffd37f
+    #伤害效果
+    damageEffect: [{
+        #类型
+        type: WrapEffect
+        #效果
+        effect: chainLightning
+        #颜色
+        color: ffffff
+    }
+    {
+        #类型
+        type: WrapEffect
+        #效果
+        effect: chainEmp
+        #颜色
+        color: f3e979
+    }
+    {
+        #类型
+        type: WrapEffect
+        #效果
+        effect: chainLightning
+        #颜色
+        color: ffffff
+    }]
+    #治疗效果
+    healEffect: {
+        #类型
+        type: WrapEffect
+        #效果
+        effect: shieldApply
+        #颜色
+        color: ffd37f
+    }
+    #分段
+    sectors: 10
+    sectorRad: 0.05
+    #效果半径
+    effectRadius: 3
+    #状态
+    status: none
+}]
+#武器
+weapons: [{
+    #位置
+    x: 0
+    y: 0
+    #射击口
+    shootY: 0
+    #重装
+    reload: 25
+    #误差
+    inaccuracy: 20
+    #镜像
+    mirror: false
+    #射击音效
+    shootSound: shootHorizon
+    #射击
+    shoot: {
+        #射击数
+        shots: 8
+        #射击延迟
+        shotDelay: 1
+    }
+    #子弹
+    bullet: {
+        #类型
+        type: EmpBulletType
+        #寿命
+        lifetime: 30
+        #伤害
+        damage: 12.5
+        #速度
+        speed: 0
+        #颜色
+        frontColor: ffffff
+        backColor: ffd37f
+        #尺寸
+        width: 10
+        height: 14
+        #贴图
+        sprite: shell
+        #缩放
+        shrinkY: 0.7
+        #命中颜色
+        hitColor: ffd37f
+        #射击效果
+        shootEffect: none
+        #烟雾效果
+        smokeEffect: none
+        #命中效果
+        hitEffect: flakExplosion
+        #消失效果
+        despawnEffect: hitLaserColor
+        #命中音效
+        hitSound: explosion
+        #电网效果
+        hitPowerEffect: hitLaserBlast
+        #附加效果
+        applyEffect: {
+            #类型
+            type: WrapEffect
+            #效果
+            effect: shieldApply
+            #颜色
+            color: ffd37f
+        }
+        #半径
+        radius: 25
+        #电网伤害
+        powerDamageScl: 1
+        #加速
+        timeIncrease: 5
+        #加速时长
+        timeDuration: 18000
+        #电网减速
+        powerSclDecrease: 1
+        #继承速度
+        keepVelocity: false
+        #范围伤害
+        splashDamage: 16
+        #伤害半径
+        splashDamageRadius: 25
+        #命中单位
+        hitUnits: false
+        #撞击全部
+        collides: false
+        #撞击建筑
+        collidesTiles: false
+        #碰撞空中
+        collidesAir: false
+        #最大范围
+        maxRange: 16
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

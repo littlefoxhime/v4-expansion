@@ -1,0 +1,162 @@
+#名称
+name: 防御机
+#介绍
+description: 向目标发射穿透型月牙弹，不能移动
+#类型
+type: tether
+#生命
+health: 170
+#碰撞箱
+hitSize: 11
+#速度
+speed: 0
+#转速
+rotateSpeed: 10
+#视野范围
+fogRadius: 0
+#轮廓颜色
+outlineColor: 2d2f39
+#阻力
+accel: 50
+#多目标
+forceMultiTarget: true
+#负荷量
+payloadCapacity: 0
+#玩家控制
+playerControllable: false
+#逻辑控制
+logicControllable: false
+#计入敌人
+isEnemy: false
+#单一目标
+singleTarget: true
+#禁用环境
+envDisabled: 0
+#武器
+weapons: [{
+    #位置
+    x: 3
+    y: 2
+    #重装
+    reload: 6
+    #射锥
+    shootCone: 15
+    #误差
+    inaccuracy: 2
+    #射击音效
+    shootSound: shootAlpha
+    #预测轨迹
+    predictTarget: false
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 56.25
+        #伤害
+        damage: 25
+        #速度
+        speed: 8
+        #颜色
+        frontColor: d1efff
+        backColor: d1efff
+        #命中颜色
+        hitColor: d1efff
+        #射击效果
+        shootEffect: shootSmallColor
+        #命中效果
+        hitEffect: hitBulletColor
+        #消失效果
+        despawnEffect: hitBulletColor
+        #拖尾尺寸
+        trailWidth: 1
+        trailLength: 3
+        #拖尾颜色
+        trailColor: d1efff
+        #波动频率
+        weaveScale: 1
+        #波动幅度
+        weaveMag: 8
+        #继承速度
+        keepVelocity: false
+        #反弹
+        reflectable: false
+        #追踪功率
+        homingPower: 0.05
+        #追踪范围
+        homingRange: 150
+        #追踪延迟
+        homingDelay: 10
+    }
+}
+{
+    #位置
+    x: 0
+    y: 0
+    #射击口
+    shootY: 0
+    #重装
+    reload: 360
+    #射锥
+    shootCone: 360
+    #射击
+    shoot: {
+        #类型
+        type: ShootSpread
+        #射击
+        shots: 15
+        #角度
+        spread: 24
+    }
+    #射击音效
+    shootSound: shootDiffuse
+    #镜像
+    mirror: false
+    #控制
+    controllable: false
+    #自动目标
+    autoTarget: true
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 175
+        #伤害
+        damage: 25
+        #速度
+        speed: 4
+        #颜色
+        frontColor: d1efff
+        backColor: d1efff
+        #尺寸
+        width: 8
+        height: 8
+        #旋转
+        spin: -20
+        #贴图
+        sprite: v4拓展-月牙
+        #缩放
+        shrinkX: 0
+        shrinkY: 0
+        #射击效果
+        shootEffect: none
+        #命中颜色
+        hitColor: d1efff
+        #命中效果
+        hitEffect: hitBulletColor
+        #消失效果
+        despawnEffect: hitBulletColor
+        #追踪功率
+        homingPower: 0.1
+        #追踪范围
+        homingRange: 300
+        #穿透
+        pierce: true
+        pierceBuilding: true
+        #基础范围
+        rangeOverride: 600
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

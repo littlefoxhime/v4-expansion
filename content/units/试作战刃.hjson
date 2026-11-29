@@ -1,0 +1,392 @@
+#名称
+name: 试作战刃
+#介绍
+description: 实验型，能够召唤大量导弹攻击
+#类型
+type: tether
+#生命
+health: 240
+#碰撞箱
+hitSize: 11
+#速度
+speed: 4
+#转速
+rotateSpeed: 20
+#轮廓颜色
+outlineColor: 424c4f
+#护甲
+armor: 30
+#视野范围
+fogRadius: 50
+#飞行
+flying: true
+#低飞
+lowAltitude: true
+#采矿速度
+mineSpeed: 6.25
+#采矿等级
+mineTier: 5
+#开采地矿
+mineFloor: false
+#开采墙矿
+mineWalls: true
+#建造速度
+buildSpeed: 1.25
+#拖尾
+trailLength: 15
+#拖尾颜色
+trailColor: feb380
+#阻力
+drag: 0.06
+#加速
+accel: 0.11
+#面对目标
+faceTarget: false
+#部件
+parts: [{
+    #类型
+    type: ShapePart
+    #颜色
+    color: feb380
+    #圆
+    circle: true
+    #空心
+    hollow: true
+    #描边
+    stroke: 0
+    strokeTo: 2
+    #半径
+    radius: 110
+    #层级
+    layer: 110
+    #索引
+    weaponIndex: 2
+    #进程
+    progress: warmup
+}
+{
+    #类型
+    type: ShapePart
+    #颜色
+    color: feb380
+    #圆
+    circle: true
+    #空心
+    hollow: true
+    #描边
+    stroke: 0
+    strokeTo: 2
+    #半径
+    radius: 90
+    #层级
+    layer: 110
+    #索引
+    weaponIndex: 2
+    #进程
+    progress: warmup
+}
+{
+    #类型
+    type: HaloPart
+    #颜色
+    color: feb380
+    #空心
+    hollow: true
+    #边数
+    sides: 3
+    #描边
+    stroke: 0
+    strokeTo: 1.6
+    #半径
+    radius: 0
+    radiusTo: 9
+    haloRadius: 100
+    #数量
+    shapes: 5
+    #层级
+    layer: 110
+    #索引
+    weaponIndex: 2
+    #旋转
+    shapeRotation: 30
+    #转速
+    haloRotateSpeed: -1.5
+    #进程
+    progress: warmup
+}
+{
+    #类型
+    type: HaloPart
+    #颜色
+    color: feb380
+    #空心
+    hollow: true
+    #边数
+    sides: 3
+    #描边
+    stroke: 0
+    strokeTo: 1.6
+    #半径
+    radius: 0
+    radiusTo: 9
+    haloRadius: 100
+    #数量
+    shapes: 5
+    #层级
+    layer: 110
+    #索引
+    weaponIndex: 2
+    #旋转
+    shapeRotation: 210
+    #转速
+    haloRotateSpeed: -1.5
+    #进程
+    progress: warmup
+}
+{
+    #类型
+    type: HaloPart
+    #颜色
+    color: feb380
+    #空心
+    hollow: true
+    #边数
+    sides: 4
+    #描边
+    stroke: 0
+    strokeTo: 1
+    #半径
+    radius: 0
+    radiusTo: 9
+    haloRadius: 100
+    #数量
+    shapes: 5
+    #层级
+    layer: 110
+    #索引
+    weaponIndex: 2
+    #旋转
+    haloRotation: 36
+    #转速
+    haloRotateSpeed: -1.5
+    #进程
+    progress: warmup
+}
+{
+    #类型
+    type: HaloPart
+    #颜色
+    color: feb380
+    #空心
+    hollow: true
+    #边数
+    sides: 4
+    #描边
+    stroke: 0
+    strokeTo: 1
+    #半径
+    radius: 0
+    radiusTo: 6
+    haloRadius: 100
+    #数量
+    shapes: 5
+    #层级
+    layer: 110
+    #索引
+    weaponIndex: 2
+    #旋转
+    haloRotation: 36
+    shapeRotation: 45
+    #转速
+    haloRotateSpeed: -1.5
+    #进程
+    progress: warmup
+}]
+#容量
+itemCapacity: 60
+#负荷量
+payloadCapacity: 768
+#可放入负荷
+allowedInPayloads: false
+#引擎颜色
+engineColor: feb380
+#引擎移位
+engineOffset: 6
+#禁用环境
+envDisabled: 0
+#能力
+abilities: [{
+    #类型
+    type: ForceFieldAbility
+    #半径
+    radius: 20
+    #最大值
+    max: 2500
+}]
+#武器
+weapons: [{
+    #名称
+    name: 战刃枪
+    #位置
+    x: 1
+    y: 2
+    #重装
+	reload: 15
+    #误差
+    inaccuracy: 3
+    #射击音效
+    shootSound: shootAlpha
+    #顶部
+    top: false
+    #旋转
+    rotate: true
+    #射击
+    shoot: {
+        #类型
+        type: ShootSpread
+        #射击数
+        shots: 2
+        #射击延迟
+        shotDelay: 3
+        #扩散
+        spread: 2
+    }
+    #子弹
+    bullet: {
+        #类型
+        type: LaserBoltBulletType
+        #寿命
+        lifetime: 70
+        #伤害
+        damage: 25
+        #速度
+        speed: 3.5
+        #尺寸
+        width: 1.5
+        height: 5
+        #颜色
+        backColor: ffd27e
+        #光色
+        lightColor: ffd27e
+        #命中颜色
+        hitColor: ffd27e
+        #射击效果
+        shootEffect: shootSmallColor
+        #烟雾效果
+        smokeEffect: hitLaserColor
+        #命中效果
+        hitEffect: hitBulletColor
+        #消失效果
+        despawnEffect: hitBulletColor
+        #拖尾颜色
+        trailColor: ffd27e
+        #拖尾尺寸
+        trailWidth: 1
+        trailLength: 4
+        #速度调整
+        scaleKeepVelocity: true
+        #追踪功率
+        homingPower: 0.04
+    }
+}
+{
+    #位置
+    x: 0
+    y: 0
+    #射击口
+    shootY: 0
+    #镜像
+    mirror: false
+    #重装
+	reload: 360
+    #射锥
+    shootCone: 15
+    #射击音效
+    shootSound: shootMissile
+    #控制
+    controllable: false
+    #自动目标
+    autoTarget: true
+    #旋转
+    rotate: true
+    #射击
+    shoot: {
+        #类型
+        type: ShootSummon
+        #位置
+        x: 0
+        y: 0
+        #半径
+        radius: 90
+        #射击数
+        shots: 100
+    }
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 125
+        #伤害
+        damage: 5
+        #速度
+        speed: 4
+        #尺寸
+        width: 8
+        height: 8
+        #颜色
+        backColor: feb380
+        #命中颜色
+        hitColor: feb380
+        #射击效果
+        shootEffect: [squareWaveEffect, squareWaveEffect]
+        #烟雾效果
+        smokeEffect: squareWaveEffect
+        #命中效果
+        hitEffect: {
+            #类型
+            type: ExplosionEffect
+            #颜色
+            waveColor: feb380
+            sparkColor: feb380
+            #波半径
+            waveRad: 30
+        }
+        #命中音效
+        hitSound: explosionArtillery
+        #消失效果
+        despawnEffect: none
+        #贴图
+        sprite: missile
+        #缩放
+        shrinkX: 0
+        shrinkY: 0
+        #拖尾尺寸
+        trailWidth: 1
+        trailLength: 15
+        #拖尾颜色
+        trailColor: feb380
+        #继承速度
+        keepVelocity: false
+        #追踪功率
+        homingPower: 0.05
+        #追踪范围
+        homingRange: 200
+        #追踪光标
+        followAimSpeed: 1
+        #范围伤害
+        splashDamage: 25
+        #伤害半径
+        splashDamageRadius: 30
+        #单位穿甲
+        armorMultiplier: 0.5
+        #建筑穿甲
+        blockArmorMultiplier: 0.5
+        #附加状态
+        status: blasted
+        #基础范围
+        rangeOverride: 400
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

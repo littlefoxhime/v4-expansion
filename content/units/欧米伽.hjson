@@ -1,0 +1,142 @@
+#名称
+name: 欧米伽
+#介绍
+description: 一种笨重，装甲厚重的机甲，用于在前线攻击。它的护甲可以阻挡高达 90% 的伤害
+#类型
+type: mech
+#生命
+health: 350
+#碰撞箱
+hitSize: 10
+#速度
+speed: 0.36
+#飞行乘速
+boostMultiplier: 1.7
+#护甲
+armor: 45
+#可飞行
+canBoost: true
+#采矿速度
+mineSpeed: 4.25
+#采矿等级
+mineTier: 2
+#建造速度
+buildSpeed: 1.5
+#拖尾
+trailLength: 20
+#拖尾颜色
+trailColor: feb380
+#引擎颜色
+engineColor: feb380
+#禁用环境
+envDisabled: 0
+#能力
+abilities: [{
+    #类型
+    type: ArmorPlateAbility
+    #生命乘数
+    healthMultiplier: 0.9
+}]
+#武器
+weapons: [{
+    x: 7
+    y: 0
+    #重装
+    reload: 30
+    #射击
+    shoot: {
+        #射击数
+        shots: 4
+    }
+    #射击震动
+	shake: 3
+    #误差
+    inaccuracy: 8
+    #射击音效
+    shootSound: shootScepter
+    #部件
+    parts: [{
+        #类型
+        type: RegionPart
+        #名称
+        name: v4拓展-欧米伽武器
+        #层级
+        layer: 61
+        #移动
+        moveX: 2
+        moves: [{
+            #位置
+            x: 0
+            y: -2
+            rot: 0
+            #进程
+            progress: recoil
+        }]
+        #进程
+        progress: warmup
+    }]
+    #子弹
+    bullet: {
+        #类型
+        type: BulletType
+        #寿命
+        lifetime: 0
+        #伤害
+        damage: 0
+        #速度
+        speed: 3
+        #命中效果
+        hitEffect: none
+        #消失效果
+        despawnEffect: none
+        #集束弹
+        fragBullet: {
+            #类型
+            type: MissileBulletType
+            #寿命
+            lifetime: 120
+            #伤害
+            damage: 12
+            #速度
+            speed: 2.7
+            #颜色
+            frontColor: fff8e8
+            backColor: f9c27a
+            #尺寸
+            width: 8
+            height: 8
+            #阻力
+            drag: -0.003
+            #缩放
+            shrinkY: 0
+            #拖尾颜色
+            trailColor: 808080
+            #命中颜色
+            hitColor: d1efff
+            #命中效果
+            hitEffect: blastExplosion
+            #消失效果
+            despawnEffect: blastExplosion
+            #范围伤害
+            splashDamage: 10
+            #伤害半径
+            splashDamageRadius: 25
+            #波动频率
+            weaveScale: 8
+            #波动幅度
+            weaveMag: 2
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂数量
+        fragBullets: 1
+        #爆裂弹速
+        fragVelocityMin: 1
+        #爆裂移位
+        fragOffsetMax: 1
+        #最大范围
+        maxRange: 324
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

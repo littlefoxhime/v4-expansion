@@ -1,0 +1,81 @@
+#名称
+name: 中型建设无人机
+#介绍
+description: 自行重建被毁建筑，协助建造
+#类型
+type: tether
+#生命
+health: 400
+#碰撞箱
+hitSize: 9
+#速度
+speed: 2.6
+#转速
+rotateSpeed: 20
+#轮廓颜色
+outlineColor: 2d2f39
+#飞行
+flying: true
+#视野范围
+fogRadius: 0
+#建造速度
+buildSpeed: 1
+#拖尾
+trailLength: 10
+#阻力
+drag: 0.05
+#加速
+accel: 0.1
+#容量
+itemCapacity: 0
+#负荷量
+payloadCapacity: 0
+#默认命令
+defaultCommand: rebuild
+#全局选中
+controlSelectGlobal: false
+#计入敌人
+isEnemy: false
+#放入载荷
+allowedInPayloads: false
+#引擎移位
+engineOffset: 6.5
+#禁用环境
+envDisabled: 0
+#武器
+weapons: [{
+    #位置
+    x: 0
+    y: 2
+    #重装
+    reload: 10
+    #射击音效
+    shootSound: shootLaser
+    #子弹
+    bullet: {
+        #类型
+        type: LaserBoltBulletType
+        #寿命
+        lifetime: 30
+        #伤害
+        damage: 13
+        #速度
+        speed: 5.2
+        #命中颜色
+        hitColor: f9c27a
+        #修复颜色
+        healColor: f9c27a
+        #修复
+        healPercent: 3
+        #碰撞团队
+        collidesTeam: true
+        #烟雾效果
+        smokeEffect: hitLaserColor
+        #命中效果
+        hitEffect: hitLaserColor
+        #消失效果
+        despawnEffect: hitLaserColor
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

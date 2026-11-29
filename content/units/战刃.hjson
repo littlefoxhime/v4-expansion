@@ -1,0 +1,181 @@
+#名称
+name: 战刃
+#介绍
+description: 一种大型，装甲厚重的武装直升机，配备燃烧机枪，有优秀的加速能力和飞快的速度
+#类型
+type: tether
+#生命
+health: 240
+#碰撞箱
+hitSize: 11
+#速度
+speed: 4
+#转速
+rotateSpeed: 20
+#护甲
+armor: 30
+#视野范围
+fogRadius: 0
+#飞行
+flying: true
+#采矿速度
+mineSpeed: 3.75
+#采矿等级
+mineTier: 4
+#建造速度
+buildSpeed: 1.2
+#拖尾
+trailLength: 15
+#拖尾颜色
+trailColor: feb380
+#阻力
+drag: 0.06
+#加速
+accel: 0.11
+#容量
+itemCapacity: 60
+#负荷量
+payloadCapacity: 512
+#默认命令
+defaultCommand: mine
+#拾取单位
+pickupUnits: false
+#可放入负荷
+allowedInPayloads: false
+#引擎颜色
+engineColor: feb380
+#引擎移位
+engineOffset: 6
+#禁用环境
+envDisabled: 0
+#武器
+weapons: [{
+    #位置
+    x: 3
+    y: -1.5
+    #重装
+    reload: 6.5
+    #射锥
+    shootCone: 15
+    #弹壳
+    ejectEffect: casing1
+    #射击音效
+    shootSound: shootDuo
+	#子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #伤害
+        damage: 7.5
+        #速度
+        speed: 4
+        #颜色
+        frontColor: feb380
+        backColor: ea8878
+        #尺寸
+        width: 10
+        height: 12
+        #命中效果
+        hitEffect: [
+            hitBulletSmall
+            fireHit
+        ]
+        #消失效果
+        despawnEffect: [
+            hitBulletSmall
+            fireHit
+        ]
+        #着火
+        makeFire: true
+        #附加状态
+        status: burning
+    }
+}
+{
+    #位置
+    x: 0
+    y: 0
+    #射击口
+    shootY: 0
+    #镜像
+    mirror: false
+    #重装
+	reload: 120
+    #射锥
+    shootCone: 15
+    #射击音效
+    shootSound: shootMissile
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 100
+        #伤害
+        damage: 5
+        #速度
+        speed: 4
+        #尺寸
+        width: 8
+        height: 8
+        #拖尾尺寸
+        trailWidth: 1
+        trailLength: 15
+        #拖尾颜色
+        trailColor: f49d7c
+        #贴图
+        sprite: missile
+        #缩放
+        shrinkX: 0
+        shrinkY: 0
+        #颜色
+        backColor: feb380
+        #命中颜色
+        hitColor: f49d7c
+        #命中效果
+        hitEffect: titanExplosion
+        #命中音效
+        hitSound: explosionArtillery
+        #消失效果
+        despawnEffect: none
+        #烟雾效果
+        smokeEffect: {
+            #跟随旋转
+            followParent: false
+            #初始旋转
+            baseRotation: 180
+            #寿命
+            lifetime: 90
+            #扩散
+            length: 35
+            #粒子数
+            particles: 40
+            #锥度
+            cone: 15
+            #尺寸
+            sizeFrom: 3
+            sizeTo: 0
+            #颜色
+            colorFrom: feb38066
+            colorTo: feb38066
+            #扩散函数
+            interp: pow3Out
+            #变化函数
+            sizeInterp: pow2In
+        }
+        #继承速度
+        keepVelocity: false
+        #追踪功率
+        homingPower: 0.05
+        #追踪范围
+        homingRange: 200
+        #范围伤害
+        splashDamage: 125
+        #伤害半径
+        splashDamageRadius: 60
+        #附加状态
+        status: blasted
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

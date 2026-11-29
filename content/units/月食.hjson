@@ -1,0 +1,499 @@
+#名称
+name: 月食
+#介绍
+description: 大幅提升攻击的飞船，但船体脆弱，弱对空
+#类型
+type: flying
+#生命
+health: 6250
+#碰撞箱
+hitSize: 46
+#速度
+speed: 0.8
+#转速
+rotateSpeed: 1.9
+#轮廓颜色
+outlineColor: 424c4f
+#护甲
+armor: 9
+#飞行
+flying: true
+#拖尾
+trailLength: 15
+#阻力
+drag: 0.04
+#加速
+accel: 0.04
+#面对目标
+faceTarget: false
+#容量
+itemCapacity: 0
+#引擎移位
+engineOffset: 21
+#引擎尺寸
+engineSize: 5.3
+#禁用环境
+envDisabled: 0
+#多目标
+forceMultiTarget: true
+#武器
+weapons: [{
+    x: 10
+    y: -2
+    #射击口
+    shootY: 0
+    #重装
+    reload: 1.75
+    #交替
+    alternate: false
+    #射锥
+    shootCone: 45
+    #射击震动
+	shake: 1
+    #后坐力
+	recoil: 0
+    #转速
+    rotateSpeed: 1.4
+    #射击音效
+    shootSound: shootMalign
+    #预测轨迹
+    predictTarget: false
+    #旋转
+    rotate: true
+    #目标间隔
+    targetInterval: 3
+    targetSwitchInterval: 3
+    #射击类型
+    shoot: {
+        #类型
+        type: ShootSummon
+        #扩散
+        spread: 15
+    }
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 40
+        #伤害
+        damage: 70
+        #速度
+        speed: 8
+        #尺寸
+        width: 12
+        height: 22
+        #碰撞箱
+        hitSize: 7
+        #颜色
+        frontColor: ffffff
+        backColor: b5c2d9
+        #拖尾尺寸
+        trailLength: 12
+        #拖尾颜色
+        trailColor: b5c2d9
+        #拖尾效果
+        trailEffect: colorSpark
+        #拖尾旋转
+        trailRotation: true
+        #拖尾间隔
+        trailInterval: 3
+        #贴图
+        sprite: missile-large
+        #命中颜色
+        hitColor: b5c2d9
+        #射击效果
+        shootEffect: shootSmokeSquareBig
+        #烟雾效果
+        smokeEffect: shootSmokeDisperse
+        #命中效果
+        hitEffect: hitSquaresColor
+        #追踪功率
+        homingPower: 0.17
+        #追踪延迟
+        homingDelay: 19
+        #追踪范围
+        homingRange: 160
+        #闪电
+        lightning: 1
+        #闪电颜色
+        lightningColor: b5c2d9
+        #闪电锥度
+        lightningCone: 15
+        #闪电长度
+        lightningLength: 30
+        #闪电伤害
+        lightningDamage: 20
+        #集束弹
+        fragBullet: {
+            #类型
+            type: LaserBulletType
+            #伤害
+            damage: 600
+            #长度
+            length: 120
+            #绘制尺寸
+            drawSize: 400
+            #颜色
+            colors: [b5c2d9aa,dae0ec,ffffff]
+            #侧光角度
+            sideAngle: 175
+            #侧光尺寸
+            sideWidth: 1
+            #穿透
+            pierceCap: 2
+            #碰撞空中
+            collidesAir: false
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂数量
+        fragBullets: 1
+        #爆裂移位
+        fragOffsetMax: 1
+        #爆裂寿命
+        fragLifeMin: 1
+        #碰撞空中
+        collidesAir: false
+        #最大范围
+        maxRange: 440
+    }
+}
+{
+    x: 17
+    y: -2
+    #射击口
+    shootY: 0
+    #重装
+    reload: 65
+    #交替
+    alternate: false
+    #后坐力
+	recoil: 0
+    #射击音效
+    shootSound: shootMalign
+    #预测轨迹
+    predictTarget: false
+    #旋转
+    rotate: true
+    #射击类型
+    shoot: {
+        #类型
+        type: ShootAlternate
+        #射击口
+        barrels: 3
+        #间隔
+        spread: 0.75
+        #射击数
+        shots: 3
+    }
+    #子弹
+    bullet: {
+        #类型
+        type: RailBulletType
+        #长度
+        length: 804
+        #伤害
+        damage: 5
+        #射击效果
+        shootEffect: shootSmallColor
+        #烟雾效果
+        smokeEffect: none
+        #命中颜色
+        hitColor: 5ec1bf
+        #命中效果
+        hitEffect:	none
+        #消失效果
+        despawnEffect: none
+        #穿透效果
+        pierceEffect: none
+        #点效果
+        pointEffect: none
+        #线效果
+        lineEffect: pointBeam
+        #结尾效果
+        endEffect: hitBulletColor
+        #默认设置
+        setDefaults: false
+        #消失命中
+        despawnHit: false
+        #集束弹
+        fragBullet:  {
+            #类型
+            type: EmpBulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 120
+            #半径
+            radius: 240
+            #命中颜色
+            hitColor: 5ec1bf
+            #命中效果
+            hitEffect: flakExplosion
+            #消失效果
+            despawnEffect: none
+            #连锁效果
+            chainEffect: [pointBeam, hitBulletColor]
+            #附加效果
+            applyEffect: hitBulletColor
+            #电网效果
+            hitPowerEffect: hitBulletColor
+            #电网伤害
+            powerDamageScl: 1
+            #加速
+            timeIncrease: 0
+            #电网减速
+            powerSclDecrease: 1
+            #命中单位
+            hitUnits: false
+            #范围伤害
+            splashDamage: 120
+            #伤害半径
+            splashDamageRadius: 24
+            #碰撞空中
+            collidesAir: false
+            #命中下层
+            hitUnder: true
+            #拦截
+            hittable: false
+            #吸收
+            absorbable: false
+            #反弹
+            reflectable: false
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂数量
+        fragBullets: 1
+        #爆裂弹速
+        fragVelocityMin: 1
+        #爆裂移位
+        fragOffsetMax: 1
+        #穿透
+        pierce: false
+        #穿透减伤
+        pierceDamageFactor: 1
+        #碰撞空中
+        collidesAir: false
+        #命中下层
+        hitUnder: true
+    }
+}
+{
+    x: 20
+    y: -15
+    #射击口
+    shootY: 0
+    #重装
+    reload: 30
+    #交替
+    alternate: false
+    #后坐力
+	recoil: 0
+    #射击音效
+    shootSound: shootMalign
+    #预测轨迹
+    predictTarget: false
+    #旋转
+    rotate: true
+    #射击类型
+    shoot: {
+        #类型
+        type: ShootAlternate
+        #间隔
+        spread: 1.5
+        #射击数
+        shots: 2
+    }
+    #子弹
+    bullet: {
+        #类型
+        type: RailBulletType
+        #长度
+        length: 600
+        #伤害
+        damage: 120
+        #射击效果
+        shootEffect: shootSmallColor
+        #烟雾效果
+        smokeEffect: none
+        #命中颜色
+        hitColor: 6c87fd
+        #命中效果
+        hitEffect:	none
+        #消失效果
+        despawnEffect: none
+        #穿透效果
+        pierceEffect: none
+        #点效果
+        pointEffect: none
+        #线效果
+        lineEffect: pointBeam
+        #结尾效果
+        endEffect: hitBulletColor
+        #穿透
+        pierce: false
+        #穿透减伤
+        pierceDamageFactor: 1
+        #碰撞空中
+        collidesAir: false
+    }
+}
+{
+    #位置
+    x: 15
+    y: 20
+    #射击口
+    shootY: 0
+    #交替
+    alternate: false
+    #后坐力
+    recoil: 0
+    #射击音效
+	shootSound: shootLaser
+    #重装
+    reload: 4.5
+    #旋转
+    rotate: true
+    #子弹
+    bullet: {
+        #类型
+        type: RailBulletType
+        #长度
+        length: 400
+        #伤害
+        damage: 40
+        #射击效果
+        shootEffect: shootSmallColor
+        #烟雾效果
+        smokeEffect: none
+        #命中颜色
+        hitColor: 98ffa9
+        #命中效果
+        hitEffect:	none
+        #消失效果
+        despawnEffect: none
+        #穿透效果
+        pierceEffect: none
+        #点效果
+        pointEffect: none
+        #线效果
+        lineEffect: [pointBeam,chainLightning]
+        #结尾效果
+        endEffect: hitBulletColor
+        #穿透
+        pierce: false
+        #穿透减伤
+        pierceDamageFactor: 1
+    }
+}
+{
+    #位置
+    x: 20
+    y: -3
+    #射击口
+    shootY: 0
+    #交替
+    alternate: false
+    #重装
+    reload: 3
+    #射锥
+    shootCone: 360
+    #射击音效
+    shootSound: shootMissile
+    #基础旋转
+    baseRotation: -75
+    #控制
+    controllable: false
+    #自动目标
+    autoTarget: true
+    #误差
+    inaccuracy: 3
+    #射击
+    shoot: {
+        #类型
+        type: ShootAlternate
+        #射击口
+        barrels: 5
+    }
+	#子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 75
+        #伤害
+        damage: 50
+        #速度
+        speed: 8
+        #尺寸
+        width: 3
+        height: 8
+        #命中效果
+        hitEffect: flakExplosion
+        #消失效果
+        despawnEffect: flakExplosion
+        #贴图
+        sprite: missile-large
+        #拖尾颜色
+        trailColor: f9c27a
+        #拖尾尺寸
+        trailWidth: 1
+        trailLength: 10
+        #追踪功率
+        homingPower: 0.2
+        #追踪延迟
+        homingDelay: 1
+        #追踪范围
+        homingRange: 600
+        #碰撞地面
+        collidesGround: false
+    }
+}
+{
+    x: 0
+    y: 0
+    #射击口
+    shootY: 0
+    #重装
+    reload: 480
+    #后坐力
+	recoil: 0
+    #旋转
+    rotate: true
+    #射击音效
+    shootSound: shootMissile
+    #预测轨迹
+    predictTarget: false
+    #射击
+    shoot: {
+        #类型
+        type: ShootSummon
+        #扩散
+        spread: 15
+        #射击数
+        shots: 4
+        #射击延迟
+        shotDelay: 3
+    }
+    #子弹
+    bullet: {
+        #类型
+        type: BulletType
+        #速度
+        speed: 8
+        #射击效果
+        shootEffect: shootSmall
+        #瞄准导弹
+        targetMissiles: false
+        #召唤单位
+        spawnUnit: 拦截机
+        #碰撞地面
+        collidesGround: false
+        #基础范围
+        rangeOverride: 1004
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

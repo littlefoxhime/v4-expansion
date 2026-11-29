@@ -1,0 +1,1288 @@
+#名称
+name: 强化战刃
+#介绍
+description: 战刃完全强化版，更强作战与支援能力
+#类型
+type: tether
+#生命
+health: 240
+#碰撞箱
+hitSize: 11
+#速度
+speed: 4
+#转速
+rotateSpeed: 20
+#轮廓颜色
+outlineColor: 424c4f
+#护甲
+armor: 30
+#视野范围
+fogRadius: 50
+#飞行
+flying: true
+#采矿速度
+mineSpeed: 16.5
+#采矿等级
+mineTier: 5
+#开采墙矿
+mineWalls: true
+#建造速度
+buildSpeed: 3.25
+#拖尾
+trailLength: 15
+#拖尾颜色
+trailColor: 5ec1bf
+#护盾颜色
+shieldColor: 5ec1bf
+#阻力
+drag: 0.06
+#加速
+accel: 0.11
+#容量
+itemCapacity: 120
+#负荷量
+payloadCapacity: 1280
+#可放入负荷
+allowedInPayloads: false
+#引擎颜色
+engineColor: 5ec1bf
+#引擎移位
+engineOffset: 6
+#禁用环境
+envDisabled: 0
+#多目标
+forceMultiTarget: true
+#能力
+abilities: [{
+    #类型
+    type: ForceFieldAbility
+    #半径
+    radius: 20
+    #最大值
+    max: 2500
+}
+{
+    #类型
+    type: ShieldArcAbility
+    #半径
+    radius: 40
+    #颜色
+    color: 5ec1bf
+    #恢复
+    regen: 0.3
+    #最大值
+    max: 1000
+    #角度
+    angle: 120
+    #偏转值
+    chanceDeflect: 1
+}
+{
+    #类型
+    type: RepairFieldAbility
+    #范围
+    range: 120
+    #修复
+    healPercent: 2.5
+    #量
+    amount: 0
+    #重装
+    reload: 120
+}
+{
+    #类型
+    type: RepairFieldAbility
+    #范围
+    range: 120
+    #量
+    amount: 125
+    #重装
+    reload: 200
+}
+{
+    #类型
+    type: ShieldRegenFieldAbility
+    #重装
+    reload: 300
+    #量
+    amount: 30
+    #最大值
+    max: 100000
+}
+{
+    #类型
+    type: ShieldRegenFieldAbility
+    #重装
+    reload: 120
+    #量
+    amount: 120
+    #最大值
+    max: 1000
+}
+{
+    #类型
+    type: StatusFieldAbility
+    #范围
+    range: 20
+    #持续时间
+    duration: 600
+    #重新装载
+    reload: 600
+    #状态
+    effect: v4拓展-强化
+    #附加效果
+    applyEffect: {
+        #类型
+        type: WrapEffect
+        #效果
+        effect: shieldApply
+        #颜色
+        color: 5ec1bf
+    }
+    #激活效果
+    activeEffect: {
+        #类型
+        type: WaveEffect
+        #寿命
+        lifetime: 10
+        #颜色
+        colorFrom: 5ec1bf
+        colorTo: 5ec1bf
+        #尺寸
+        sizeTo: 20
+        #描边
+        strokeFrom: 5
+    }
+}
+{
+    #类型
+    type: SuppressionFieldAbility
+    #范围
+    range: 400
+    #位置
+    x: 10
+    y: -10
+    #颜色
+    color: 5ec1bfcc
+    #粒子颜色
+    particleColor: 558c9ccc
+    #效果颜色
+    effectColor: 5ec1bf
+    #圆尺寸
+    orbRadius: 5
+    #颗粒尺寸
+    particleSize: 1.5
+    #颗粒扩散
+    particleLen: 5
+    #重装
+    reload: 360
+}
+{
+    #类型
+    type: EnergyFieldAbility
+    #伤害
+    damage: 25
+    #重装
+    reload: 6
+    #范围
+    range: 120
+    #位置
+    x: -10
+    y: -10
+    #目标数
+    maxTargets: 1
+    #修复
+    healPercent: 0.25
+    #颜色
+    color: 5ec1bf
+    #命中效果
+    hitEffect: hitBulletColor
+    #伤害效果
+    damageEffect: chainLightning
+    #治疗效果
+    healEffect: {
+        #类型
+        type: WrapEffect
+        #效果
+        effect: shieldApply
+        #颜色
+        color: 5ec1bf
+    }
+    #射击音效
+    shootSound: shootLaser
+    #效果半径
+    effectRadius: 3
+    #状态
+    status: shocked
+}]
+#武器
+weapons: [
+    {
+    #位置
+    x: 3
+    y: -1.5
+    #重装
+    reload: 6.5
+    #射锥
+    shootCone: 15
+    #射击音效
+    shootSound: shootLaser
+	#子弹
+    bullet: {
+        #类型
+        type: RailBulletType
+        #伤害
+        damage: 7.5
+        #长度
+        length: 240
+        #结尾效果
+        endEffect: hitBulletColor
+        #线效果
+        lineEffect: {
+            #类型
+            type: WrapEffect
+            #效果
+            effect: pointBeam
+            #颜色
+            color: 5ec1bf
+        }
+        #吸血
+        lifesteal: 0.25
+        #穿透
+        pierce: false
+        #穿透减伤
+        pierceDamageFactor: 1
+    }
+}
+{
+    #位置
+    x: 10
+    y: -10
+    #射击口
+    shootY: 0
+    #镜像
+    mirror: false
+    #重装
+	reload: 700
+    #旋转
+    rotate: true
+    #射击音效
+    shootSound: shootLaser
+    #控制
+    controllable: false
+    #自动目标
+    autoTarget: true
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 150
+        #伤害
+        damage: 0
+        #速度
+        speed: 2
+        #尺寸
+        width: 8
+        height: 8
+        #光亮
+        lightOpacity: 0.6
+        #光色
+        lightColor: 99ffff
+        #颜色
+        frontColor: ffffff
+        backColor: 99ffff
+        #命中颜色
+        hitColor: 99ffff
+        #命中效果
+        hitEffect: [{
+            #类型
+            type: WaveEffect
+            #尺寸
+            sizeTo: 60
+            #颜色
+            colorFrom: 99ffff
+            colorTo: 99ffff
+            #扩散函数
+            interp: pow10Out
+        }
+        {
+            #类型
+            type: RadialEffect
+            #效果
+            effect: {
+                #类型
+                type: ParticleEffect
+                #显示层
+                layer: 110
+                #扩散
+                length: 0
+                #寿命
+                lifetime: 200
+                #尺寸
+                sizeFrom: 15
+                sizeTo: 0
+                #粒子数
+                particles: 1
+                #锥度
+                cone: 0
+                #旋转
+                spin: 0.5
+                #初始旋转
+                baseRotation: 90
+                #移位
+                offset: -90
+                #颜色
+                colorFrom: 7acccc
+                colorTo: 7acccc
+                #变化函数
+                sizeInterp: pow10In
+                #光
+                lightScl: 3
+                lightOpacity: 2
+                #贴图
+                region: v4拓展-冰
+            }
+            #旋转角度
+            rotationSpacing: 72
+            #量
+            amount: 5
+        }]
+        #消失效果
+        despawnEffect: [{
+            #类型
+            type: WaveEffect
+            #尺寸
+            sizeTo: 60
+            #颜色
+            colorFrom: 99ffff
+            colorTo: 99ffff
+            #扩散函数
+            interp: pow10Out
+        }
+        {
+            #类型
+            type: RadialEffect
+            #效果
+            effect: {
+                #类型
+                type: ParticleEffect
+                #显示层
+                layer: 110
+                #扩散
+                length: 0
+                #寿命
+                lifetime: 200
+                #尺寸
+                sizeFrom: 15
+                sizeTo: 0
+                #粒子数
+                particles: 1
+                #锥度
+                cone: 0
+                #旋转
+                spin: 0.5
+                #初始旋转
+                baseRotation: 90
+                #移位
+                offset: -90
+                #颜色
+                colorFrom: 7acccc
+                colorTo: 7acccc
+                #变化函数
+                sizeInterp: pow10In
+                #光
+                lightScl: 3
+                lightOpacity: 2
+                #贴图
+                region: v4拓展-冰
+            }
+            #旋转角度
+            rotationSpacing: 72
+            #量
+            amount: 5
+        }]
+        #拖尾效果
+        trailEffect: freezing
+        #拖尾几率
+        trailChance: 0.5
+        #集束弹
+        fragBullet: {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 50
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #消失音效
+            despawnSound: rain
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #集束弹
+            fragBullet: {
+                #类型
+                type: MultiBulletType
+                #伤害
+                damage: 50
+                #子弹
+                bullets: [{
+                    #类型
+                    type: BulletType
+                    #寿命
+                    lifetime: 530
+                    #伤害
+                    damage: 0
+                    #速度
+                    speed: 0
+                    #命中效果
+                    hitEffect: none
+                    #消失效果
+                    despawnEffect: none
+                    #逸散弹
+                    intervalBullet: {
+                        #类型
+                        type: BulletType
+                        #寿命
+                        lifetime: 0
+                        #伤害
+                        damage: 0
+                        #速度
+                        speed: 0
+                        #命中效果
+                        hitEffect: none
+                        #消失效果
+                        despawnEffect: none
+                        #集束弹
+                        fragBullet: {
+                            #类型
+                            type: BulletType
+                            #寿命
+                            lifetime: 8
+                            #伤害
+                            damage: 0
+                            #速度
+                            speed: 10
+                            #命中效果
+                            hitEffect: none
+                            #消失效果
+                            despawnEffect: {
+                                #类型
+                                type: ParticleEffect
+                                #显示层
+                                layer: 110.01
+                                #扩散
+                                length: -300
+                                #初始扩散
+                                baseLength: 305
+                                #随机扩散
+                                randLength: false
+                                #寿命
+                                lifetime: 30
+                                #锥度
+                                cone: 0
+                                #尺寸
+                                sizeFrom: 20
+                                sizeTo: 5
+                                #粒子数
+                                particles: 1
+                                #初始旋转
+                                baseRotation: 90
+                                #跟随旋转
+                                followParent: false
+                                #使用旋转
+                                useRotation: false
+                                #移位
+                                offset: 90
+                                #颜色
+                                colorFrom: 99ffff00
+                                colorTo: 99ffff
+                                #函数
+                                interp: pow2In
+                                #光
+                                lightScl: 3
+                                lightOpacity: 2
+                                #贴图
+                                region: v4拓展-冰
+                            }
+                            #集束弹
+                            fragBullet: {
+                                #类型
+                                type: BulletType
+                                #寿命
+                                lifetime: 30
+                                #伤害
+                                damage: 0
+                                #速度
+                                speed: 0
+                                #命中效果
+                                hitEffect: [{
+                                    #寿命
+                                    lifetime: 300
+                                    #扩散
+                                    length: 0
+                                    #初始扩散
+                                    baseLength: 10
+                                    #粒子数
+                                    particles: 5
+                                    #颜色
+                                    colorFrom: 99ffff90
+                                    colorTo: 99ffff00
+                                    #尺寸
+                                    sizeFrom: 2
+                                    sizeTo: 0
+                                    #尺寸函数
+                                    sizeInterp: pow10In
+                                }
+                                {
+                                    #类型
+                                    type: WaveEffect
+                                    #寿命
+                                    lifetime: 60
+                                    #颜色
+                                    colorFrom: 99ffff
+                                    colorTo: 99ffff
+                                    #尺寸
+                                    sizeTo: 9
+                                    #函数
+                                    interp: pow5Out
+                                }]
+                                #消失效果
+                                despawnEffect: none
+                                #范围伤害
+                                splashDamage: 50
+                                #伤害半径
+                                splashDamageRadius: 10
+                                #光半径
+                                lightRadius: 0
+                                #附加状态
+                                status: freezing
+                                #撞击全部
+                                collides: false
+                                #撞击建筑
+                                collidesTiles: false
+                                #拦截
+                                hittable: false
+                                #吸收
+                                absorbable: false
+                                #反弹
+                                reflectable: false
+                            }
+                            #光半径
+                            lightRadius: 0
+                            #爆裂数量
+                            fragBullets: 1
+                            #爆裂移位
+                            fragOffsetMax: 1
+                            #撞击全部
+                            collides: false
+                            #撞击建筑
+                            collidesTiles: false
+                            #拦截
+                            hittable: false
+                            #吸收
+                            absorbable: false
+                            #反弹
+                            reflectable: false
+                        }
+                        #光半径
+                        lightRadius: 0
+                        #爆裂数量
+                        fragBullets: 3
+                        #爆裂移位
+                        fragOffsetMax: 1
+                        #爆裂速度
+                        fragVelocityMin: 0.2
+                        #撞击全部
+                        collides: false
+                        #撞击建筑
+                        collidesTiles: false
+                        #拦截
+                        hittable: false
+                        #吸收
+                        absorbable: false
+                        #反弹
+                        reflectable: false
+                    }
+                    #光半径
+                    lightRadius: 0
+                    #逸散间隔
+                    bulletInterval: 3
+                    #逸散变角
+                    intervalRandomSpread: 0
+                    #继承速度
+                    keepVelocity: false
+                    #撞击全部
+                    collides: false
+                    #撞击建筑
+                    collidesTiles: false
+                    #拦截
+                    hittable: false
+                    #吸收
+                    absorbable: false
+                    #反弹
+                    reflectable: false
+                }
+                {
+                    #类型
+                    type: BulletType
+                    #寿命
+                    lifetime: 530
+                    #伤害
+                    damage: 0
+                    #速度
+                    speed: 0
+                    #命中效果
+                    hitEffect: none
+                    #消失效果
+                    despawnEffect: none
+                    #逸散弹
+                    intervalBullet: {
+                        #类型
+                        type: BulletType
+                        #寿命
+                        lifetime: 0
+                        #伤害
+                        damage: 0
+                        #速度
+                        speed: 0
+                        #命中效果
+                        hitEffect: none
+                        #消失效果
+                        despawnEffect: none
+                        #集束弹
+                        fragBullet: {
+                            #类型
+                            type: BulletType
+                            #寿命
+                            lifetime: 8
+                            #伤害
+                            damage: 0
+                            #速度
+                            speed: 2
+                            #命中效果
+                            hitEffect: none
+                            #消失效果
+                            despawnEffect: {
+                                #类型
+                                type: ParticleEffect
+                                #显示层
+                                layer: 110.01
+                                #扩散
+                                length: -300
+                                #初始扩散
+                                baseLength: 305
+                                #随机扩散
+                                randLength: false
+                                #寿命
+                                lifetime: 30
+                                #锥度
+                                cone: 0
+                                #尺寸
+                                sizeFrom: 20
+                                sizeTo: 5
+                                #粒子数
+                                particles: 1
+                                #初始旋转
+                                baseRotation: 90
+                                #跟随旋转
+                                followParent: false
+                                #使用旋转
+                                useRotation: false
+                                #移位
+                                offset: 90
+                                #颜色
+                                colorFrom: 99ffff00
+                                colorTo: 99ffff
+                                #函数
+                                interp: pow2In
+                                #光
+                                lightScl: 3
+                                lightOpacity: 2
+                                #贴图
+                                region: v4拓展-冰
+                            }
+                            #集束弹
+                            fragBullet: {
+                                #类型
+                                type: BulletType
+                                #寿命
+                                lifetime: 30
+                                #伤害
+                                damage: 0
+                                #速度
+                                speed: 0
+                                #命中效果
+                                hitEffect: [{
+                                    #寿命
+                                    lifetime: 300
+                                    #扩散
+                                    length: 0
+                                    #初始扩散
+                                    baseLength: 10
+                                    #粒子数
+                                    particles: 5
+                                    #颜色
+                                    colorFrom: 99ffff90
+                                    colorTo: 99ffff00
+                                    #尺寸
+                                    sizeFrom: 2
+                                    sizeTo: 0
+                                    #尺寸函数
+                                    sizeInterp: pow10In
+                                }
+                                {
+                                    #类型
+                                    type: WaveEffect
+                                    #寿命
+                                    lifetime: 60
+                                    #颜色
+                                    colorFrom: 99ffff
+                                    colorTo: 99ffff
+                                    #尺寸
+                                    sizeTo: 9
+                                    #函数
+                                    interp: pow5Out
+                                }]
+                                #消失效果
+                                despawnEffect: none
+                                #范围伤害
+                                splashDamage: 50
+                                #伤害半径
+                                splashDamageRadius: 10
+                                #光半径
+                                lightRadius: 0
+                                #附加状态
+                                status: freezing
+                                #撞击全部
+                                collides: false
+                                #撞击建筑
+                                collidesTiles: false
+                                #拦截
+                                hittable: false
+                                #吸收
+                                absorbable: false
+                                #反弹
+                                reflectable: false
+                            }
+                            #光半径
+                            lightRadius: 0
+                            #爆裂数量
+                            fragBullets: 1
+                            #爆裂移位
+                            fragOffsetMax: 1
+                            #撞击全部
+                            collides: false
+                            #撞击建筑
+                            collidesTiles: false
+                            #拦截
+                            hittable: false
+                            #吸收
+                            absorbable: false
+                            #反弹
+                            reflectable: false
+                        }
+                        #光半径
+                        lightRadius: 0
+                        #爆裂数量
+                        fragBullets: 1
+                        #爆裂移位
+                        fragOffsetMax: 1
+                        #爆裂速度
+                        fragVelocityMin: 0
+                        #撞击全部
+                        collides: false
+                        #撞击建筑
+                        collidesTiles: false
+                        #拦截
+                        hittable: false
+                        #吸收
+                        absorbable: false
+                        #反弹
+                        reflectable: false
+                    }
+                    #光半径
+                    lightRadius: 0
+                    #逸散间隔
+                    bulletInterval: 13
+                    #逸散变角
+                    intervalRandomSpread: 0
+                    #继承速度
+                    keepVelocity: false
+                    #撞击全部
+                    collides: false
+                    #撞击建筑
+                    collidesTiles: false
+                    #拦截
+                    hittable: false
+                    #吸收
+                    absorbable: false
+                    #反弹
+                    reflectable: false
+                }
+                {
+                    #类型
+                    type: BulletType
+                    #寿命
+                    lifetime: 530
+                    #伤害
+                    damage: 0
+                    #速度
+                    speed: 0
+                    #命中效果
+                    hitEffect: none
+                    #消失效果
+                    despawnEffect: none
+                    #逸散弹
+                    intervalBullet: {
+                        #类型
+                        type: BulletType
+                        #寿命
+                        lifetime: 0
+                        #伤害
+                        damage: 0
+                        #速度
+                        speed: 0
+                        #命中效果
+                        hitEffect: none
+                        #消失效果
+                        despawnEffect: none
+                        #集束弹
+                        fragBullet: {
+                            #类型
+                            type: BulletType
+                            #寿命
+                            lifetime: 8
+                            #伤害
+                            damage: 0
+                            #速度
+                            speed: 10
+                            #命中效果
+                            hitEffect: none
+                            #消失效果
+                            despawnEffect: {
+                                #类型
+                                type: ParticleEffect
+                                #显示层
+                                layer: 110.01
+                                #扩散
+                                length: -300
+                                #初始扩散
+                                baseLength: 305
+                                #随机扩散
+                                randLength: false
+                                #寿命
+                                lifetime: 30
+                                #锥度
+                                cone: 0
+                                #尺寸
+                                sizeFrom: 20
+                                sizeTo: 5
+                                #粒子数
+                                particles: 1
+                                #初始旋转
+                                baseRotation: 90
+                                #跟随旋转
+                                followParent: false
+                                #使用旋转
+                                useRotation: false
+                                #移位
+                                offset: 90
+                                #颜色
+                                colorFrom: 99ffff00
+                                colorTo: 99ffff
+                                #函数
+                                interp: pow2In
+                                #光
+                                lightScl: 3
+                                lightOpacity: 2
+                                #贴图
+                                region: v4拓展-冰
+                            }
+                            #集束弹
+                            fragBullet: {
+                                #类型
+                                type: BulletType
+                                #寿命
+                                lifetime: 30
+                                #伤害
+                                damage: 0
+                                #速度
+                                speed: 0
+                                #命中效果
+                                hitEffect: [{
+                                    #寿命
+                                    lifetime: 300
+                                    #扩散
+                                    length: 0
+                                    #初始扩散
+                                    baseLength: 10
+                                    #粒子数
+                                    particles: 5
+                                    #颜色
+                                    colorFrom: 99ffff90
+                                    colorTo: 99ffff00
+                                    #尺寸
+                                    sizeFrom: 2
+                                    sizeTo: 0
+                                    #尺寸函数
+                                    sizeInterp: pow10In
+                                }
+                                {
+                                    #类型
+                                    type: WaveEffect
+                                    #寿命
+                                    lifetime: 60
+                                    #颜色
+                                    colorFrom: 99ffff
+                                    colorTo: 99ffff
+                                    #尺寸
+                                    sizeTo: 9
+                                    #函数
+                                    interp: pow5Out
+                                }]
+                                #消失效果
+                                despawnEffect: none
+                                #范围伤害
+                                splashDamage: 50
+                                #伤害半径
+                                splashDamageRadius: 10
+                                #光半径
+                                lightRadius: 0
+                                #附加状态
+                                status: freezing
+                                #撞击全部
+                                collides: false
+                                #撞击建筑
+                                collidesTiles: false
+                                #拦截
+                                hittable: false
+                                #吸收
+                                absorbable: false
+                                #反弹
+                                reflectable: false
+                            }
+                            #光半径
+                            lightRadius: 0
+                            #爆裂数量
+                            fragBullets: 1
+                            #爆裂移位
+                            fragOffsetMax: 1
+                            #撞击全部
+                            collides: false
+                            #撞击建筑
+                            collidesTiles: false
+                            #拦截
+                            hittable: false
+                            #吸收
+                            absorbable: false
+                            #反弹
+                            reflectable: false
+                        }
+                        #光半径
+                        lightRadius: 0
+                        #爆裂数量
+                        fragBullets: 1
+                        #爆裂移位
+                        fragOffsetMax: 1
+                        #爆裂速度
+                        fragVelocityMin: 0.6
+                        #撞击全部
+                        collides: false
+                        #撞击建筑
+                        collidesTiles: false
+                        #拦截
+                        hittable: false
+                        #吸收
+                        absorbable: false
+                        #反弹
+                        reflectable: false
+                    }
+                    #光半径
+                    lightRadius: 0
+                    #逸散间隔
+                    bulletInterval: 3
+                    #逸散变角
+                    intervalRandomSpread: 0
+                    #继承速度
+                    keepVelocity: false
+                    #撞击全部
+                    collides: false
+                    #撞击建筑
+                    collidesTiles: false
+                    #拦截
+                    hittable: false
+                    #吸收
+                    absorbable: false
+                    #反弹
+                    reflectable: false
+                }]
+            }
+            #爆裂变角
+            fragRandomSpread: 0
+            #爆裂数量
+            fragBullets: 1
+            #爆裂移位
+            fragOffsetMax: 1
+            #光半径
+            lightRadius: 0
+            #撞击全部
+            collides: false
+            #撞击建筑
+            collidesTiles: false
+            #拦截
+            hittable: false
+            #吸收
+            absorbable: false
+            #反弹
+            reflectable: false
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂数量
+        fragBullets: 1
+        #爆裂移位
+        fragOffsetMax: 1
+        #继承速度
+        keepVelocity: false
+        #追踪功率
+        homingPower: 0.1
+        #追踪范围
+        homingRange: 200
+        #附加状态
+        status: freezing
+        #贴图
+        sprite: large-orb
+        #缩放
+        shrinkY: 0
+        #伤害半径
+        splashDamageRadius: 60
+        #吸收
+        absorbable: false
+        #反弹
+        reflectable: false
+    }
+}
+{
+    #位置
+    x: -10
+    y: -10
+    #射击口
+    shootY: 0
+    #射锥
+    shootCone: 90
+    #镜像
+    mirror: false
+    #重装
+	reload: 6
+    #旋转
+    rotate: true
+    #射击音效
+    shootSound: shootLaser
+    #目标间隔
+    targetInterval: 3
+    targetSwitchInterval: 3
+    #射击类型
+    shoot: {
+        #类型
+        type: ShootSummon
+        #扩散
+        spread: 30
+    }
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 40
+        #伤害
+        damage: 25
+        #速度
+        speed: 5
+        #尺寸
+        width: 6
+        height: 12
+        #拖尾尺寸
+        trailLength: 6
+        #拖尾颜色
+        trailColor: 5ec1bf
+        #颜色
+        frontColor: aee0df
+        backColor: 5ec1bf
+        #贴图
+        sprite: missile-large
+        #命中颜色
+        hitColor: 5ec1bf
+        #射击效果
+        shootEffect: hitLaserColor
+        #烟雾效果
+        smokeEffect: none
+        #命中效果
+        hitEffect: hitSquaresColor
+        #追踪功率
+        homingPower: 0.17
+        #追踪延迟
+        homingDelay: 15
+        #追踪范围
+        homingRange: 150
+        #闪电
+        lightning: 1
+        #闪电颜色
+        lightningColor: 5ec1bf
+        #闪电锥度
+        lightningCone: 5
+        #闪电长度
+        lightningLength: 15
+        #闪电伤害
+        lightningDamage: 25
+        #集束弹
+        fragBullet: {
+            #类型
+            type: LaserBulletType
+            #伤害
+            damage: 25
+            #长度
+            length: 80
+            #颜色
+            colors: [5ec1bf,94d6d4,ffffff]
+            #侧光角度
+            sideAngle: 175
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂数量
+        fragBullets: 1
+        #爆裂寿命
+        fragLifeMin: 1
+        #最大范围
+        maxRange: 260
+    }
+}
+{
+    #位置
+    x: 0
+    y: 0
+    #射击口
+    shootY: 0
+    #镜像
+    mirror: false
+    #重装
+	reload: 120
+    #射锥
+    shootCone: 15
+    #射击音效
+    shootSound: shootMissile
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 100
+        #伤害
+        damage: 5
+        #速度
+        speed: 4
+        #尺寸
+        width: 8
+        height: 8
+        #拖尾尺寸
+        trailWidth: 1
+        trailLength: 15
+        #拖尾颜色
+        trailColor: 5ec1bf
+        #贴图
+        sprite: missile
+        #缩放
+        shrinkX: 0
+        shrinkY: 0
+        #颜色
+        backColor: 5ec1bf
+        #命中颜色
+        hitColor: 5ec1bf
+        #命中效果
+        hitEffect: [titanExplosion, titanSmoke]
+        #命中音效
+        hitSound: explosionArtillery
+        #消失效果
+        despawnEffect: none
+        #烟雾效果
+        smokeEffect: {
+            #跟随旋转
+            followParent: false
+            #初始旋转
+            baseRotation: 180
+            #寿命
+            lifetime: 90
+            #扩散
+            length: 35
+            #粒子数
+            particles: 40
+            #锥度
+            cone: 15
+            #尺寸
+            sizeFrom: 3
+            sizeTo: 0
+            #颜色
+            colorFrom: 5ec1bf66
+            colorTo: 5ec1bf66
+            #扩散函数
+            interp: pow3Out
+            #变化函数
+            sizeInterp: pow2In
+        }
+        #集束弹
+        fragBullet: {
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #范围伤害
+            splashDamage: 100
+            #伤害半径
+            splashDamageRadius: 60
+            #撞击全部
+            collides: false
+            #撞击建筑
+            collidesTiles: false
+            #拦截
+            hittable: false
+            #吸收
+            absorbable: false
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂数量
+        fragBullets: 1
+        #爆裂移位
+        fragOffsetMax: 1
+        #继承速度
+        keepVelocity: false
+        #追踪功率
+        homingPower: 0.05
+        #追踪范围
+        homingRange: 200
+        #范围伤害
+        splashDamage: 25
+        #伤害半径
+        splashDamageRadius: 60
+        #伤害穿透
+        splashDamagePierce: true
+        #压制范围
+        suppressionRange: 60
+        #压制颜色
+        suppressColor: 5ec1bf
+        #附加状态
+        status: blasted
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

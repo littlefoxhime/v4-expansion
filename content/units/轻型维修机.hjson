@@ -1,0 +1,80 @@
+#名称
+name: 轻型维修无人机
+#介绍
+description: 自行修复所有受损建筑
+#类型
+type: tether 
+#生命
+health: 100
+#速度
+speed: 1.5
+#轮廓颜色
+outlineColor: 2d2f39
+#飞行
+flying: true
+#视野范围
+fogRadius: 0
+#拖尾
+trailLength: 6
+#阻力
+drag: 0.06
+#加速
+accel: 0.12
+#容量
+itemCapacity: 0
+#负荷量
+payloadCapacity: 0
+#默认命令
+defaultCommand: repair
+#全局选中
+controlSelectGlobal: false
+#计入敌人
+isEnemy: false
+#放入载荷
+allowedInPayloads: false
+#引擎移位
+engineOffset: 5.7
+#引擎尺寸
+engineSize: 1.8
+#禁用环境
+envDisabled: 0
+#武器
+weapons: [{
+    #位置
+    x: 0
+    y: 2
+    #重装
+    reload: 30
+    #射击音效
+    shootSound: shootLaser
+    #子弹
+    bullet: {
+        #类型
+        type: LaserBoltBulletType
+        #寿命
+        lifetime: 25
+        #伤害
+        damage: 13
+        #速度
+        speed: 5.2
+        #颜色
+        frontColor: ffffff
+        backColor: 98ffa9
+        #命中颜色
+        hitColor: 98ffa9
+        #射击效果
+        shootEffect: shootSmallColor
+        #修复
+        healPercent: 3
+        #碰撞团队
+        collidesTeam: true
+        #烟雾效果
+        smokeEffect: hitLaserColor
+        #命中效果
+        hitEffect: hitLaserColor
+        #消失效果
+        despawnEffect: hitLaserColor
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

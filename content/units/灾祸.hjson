@@ -1,0 +1,393 @@
+#名称
+name: 灾祸
+#介绍
+description: 喷射火焰烧穿目标装甲
+#类型
+type: legs
+#生命
+health: 3000
+#碰撞箱
+hitSize: 21
+#速度
+speed: 0.65
+#转速
+rotateSpeed: 3
+#轮廓颜色
+outlineColor: 2d2f39
+#护甲
+armor: 10
+#移动震动
+stepShake: 0
+#腿数量
+legCount: 6
+#腿长
+legLength: 18
+#腿组数
+legGroupSize: 3
+#绑定本体
+lockLegBase: true
+#自然移动
+legContinuousMove: true
+#覆盖区域
+legExtension: -3
+#基座移位
+legBaseOffset: 7
+#最大腿长
+legMaxLength: 1.1
+#最小腿长
+legMinLength: 0.2
+#长度比例
+legLengthScl: 0.95
+#移动比例
+legForwardScl: 0.9
+#腿间隔
+legMoveSpace: 1
+#悬浮
+hovering: true
+#阴影高度
+shadowElevation: 0.2
+#地面层级
+groundLayer: 74
+#部件
+parts: [{
+    #类型
+	type: RegionPart
+	#贴图
+	suffix: -blade
+	#镜像
+    mirror: true
+    #层级移位
+    layerOffset: -0.01
+    heatLayerOffset: 0.005
+    #索引
+    weaponIndex: 6
+    #位置
+    x: 2
+	#移动
+	moveX: 6
+	moveY: 8
+    moveRot: 40
+	#进程
+	progress: warmup
+	#热进程
+	heatProgress: {
+        #类型
+        type: warmup
+        #操作
+        op: sin
+        #移位
+        offset: 0
+        #频率
+        scl: 14
+        #幅度
+        mag: 1
+	}
+}
+{
+    #类型
+	type: RegionPart
+	#贴图
+	suffix: -blade
+	#镜像
+    mirror: true
+    #层级移位
+    layerOffset: -0.01
+    heatLayerOffset: 0.005
+    #索引
+    weaponIndex: 6
+    #位置
+    x: 2
+	#移动
+	moveX: 7.9
+	moveY: 4
+    moveRot: 15
+	#进程
+	progress: {
+        #类型
+        type: warmup
+        #操作
+        op: delay
+        #量
+        amount: 0.2
+	}
+	#热进程
+	heatProgress: {
+        #类型
+        type: warmup
+        #操作
+        op: sin
+        #移位
+        offset: 14
+        #频率
+        scl: 14
+        #幅度
+        mag: 1
+	}
+}
+{
+    #类型
+	type: RegionPart
+	#贴图
+	suffix: -blade
+	#镜像
+    mirror: true
+    #层级移位
+    layerOffset: -0.01
+    heatLayerOffset: 0.005
+    #索引
+    weaponIndex: 6
+    #位置
+    x: 2
+	#移动
+	moveX: 9.8
+	moveY: 0
+    moveRot: -10
+	#进程
+	progress: {
+        #类型
+        type: warmup
+        #操作
+        op: delay
+        #量
+        amount: 0.4
+	}
+	#热进程
+	heatProgress: {
+        #类型
+        type: warmup
+        #操作
+        op: sin
+        #移位
+        offset: 28
+        #频率
+        scl: 14
+        #幅度
+        mag: 1
+	}
+}]
+#容量
+itemCapacity: 0
+#移动射击
+alwaysShootWhenMoving: true
+#负荷量
+payloadCapacity: 0
+#禁用环境
+envDisabled: 0
+#武器
+weapons: [{
+    #类型
+    type: PointDefenseWeapon
+    x: 8
+    y: 8
+    #镜像
+    mirror: true
+    #交替
+    alternate: false
+    #重装
+    reload: 20
+    #后坐力
+	recoil: 0
+    #基础旋转
+    baseRotation: -50
+    #射锥
+    shootCone: 90
+    #射击音效
+    shootSound: shootSegment
+    #目标间隔
+    targetInterval: 3
+    targetSwitchInterval: 3
+    #旋转
+    rotate: false
+    #子弹
+    bullet: {
+        #伤害
+        damage: 25
+        #射击效果
+        shootEffect: hitLaserColor
+        #命中效果
+        hitEffect: pointHit
+        #最大范围
+        maxRange: 180
+    }
+}
+{
+    #类型
+    type: PointDefenseWeapon
+    x: 10
+    y: 4
+    #镜像
+    mirror: true
+    #交替
+    alternate: false
+    #重装
+    reload: 20
+    #后坐力
+	recoil: 0
+    #基础旋转
+    baseRotation: -75
+    #射锥
+    shootCone: 90
+    #射击音效
+    shootSound: shootSegment
+    #目标间隔
+    targetInterval: 3
+    targetSwitchInterval: 3
+    #旋转
+    rotate: false
+    #子弹
+    bullet: {
+        #伤害
+        damage: 25
+        #射击效果
+        shootEffect: hitLaserColor
+        #命中效果
+        hitEffect: pointHit
+        #最大范围
+        maxRange: 190
+    }
+}
+{
+    #类型
+    type: PointDefenseWeapon
+    x: 12
+    y: 0
+    #镜像
+    mirror: true
+    #交替
+    alternate: false
+    #重装
+    reload: 20
+    #后坐力
+	recoil: 0
+    #基础旋转
+    baseRotation: -100
+    #射锥
+    shootCone: 90
+    #射击音效
+    shootSound: shootSegment
+    #目标间隔
+    targetInterval: 3
+    targetSwitchInterval: 3
+    #旋转
+    rotate: false
+    #子弹
+    bullet: {
+        #伤害
+        damage: 25
+        #射击效果
+        shootEffect: hitLaserColor
+        #命中效果
+        hitEffect: pointHit
+        #最大范围
+        maxRange: 190
+    }
+}
+{
+    #名称
+    name: 灾祸主炮
+    x: 7.25
+    y: -2.75
+    #射击口
+    shootY: 1.5
+    #镜像
+    mirror: true
+    #交替
+    alternate: false
+    #后坐力
+	recoil: 0
+    #射击音效
+    shootSound: shootSublimate
+    #目标间隔
+    targetInterval: 3
+    targetSwitchInterval: 3
+    #旋转
+    rotate: true
+    #状态贴图
+    showStatSprite: false
+    #层级位移
+    layerOffset: 0.01
+    #转速
+	rotateSpeed: 2
+    #旋转限制
+    rotationLimit: 70
+    #持续
+    continuous: true
+    #永久持续
+    alwaysContinuous: true
+    #部件
+    parts: [{
+        #类型
+        type: RegionPart
+        #贴图
+        suffix: -blade
+        #镜像
+        mirror: true
+        #下方
+        under: true
+        #移动
+        moveRot:-25
+        moves: [{
+            #位置
+            x: 1
+            y: 0
+            rot: 0
+            #进程
+            progress: warmup
+        }]
+        #进程
+        progress: warmup
+        #热进程
+        heatProgress: warmup
+    }
+    {
+        #类型
+        type: RegionPart
+        #贴图
+        suffix: -blade
+        #镜像
+        mirror: true
+        #下方
+        under: true
+        #移动
+        moveY: -2
+        moveRot: -50
+        moves: [{
+            #位置
+            x: 1
+            y: 0
+            rot: -15
+            #进程
+            progress: warmup
+        }]
+        #进程
+        progress: warmup
+        #热进程
+        heatProgress: {
+            #类型
+            type: warmup
+            #操作
+            op: shorten
+            #量
+            amount: 0.5
+        }
+    }]
+    #子弹
+    bullet: {
+        #类型
+        type: ContinuousFlameBulletType
+        #伤害
+        damage: 60
+        #命中颜色
+        hitColor: ffb855
+        #火焰颜色
+        flareColor: ffb855
+        #火焰长度
+        flareLength: 20
+        #颜色
+        colors: [db661c8c, ed8f38b2, ffb855cc, ffdcaa, ffffff]
+        #穿透数
+        pierceCap: 3
+    }
+}]
+#永久解锁
+alwaysUnlocked: true

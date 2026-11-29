@@ -1,0 +1,655 @@
+#名称
+name: 反攻
+#介绍
+description: 一辆重型火力坦克，适于进攻与防守
+#类型
+type: tank
+#生命
+health: 9250
+#碰撞箱
+hitSize: 28
+#速度
+speed: 0.63
+#转速
+rotateSpeed: 1
+#轮廓颜色
+outlineColor: 2d2f39
+#护甲
+armor: 20
+#光半径
+lightRadius: 0
+#方形
+squareShape: true
+#全向移动
+omniMovement: false
+#移动前旋转
+rotateMoveFirst: true
+#履带移位
+treadPullOffset: 4
+#履带
+treadRects: [{
+    x: -55
+    y: -61
+    width: 28
+    height: 130
+}]
+#容量
+itemCapacity: 0
+#多目标
+forceMultiTarget: true
+#负荷量
+payloadCapacity: 0
+#禁用环境
+envDisabled: 0
+#武器
+weapons: [{
+    #名称
+    name: 反攻左炮
+    #位置
+    x: -10
+    y: 8.5
+    #射击口
+    shootY: 6
+    #镜像
+    mirror: false
+    #重装
+    reload: 20
+    #射击音效
+	shootSound: shootDuo
+    #旋转
+    rotate: true
+    #射击
+    shoot: {
+        #类型
+        type: ShootHelix
+        #频率
+        scl: 2.4
+    }
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 95
+        #伤害
+        damage: 12.5
+        #速度
+        speed: 4
+        #颜色
+        frontColor: fff8e8
+        backColor: f9c27a
+        #射击效果
+        shootEffect: shootBigColor
+        #命中颜色
+        hitColor: f9c27a
+        #命中效果
+        hitEffect: hitBulletColor
+        #消失效果
+        despawnEffect: hitBulletColor
+        #拖尾尺寸
+        trailWidth: 1
+        trailLength: 15
+        #拖尾颜色
+        trailColor: f9c27a
+        #继承速度
+        keepVelocity: false
+        #追踪功率
+        homingPower: 0.1
+        #反弹
+        reflectable: false
+        #生成弹
+        spawnBullets: [{
+            #类型
+            type: BulletType
+            #寿命
+            lifetime: 0
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: none
+            #集束弹
+            fragBullet: {
+                #类型
+                type: BasicBulletType
+                #寿命
+                lifetime: 95
+                #伤害
+                damage: 25
+                #速度
+                speed: 4
+                #尺寸
+                width: 15
+                height: 15
+                #碰撞箱
+                hitSize: 6
+                #光亮
+                lightOpacity: 0.6
+                #光色
+                lightColor: 8ca9e8
+                #贴图
+                sprite: v4拓展-导弹
+                #缩放
+                shrinkY: 0
+                #颜色
+                frontColor: ffffff
+                backColor: 8ca9e8
+                #命中颜色
+                hitColor: 8ca9e8
+                #命中效果
+                hitEffect: hitBulletColor
+                #消失效果
+                despawnEffect: hitBulletColor
+                #拖尾尺寸
+                trailWidth: 1
+                trailLength: 15
+                #拖尾颜色
+                trailColor: 8ca9e8
+                #追踪功率
+                homingPower: 0.1
+            }
+            #爆裂变角
+            fragRandomSpread: 0
+            #爆裂数量
+            fragBullets: 1
+            #爆裂寿命
+            fragLifeMin: 1
+            #爆裂弹速
+            fragVelocityMin: 1
+            #爆裂移位
+            fragOffsetMin: 5
+            fragOffsetMax: 5
+            #继承速度
+            keepVelocity: false
+        }]
+    }
+}
+{
+    #名称
+    name: 反攻右炮
+    #位置
+    x: 10
+    y: 8.5
+    #射击口
+    shootY: 6
+    #镜像
+    mirror: false
+    #重装
+    reload: 60
+    #射击音效
+	shootSound: shootDuo
+    #旋转
+    rotate: true
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 45
+        #伤害
+        damage: 0
+        #速度
+        speed: 2.8
+        #尺寸
+        width: 5
+        height: 5
+        #光亮
+        lightOpacity: 0.6
+        #颜色
+        frontColor: fff8e8
+        backColor: f9c27a
+        #追踪功率
+        homingPower: 0.2
+        #追踪范围
+        homingRange: 80
+        #命中效果
+        hitEffect: none
+        #消失效果
+        despawnEffect: none
+        #拦截
+        hittable: false
+        #吸收
+        absorbable: false
+        #反弹
+        reflectable: false
+        #贴图
+        sprite: circle-bullet
+        #缩放
+        shrinkY: 0
+        #拖尾尺寸
+        trailWidth: 2
+        trailLength: 10
+        #拖尾颜色
+        trailColor: f9c27a
+        #集束弹
+        fragBullet: {
+            #类型
+            type: BasicBulletType
+            #寿命
+            lifetime: 50
+            #伤害
+            damage: 0
+            #速度
+            speed: 0
+            #尺寸
+            width: 10
+            height: 10
+            #光亮
+            lightOpacity: 0.6
+            #颜色
+            frontColor: fff8e8
+            backColor: f9c27a
+            #命中效果
+            hitEffect: none
+            #消失效果
+            despawnEffect: {
+                #类型
+                type: WaveEffect
+                #寿命
+                lifetime: 60
+                #颜色
+                colorFrom: f9c27a
+                colorTo: f9c27a
+                #尺寸
+                sizeTo: 10
+                #函数
+                interp: pow10Out
+            }
+            #撞击全部
+            collides: false
+            #撞击建筑
+            collidesTiles: false
+            #拦截
+            hittable: false
+            #吸收
+            absorbable: false
+            #反弹
+            reflectable: false
+            #贴图
+            sprite: large-orb
+            #缩放
+            shrinkY: 0
+            #逸散弹
+            intervalBullet: {
+                #类型
+                type: BasicBulletType
+                #寿命
+                lifetime: 26
+                #伤害
+                damage: 50
+                #速度 
+                speed: 10
+                #尺寸
+                width: 5
+                height: 12
+                #拖尾尺寸
+                trailWidth: 1.3
+                trailLength: 4
+                #拖尾颜色
+                trailColor: f9c27a
+                #颜色
+                frontColor: fff8e8
+                backColor: f9c27a
+                #命中颜色
+                hitColor: f9c27a
+                #命中效果
+                hitEffect: {
+                    #扩散
+                    length: 20
+                    #寿命
+                    lifetime: 15
+                    #锥度
+                    cone: 25
+                    #粒子数
+                    particles: 20
+                    #颜色
+                    colorFrom: f9c27a80
+                    colorTo: f9c27a80
+                    #尺寸
+                    sizeFrom: 1
+                    sizeTo: 0
+                    #尺寸函数
+                    sizeInterp: pow5In
+                }
+                #消失效果
+                despawnEffect: none
+            }
+            #逸散变角
+            intervalRandomSpread: 3
+            #逸散间隔
+            bulletInterval: 6
+            #集束弹
+            fragBullet: {
+                #类型
+                type: BasicBulletType
+                #寿命
+                lifetime: 65
+                #伤害
+                damage: 5
+                #速度
+                speed: 4
+                #尺寸
+                width: 8
+                height: 8
+                #拖尾尺寸
+                trailWidth: 1
+                trailLength: 15
+                #拖尾颜色
+                trailColor: 5cffc5
+                #贴图
+                sprite: missile
+                #缩放
+                shrinkY: 0
+                #颜色
+                frontColor: 787878
+                backColor: 5cffc5
+                #命中颜色
+                hitColor: 5cffc5
+                #命中效果
+                hitEffect: {
+                    #类型
+                    type: WrapEffect
+                    #效果
+                    effect: dynamicSpikes
+                    #颜色
+                    color: 5cffc5
+                    #旋转
+                    rotation: 30
+                }
+                #消失效果
+                despawnEffect: none
+                #追踪功率
+                homingPower: 0.2
+                #追踪范围
+                homingRange: 200
+                #范围伤害
+                splashDamage: 70
+                #伤害半径
+                splashDamageRadius: 30
+            }
+            #爆裂变角
+            fragRandomSpread: 0
+            #爆裂速度
+            fragVelocityMin: 1
+            #爆裂数量
+            fragBullets: 1
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂数量
+        fragBullets: 1
+        #最大范围
+        maxRange: 400
+    }
+}
+{
+	#名称
+    name: 反攻左炮
+    #位置
+    x: -12
+    y: -9
+    #射击口
+    shootY: 6
+    #镜像
+    mirror: false
+    #重装
+    reload: 3
+	#转速
+	rotateSpeed: 3
+    #后坐力
+    recoil: 0.5
+    #射击音效
+	shootSound: shootLaser
+    #旋转
+    rotate: true
+    #横向随机
+    xRand: 1.5
+    #子弹
+    bullet: {
+        #类型
+        type: LaserBoltBulletType
+        #寿命
+        lifetime: 100
+        #伤害
+        damage: 12.5
+        #速度
+        speed: 4
+        #光色
+        lightColor: bf80ff
+        #颜色
+        frontColor: ffffff
+        backColor: bf80ff
+        #射击效果
+        shootEffect: shootSmallColor
+        #命中颜色
+        hitColor: bf80ff
+        #命中效果
+        hitEffect: hitBulletColor
+        #消失效果
+        despawnEffect: hitBulletColor
+        #烟雾效果
+        smokeEffect: none
+    }
+}
+{
+    #名称
+    name: 反攻右炮
+    #位置
+    x: 12
+    y: -9
+    #射击口
+    shootY: 6
+    #镜像
+    mirror: false
+    #后坐力
+    recoil: 0.5
+    #射击音效
+	shootSound: shootLaser
+    #重装
+    reload: 6
+    #旋转
+    rotate: true
+    #子弹
+    bullet: {
+        #类型
+        type: RailBulletType
+        #长度
+        length: 400
+        #伤害
+        damage: 25
+        #射击效果
+        shootEffect: shootSmallColor
+        #烟雾效果
+        smokeEffect: none
+        #命中颜色
+        hitColor: 98ffa9
+        #命中效果
+        hitEffect:	none
+        #消失效果
+        despawnEffect: none
+        #穿透效果
+        pierceEffect: none
+        #点效果
+        pointEffect: none
+        #线效果
+        lineEffect: pointBeam
+        #结尾效果
+        endEffect: hitBulletColor
+        #穿透
+        pierce: false
+        #穿透减伤
+        pierceDamageFactor: 1
+    }
+}
+{
+    #名称
+    name: 反攻主炮
+    #位置
+    x: 0
+    y: -4.5
+    #射击口
+    shootY: 21
+    #镜像
+    mirror: false
+    #重装
+    reload: 300
+    #射击震动
+	shake: 2
+    #后坐力
+	recoil: 3
+    #转速
+	rotateSpeed: 1
+    #射击音效
+	shootSound: shootStell
+    #预测轨迹
+    predictTarget: false
+    #旋转
+    rotate: true
+    #阴影	
+    shadow: 15
+    #部件
+    parts: [{
+        #类型
+        type: RegionPart
+        #贴图
+        suffix: -glow
+        #位置
+        x: -2
+        y: 8.3
+        #轮廓
+        outline: false
+        #镜像
+        mirror: true
+        #颜色
+        color: ffd37f
+        colorTo: ffd37f00
+        #进程
+        progress: smoothReload
+    }
+    {
+        #类型
+        type: RegionPart
+        #贴图
+        suffix: -glow
+        #位置
+        x: -2
+        y: 11.5
+        #轮廓
+        outline: false
+        #镜像
+        mirror: true
+        #颜色
+        color: ffd37f
+        colorTo: ffd37f00
+        #进程
+        progress: {
+            #类型
+            type: smoothReload
+            #操作
+            op: shorten
+            #量
+            amount: 0.2
+        }
+    }
+    {
+        #类型
+        type: RegionPart
+        #贴图
+        suffix: -glow
+        #位置
+        x: -2
+        y: 14.8
+        #轮廓
+        outline: false
+        #镜像
+        mirror: true
+        #颜色
+        color: ffd37f
+        colorTo: ffd37f00
+        #进程
+        progress: {
+            #类型
+            type: smoothReload
+            #操作
+            op: shorten
+            #量
+            amount: 0.4
+        }
+    }
+    {
+        #类型
+        type: RegionPart
+        #贴图
+        suffix: -glow
+        #位置
+        x: -2
+        y: 18
+        #轮廓
+        outline: false
+        #镜像
+        mirror: true
+        #颜色
+        color: ffd37f
+        colorTo: ffd37f00
+        #进程
+        progress: {
+            #类型
+            type: smoothReload
+            #操作
+            op: shorten
+            #量
+            amount: 0.6
+        }
+    }
+    {
+        #类型
+        type: RegionPart
+        #贴图
+        suffix: -end
+        #位置
+        x: -1.5
+        y: 22.6
+        #轮廓
+        outline: false
+        #镜像
+        mirror: true
+        #颜色
+        color: ffd37f
+        colorTo: ffd37f00
+        #进程
+        progress: {
+            #类型
+            type: smoothReload
+            #操作
+            op: shorten
+            #量
+            amount: 0.8
+        }
+    }]
+    #子弹
+    bullet: {
+        #类型
+        type: BulletType
+        #寿命
+        lifetime: 2
+        #伤害
+        damage: 0
+        #速度
+        speed: 8
+        #射击效果
+        shootEffect: shootSmokeTitan
+        #命中颜色
+        hitColor: f9a3c7
+        #命中效果
+        hitEffect: none
+        #消失效果
+        despawnEffect: none
+        #消失召唤
+        despawnUnit: 导弹-反攻
+    }
+}]
+#永久解锁
+alwaysUnlocked: true
