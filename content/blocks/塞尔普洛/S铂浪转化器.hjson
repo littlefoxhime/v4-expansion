@@ -1,0 +1,27 @@
+name: 铂浪转化器
+size: 2
+type: GenericCrafter
+craftTime: 60
+craftEffect: {
+    type: WrapEffect
+    effect: smeltsmoke
+    color: f3e979
+}
+outputItem: surge-alloy/60
+itemCapacity: 120
+liquidCapacity: 30
+buildVisibility: campaignOnly
+category: logic
+requirements: [
+    copper/200
+    silicon/220
+    graphite/180
+    titanium/100
+    surge-alloy/10
+]
+consumes: {
+    power: 0.5
+    items: [铂金/60]
+    liquids: [岩浆/0.1]
+}
+alwaysUnlocked: true
