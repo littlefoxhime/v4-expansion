@@ -1,0 +1,25 @@
+#名称
+name: 暴雨
+#类型
+type: RainWeather
+#尺寸
+sizeMin: 60
+sizeMax: 80
+#速度
+xspeed: 0.5
+yspeed: 30
+#密度
+density: 300
+#溅水速度
+splashTimeScale: 16
+#音效
+sound: rain
+#音量
+soundVol: 1
+#影响
+attrs: {
+    light: -0.8
+    water: 1
+}
+#状态
+status: v4拓展-漏电

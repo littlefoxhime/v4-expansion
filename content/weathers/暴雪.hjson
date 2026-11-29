@@ -1,0 +1,28 @@
+#名称
+name: 暴雪
+#类型
+type: ParticleWeather
+#贴图
+particleRegion: particle
+#尺寸
+sizeMin: 2.6
+sizeMax: 13
+#速度
+xspeed: 0.5
+yspeed: -10
+#密度
+density: 300
+#音效
+sound: windHowl
+#音量
+soundVol: 0
+#音量幅度
+soundVolOscMag: 1.5
+#音量频率
+soundVolOscScl: 1100
+#最低音量
+soundVolMin: 0.02
+#影响
+attrs: {
+    light: -0.6
+}
