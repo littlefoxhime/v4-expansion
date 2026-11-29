@@ -1,0 +1,45 @@
+#名称
+name: 超速方块
+#介绍
+description: 提升相邻建筑的工作效率，使用磁晶核大幅度提升效率
+#类型
+type: OverdriveProjector
+#范围
+range: 16
+#超速比
+speedBoost: 5
+#相强化
+speedBoostPhase: 5
+#相强化范围
+phaseRangeBoost: 0
+#相颜色
+phaseColor: ffd59e
+#分类
+category: effect
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#消耗
+consumes: {
+    #电力
+    power: 10
+    #物品类
+    items: {
+        #物品
+        items: [磁晶核/1]
+        #可选性
+        optional: true
+        #增效性
+        booster: true
+    }
+}
+#建造材料
+requirements: [
+    silicon/40
+    致密合金/25
+    钢/15
+    铥/10
+]
+#免解锁
+alwaysUnlocked: true

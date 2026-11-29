@@ -1,0 +1,65 @@
+#名称
+name: 修理穹顶
+#介绍
+description: 指示受损建筑，需要使用硅激活修复
+#尺寸
+size: 3
+#类型
+type: RegenProjector
+#范围
+range: 325
+#治疗比
+healPercent: 0.00033
+#强化乘数
+optionalMultiplier: 40
+#分类
+category: effect
+#建造音效
+placeSound: oldplace
+#拆除音效
+breakSound: rockBreak
+#效果频率
+effectChance: 0.1
+#效果
+effect: placeBlock
+#绘制
+drawer: {
+    #类型
+    type: DrawMulti
+    #绘制
+    drawers: [{
+        #类型
+        type: DrawDefault
+    }
+    {
+        #类型
+        type: DrawFade
+        #闪烁
+        scale: 8
+    }
+    {
+        #类型
+        type: DrawPulseShape
+        #层级
+        layer: 110
+    }]
+}
+#消耗
+consumes: {
+    #物品类
+    items: {
+        #物品
+        items: [silicon/1]
+        #可选性
+        optional: true
+        #增效性
+        booster: true
+    }
+}
+#建造材料
+requirements: [
+    silicon/200
+    铁/300
+]
+#免解锁
+alwaysUnlocked: true
