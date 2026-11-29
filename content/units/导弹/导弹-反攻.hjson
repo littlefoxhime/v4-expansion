@@ -1,0 +1,269 @@
+#类型
+type: missile
+#生命
+health: 210
+#寿命
+lifetime: 210
+#速度
+speed: 2
+#转速
+rotateSpeed: 0
+#轮廓颜色
+outlineColor: 2d2f39
+#视野范围
+fogRadius: 6
+#飞行
+flying: true
+#低飞
+lowAltitude: true
+#拖尾颜色
+trailColor: f9a3c7
+#拖尾
+trailLength: 10
+#循环音效
+loopSound: loopMissileTrail
+#循环音量
+loopSoundVolume: 0.1
+#死亡音效
+deathSound: explosionMissile
+#玩家控制
+playerControllable: false
+#逻辑控制
+logicControllable: false
+#控制器
+controller: MissileAI
+#残骸
+createWreck: false
+#焦痕
+createScorch: false
+#计入敌人
+isEnemy: false
+#单位上限
+useUnitCap: false
+#放入载荷
+allowedInPayloads: false
+#边界限制
+bounded: false
+#隐藏
+hidden: true
+#数据显示
+hoverable: false
+#地图绘制
+drawMinimap: false
+#引擎颜色
+engineColor: f9a3c7
+#引擎移位
+engineOffset: 10
+#引擎尺寸
+engineSize: 3.1
+#引擎层级
+engineLayer: 110
+#禁用环境
+envDisabled: 0
+#能力
+abilities: [{
+    #类型
+    type: SuppressionFieldAbility
+    #范围
+    range: 400
+    #位置
+    x: 0
+    y: 1.8
+    #颜色
+    color: f9a3c7cc
+    #粒子颜色
+    particleColor: f9a3c7
+    #效果颜色
+    effectColor: f9a3c7
+    #圆尺寸
+    orbRadius: 5
+    #颗粒尺寸
+    particleSize: 1.5
+    #颗粒扩散
+    particleLen: 5
+    #重装
+    reload: 30
+}]
+#武器
+weapons: [{
+    #位置
+    x: 0
+    y: 0
+    #射击口
+    shootY: 0
+    #镜像
+    mirror: false
+    #重装
+	reload: 3.5
+    #旋转
+    rotate: true
+    #射击音效
+    shootSound: shootMalign
+    #可控
+    controllable: false
+    #自动目标
+    autoTarget: true
+    #忽略旋转
+    ignoreRotation: true
+    #目标间隔
+    targetInterval: 3
+    targetSwitchInterval: 3
+    #射击类型
+    shoot: {
+        #类型
+        type: ShootSummon
+        #扩散
+        spread: 30
+    }
+    #子弹
+    bullet: {
+        #类型
+        type: BasicBulletType
+        #寿命
+        lifetime: 40
+        #伤害
+        damage: 70
+        #速度
+        speed: 8
+        #尺寸
+        width: 10
+        height: 10
+        #颜色
+        frontColor: ffffff
+        backColor: f9a3c7
+        #拖尾尺寸
+        trailLength: 15
+        #拖尾颜色
+        trailColor: f9a3c799
+        #贴图
+        sprite: missile-large
+        #缩放
+        shrinkX: 0
+        shrinkY: 0
+        #命中颜色
+        hitColor: f9a3c7
+        #射击效果
+        shootEffect: hitLaserColor
+        #烟雾效果
+        smokeEffect: none
+        #命中效果
+        hitEffect: [hitSquaresColor
+        {
+            #扩散
+            length: 60
+            #寿命
+            lifetime: 60
+            #粒子数
+            particles: 2
+            #颜色
+            colorFrom: f9a3c7
+            colorTo: f9a3c7
+            #尺寸
+            sizeFrom: 2
+            sizeTo: 0
+            #扩散函数
+            interp: pow3Out
+            #尺寸函数
+            sizeInterp: pow10In
+        }
+        {
+            #扩散
+            length: 60
+            #寿命
+            lifetime: 60
+            #粒子数
+            particles: 1
+            #颜色
+            colorFrom: f3e979
+            colorTo: f3e979
+            #尺寸
+            sizeFrom: 3
+            sizeTo: 0
+            #扩散函数
+            interp: pow3Out
+            #尺寸函数
+            sizeInterp: pow10In
+        }]
+        #继承速度
+        keepVelocity: false
+        #追踪功率
+        homingPower: 0.17
+        #追踪延迟
+        homingDelay: 19
+        #追踪范围
+        homingRange: 160
+        #闪电
+        lightning: 1
+        #闪电颜色
+        lightningColor: f9a3c7
+        #闪电锥度
+        lightningCone: 15
+        #闪电长度
+        lightningLength: 30
+        #闪电伤害
+        lightningDamage: 20
+        #集束弹
+        fragBullet: {
+            #类型
+            type: LaserBulletType
+            #伤害
+            damage: 600
+            #长度
+            length: 120
+            #绘制尺寸
+            drawSize: 400
+            #颜色
+            colors: [f9a3c7aa,f9a3c7,ffffff]
+            #侧光角度
+            sideAngle: 175
+            #侧光尺寸
+            sideWidth: 1
+            #穿透
+            pierceCap: 2
+            #碰撞空中
+            collidesAir: false
+        }
+        #爆裂变角
+        fragRandomSpread: 0
+        #爆裂数量
+        fragBullets: 1
+        #爆裂移位
+        fragOffsetMax: 1
+        #爆裂寿命
+        fragLifeMin: 1
+        #最大范围
+        maxRange: 440
+    }
+}
+{
+    #位置
+    x: 0
+    y: 0
+    #重装
+    reload: 1
+    #镜像
+    mirror: false
+    #射锥
+    shootCone: 360
+    #自控
+    aiControllable: false
+    #死亡射击
+    shootOnDeath: true
+    #射击音效
+	shootSound: none
+    #子弹
+    bullet: {
+        #类型
+        type: ExplosionBulletType
+        #命中颜色
+        hitColor: f9a3c7
+        #射击效果
+        shootEffect: [massiveExplosion,scatheExplosion,scatheLight]
+        #范围伤害
+        splashDamage: 500
+        #伤害半径
+        splashDamageRadius: 60
+        #最大范围
+        maxRange: 30
+    }
+}]

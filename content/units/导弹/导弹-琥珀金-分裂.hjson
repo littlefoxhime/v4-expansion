@@ -1,0 +1,123 @@
+#类型
+type: missile
+#生命
+health: 100
+#寿命
+lifetime: 260
+#速度
+speed: 4.8
+#转速
+rotateSpeed: 5
+#轮廓颜色
+outlineColor: 2d2f39
+#视野范围
+fogRadius: 6
+#飞行
+flying: true
+#低飞
+lowAltitude: true
+#拖尾
+trailLength: 15
+#循环音效
+loopSound: loopMissileTrail
+#循环音量
+loopSoundVolume: 0.6
+#死亡音效
+deathSound: explosionMissile
+#玩家控制
+playerControllable: false
+#逻辑控制
+logicControllable: false
+#控制器
+controller: MissileAI
+#残骸
+createWreck: false
+#焦痕
+createScorch: false
+#计入敌人
+isEnemy: false
+#单位上限
+useUnitCap: false
+#放入载荷
+allowedInPayloads: false
+#边界限制
+bounded: false
+#隐藏
+hidden: true
+#数据显示
+hoverable: false
+#地图绘制
+drawMinimap: false
+#引擎移位
+engineOffset: 8
+#引擎尺寸
+engineSize: 2.2
+#引擎层级
+engineLayer: 110
+#禁用环境
+envDisabled: 0
+#能力
+abilities: [{
+    #类型
+    type: SpawnDeathAbility
+    #单位
+    unit: 战机II
+    #分布
+    spread: 0
+    #忽略旋转
+    faceOutwards: false
+}
+{
+    #类型
+    type: MoveEffectAbility
+    #位置
+    y: -9
+    #效果
+    effect: missileTrailSmokeSmall
+    #旋转
+    rotation: 180
+    #颜色
+    color: c9c38766
+    #间隔
+    interval: 5
+}]
+#武器
+weapons: [{
+    #位置
+    x: 0
+    y: 0
+    #重装
+    reload: 1
+    #镜像
+    mirror: false
+    #射锥
+    shootCone: 360
+    #死亡射击
+    shootOnDeath: true
+    #射击音效
+	shootSound: none
+    #子弹
+    bullet: {
+        #类型
+        type: ExplosionBulletType
+        #射击效果
+        shootEffect: {
+            #类型
+            type: WrapEffect
+            #效果
+            effect: dynamicSpikes
+            #颜色
+            color: fbd367
+            #尺寸
+            rotation: 30
+        }
+        #范围伤害
+        splashDamage: 325
+        #伤害半径
+        splashDamageRadius: 30
+        #最大范围
+        maxRange: 30
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+}]

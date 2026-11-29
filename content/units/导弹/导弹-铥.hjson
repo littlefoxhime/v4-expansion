@@ -1,0 +1,180 @@
+#类型
+type: missile
+#生命
+health: 210
+#寿命
+lifetime: 360
+#速度
+speed: 4.6
+#转速
+rotateSpeed: 0.25
+#轮廓颜色
+outlineColor: 2d2f39
+#视野范围
+fogRadius: 6
+#飞行
+flying: true
+#低飞
+lowAltitude: true
+#拖尾颜色
+trailColor: a7f3cb
+#拖尾
+trailLength: 18
+#导弹加速期
+missileAccelTime: 50
+#循环音效
+loopSound: loopMissileTrail
+#循环音量
+loopSoundVolume: 0.6
+#死亡音效
+deathSound: explosionMissile
+#玩家控制
+playerControllable: false
+#逻辑控制
+logicControllable: false
+#控制器
+controller: MissileAI
+#残骸
+createWreck: false
+#焦痕
+createScorch: false
+#计入敌人
+isEnemy: false
+#单位上限
+useUnitCap: false
+#放入载荷
+allowedInPayloads: false
+#边界限制
+bounded: false
+#隐藏
+hidden: true
+#数据显示
+hoverable: false
+#地图绘制
+drawMinimap: false
+#引擎颜色
+engineColor: a7f3cb
+#引擎移位
+engineOffset: 10
+#引擎尺寸
+engineSize: 3.1
+#引擎层级
+engineLayer: 110
+#禁用环境
+envDisabled: 0
+#能力
+abilities: [{
+    #类型
+    type: MoveEffectAbility
+    #位置
+    y: -9
+    #效果
+    effect: missileTrailSmoke
+    #旋转
+    rotation: 180
+    #颜色
+    color: a0c6b266
+    #间隔
+    interval: 7
+}]
+#武器
+weapons: [{
+    #位置
+    x: 0
+    y: 0
+    #重装
+    reload: 1
+    #镜像
+    mirror: false
+    #射锥
+    shootCone: 360
+    #死亡射击
+    shootOnDeath: true
+    #射击音效
+	shootSound: none
+    #震动
+    shake: 10
+    #子弹
+    bullet: {
+        #类型
+        type: ExplosionBulletType
+        #命中颜色
+        hitColor: a7f3cb
+        #射击效果
+        shootEffect: [massiveExplosion,scatheExplosion,scatheLight,
+        {
+            #类型
+            type: WaveEffect
+            #寿命
+            lifetime: 10
+            #尺寸
+            sizeTo: 130
+            #描边
+            strokeFrom: 4
+        }]
+        #集束弹
+        fragBullet: {
+            #类型
+            type: ArtilleryBulletType
+            #寿命
+            lifetime: 23
+            #伤害
+            damage: 32
+            #速度
+            speed: 3.4
+            #尺寸
+            width: 18
+            height: 18
+            #颜色
+            frontColor: ffffff
+            backColor: a7f3cb
+            #拖尾颜色
+            trailColor: a7f3cb
+            #命中颜色
+            hitColor: a7f3cb
+            #拖尾尺寸
+            trailLength: 20
+            trailWidth: 3.5
+            #拖尾效果
+            trailEffect: none
+            #拖动
+            drag: 0.02
+            #命中效果
+            hitEffect: massiveExplosion
+            #消失效果
+            despawnEffect: scatheSlash
+            #烟雾效果
+            smokeEffect: shootBigSmoke2
+            #消失震动
+            despawnShake: 7
+            #击退
+            knockback: 0.8
+            #撞击建筑
+            collidesTiles: false
+            #撞击空中
+            collidesAir: true
+            #范围伤害
+            splashDamage: 360
+            #伤害半径
+            splashDamageRadius: 40
+            #光半径
+            lightRadius: 30
+            #光颜色
+            lightColor: a7f3cb
+            #光亮
+            lightOpacity: 0.5
+        }
+        #爆裂弹数
+        fragBullets: 7
+        #爆裂寿命
+        fragLifeMin: 0.1
+        #范围伤害
+        splashDamage: 1800
+        #伤害半径
+        splashDamageRadius: 65
+        #最大范围
+        maxRange: 30
+        #装弹乘数
+        ammoMultiplier: 1
+    }
+}]
