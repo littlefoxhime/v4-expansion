@@ -1,0 +1,20 @@
+#名称
+name: 液氮
+#介绍
+description: 极其寒冷的液体，用于极速冷却
+#热容量
+heatCapacity: 3.5
+#温度
+temperature: 0
+#粘稠度
+viscosity: 0.1
+#沸点
+boilPoint: 0
+#液体色
+color: e6f6ff
+#光色
+lightColor: ffffff32
+#气体色
+gasColor: ffffff
+#永久解锁
+alwaysUnlocked: true

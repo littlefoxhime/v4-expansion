@@ -1,0 +1,10 @@
+#名称
+name: 未知气体
+#介绍
+description: 未知属性的气体
+#气体
+gas: true
+#颜色
+color: ece1c7
+#永久解锁
+alwaysUnlocked: true

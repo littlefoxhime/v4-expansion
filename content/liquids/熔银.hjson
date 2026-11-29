@@ -1,0 +1,12 @@
+#名称
+name: 熔银
+#介绍
+description: 用于供给增援平台
+#温度
+temperature: 1
+#粘稠度
+viscosity: 0.7
+#颜色
+color: b4b4cc
+#永久解锁
+alwaysUnlocked: true

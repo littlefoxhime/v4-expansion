@@ -1,0 +1,14 @@
+#名称
+name: 岩浆
+#介绍
+description: 岩石的熔融物质
+#温度
+temperature: 2.25
+#粘稠度
+viscosity: 0.7
+#液体色
+color: ffa500
+#光色
+lightColor: ffa500
+#永久解锁
+alwaysUnlocked: true

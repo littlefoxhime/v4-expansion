@@ -1,0 +1,14 @@
+#名称
+name: 生质液
+#介绍
+description: 富含多种微量元素的液体
+#颜色
+color: 73a75f
+#可燃性
+flammability: 0.2
+#爆炸性
+explosiveness: 0.6
+#粘稠度
+viscosity: 0.7
+#永久解锁
+alwaysUnlocked: true

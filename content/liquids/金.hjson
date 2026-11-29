@@ -1,0 +1,12 @@
+#名称
+name: 金
+#介绍
+description: 用于制造单位或转化为铂金使用
+#温度
+temperature: 1
+#粘稠度
+viscosity: 0.7
+#颜色
+color: ffd700
+#永久解锁
+alwaysUnlocked: true
