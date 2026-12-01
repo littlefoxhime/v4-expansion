@@ -88,7 +88,7 @@ consumes: {
     #电力
     power: 3
     #液体
-    liquids: [生质液/0.45]
+    liquids: [生质液/0.3]
 }
 #免解锁
 alwaysUnlocked: true
